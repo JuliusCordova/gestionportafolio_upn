@@ -125,6 +125,11 @@ class FirestoreDirectProjectCommands:
                     "assigned_at": now,
                     "revision": 1,
                 })
+            # Denormalized read scopes are updated atomically with memberships.
+            # Revocation must remove these scopes and check authoritative membership
+            # before production (SDD-11/12); do not treat snapshot as sole authority.
+            tx.update(pm_ref, {"project_scopes": firestore.ArrayUnion([project_id])})
+            tx.update(sponsor_ref, {"project_scopes": firestore.ArrayUnion([project_id])})
             tx.create(audit_ref, audit)
             tx.create(event_ref, outbox)
             tx.create(idempotency_ref, {
