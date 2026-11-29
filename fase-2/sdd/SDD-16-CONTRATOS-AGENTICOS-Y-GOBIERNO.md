@@ -209,6 +209,8 @@ No crear otro contrato incompatible para medición. Mapear cada `run_id`, `trace
 - El backend impone autorización **en cada tool/endpoint**; solo los humanos ejecutan decisiones críticas.
 - Validar con runtime GCP real antes de declarar agente aprobado o promovido.
 
+> **Extensión de referencia (29/11/2026):** [SDD-19 — Master Mesh, Harness, PROXI y FinOps](SDD-19-MASTER-MESH-HARNESS-PROXI-FINOPS.md). La escala actual L0–L2 de los schemas v0.1 no equivale directamente a autonomía A0–A4 de la presentación Kyndryl v6. Mantener compatibilidad e introducir campo A0–A4 solo mediante versión nueva de contrato; V1 objetivo A0/A1. PROXI es plano de decisión y registro, no un model proxy ni otro orquestador. El costo por proyecto requiere trazabilidad y conciliación, no se infiere de tokens sin precios.
+
 ## 12. Decisiones abiertas
 
 | ID | Decisión | Recomendación inicial |
