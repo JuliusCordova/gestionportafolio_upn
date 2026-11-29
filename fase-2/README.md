@@ -9,6 +9,9 @@ Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada,
 1. Matriz de reutilización del backend y contratos: [01](01-MATRIZ-REUTILIZACION.md).
 2. Arquitectura objetivo, identidad, aislamiento y despliegue: [02](02-ARQUITECTURA-AYNIQ.md).
 3. Backlog técnico verificable, pruebas y criterios de aceptación: [03](03-BACKLOG-Y-GATES.md).
+4. Arquitectura GCP/Firestore/BigQuery y región `us-central1`: [04](04-GCP-FIRESTORE-BIGQUERY.md).
+5. Alcance extendido a gestión inicial de proyectos: [05](05-ALCANCE-PROYECTOS-V1.md).
+6. **SDD-10** — módulos V1, actores, flujos, estados, reglas y criterios de aceptación: [SDD-10](sdd/SDD-10-ALCANCE-FUNCIONAL-Y-FLUJOS.md) (propuesta pendiente de ratificación; no es implementación).
 
 ## Decisiones
 - **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
