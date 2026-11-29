@@ -1,6 +1,6 @@
 # Fase 2 — AYNIQ
 
-**Estado:** diseño aprobado para iniciar implementación; **no** implica software implementado ni Cloud Run desplegado.
+**Estado:** línea base documental SDD V1 integrada para iniciar construcción, **condicionada a ratificación de decisiones bloqueantes**; no equivale a arquitectura formalmente aprobada, software implementado, pruebas superadas ni Cloud Run desplegado.
 
 ## Objetivo
 Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada, siguiendo el estilo funcional/visual de SmartRoute AI y el patrón **Hexagonal Slice** de DevPattern, reutilizando la lógica, APIs y agentes verificados de `JuliusCordova/portafoliodatagob`. La variante académica vive en `JuliusCordova/gestionportafolio_upn`, rama `fase-2`; no modificar el producto fuente ni la rama `main` sin decisión separada.
@@ -20,6 +20,9 @@ Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada,
 12. **SDD-19** — adaptación de la referencia agéntica v6: Master Mesh/Agent Harness, PROXI, model routing, presupuesto y costo atribuible por proyecto: [SDD-19](sdd/SDD-19-MASTER-MESH-HARNESS-PROXI-FINOPS.md) (diseño y controles pendientes).
 13. **SDD-15** — experiencia UX/UI: navegación responsive por rol, iniciativas, proyectos, asistentes IA, PROXI, costos, flujos humanos y aceptación: [SDD-15](sdd/SDD-15-UX-UI-NAVEGACION-Y-PROTOTIPOS.md) (diseño funcional; sin prototipos gráficos aún).
 14. **Handoff para Claude (prototipado)** — sección de trabajo UX independiente, instrucciones, entregables y checklist de revisión: [Prototipado Claude](prototipado-claude/README.md) y [CLAUDE.md](prototipado-claude/CLAUDE.md). Primer incremento: Mi espacio, listado y detalle de proyectos; **sin código de prototipo aún**.
+15. **SDD-17** — operación y despliegue: Cloud Run, IAM, entornos, seguridad, runbooks y rollback: [SDD-17](sdd/SDD-17-OPERACION-DESPLIEGUE-Y-SEGURIDAD.md) (diseño, sin despliegue).
+16. **SDD-18** — QA y evals: matriz de pruebas, seguridad adversarial, datasets de evaluación, criterios y evidencias: [SDD-18](sdd/SDD-18-ESTRATEGIA-PRUEBAS-EVALS-Y-CALIDAD.md) (plan, sin tests ejecutados).
+17. **Acta de cierre SDD V1** — baseline documental, decisiones de diseño, bloqueos, trazabilidad e integración con Claude/backend: [Acta](sdd/SDD-CIERRE-BASELINE-V1.md) (**cierre documental condicionado; requiere ratificación y QA**).
 
 ## Decisiones
 - **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
