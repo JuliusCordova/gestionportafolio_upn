@@ -12,6 +12,7 @@ Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada,
 4. Arquitectura GCP/Firestore/BigQuery y región `us-central1`: [04](04-GCP-FIRESTORE-BIGQUERY.md).
 5. Alcance extendido a gestión inicial de proyectos: [05](05-ALCANCE-PROYECTOS-V1.md).
 6. **SDD-10** — módulos V1, actores, flujos, estados, reglas y criterios de aceptación: [SDD-10](sdd/SDD-10-ALCANCE-FUNCIONAL-Y-FLUJOS.md) (propuesta pendiente de ratificación; no es implementación).
+7. **SDD-11** — identidad Google OIDC, RBAC + ABAC, membresías, separación de funciones y pruebas de seguridad: [SDD-11](sdd/SDD-11-IDENTIDAD-ROLES-Y-AUTORIZACIONES.md) (especificación, no implementación).
 
 ## Decisiones
 - **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
