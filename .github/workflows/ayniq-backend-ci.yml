@@ -1,0 +1,68 @@
+name: AYNIQ Backend CI
+
+on:
+  push:
+    branches:
+      - feat/ayniq-backend-foundation
+    paths:
+      - "fase-2/backend/**"
+      - ".github/workflows/ayniq-backend-ci.yml"
+  pull_request:
+    branches:
+      - fase-2
+    paths:
+      - "fase-2/backend/**"
+      - ".github/workflows/ayniq-backend-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ayniq-backend-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: API security, contracts and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: fase-2/backend
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: fase-2/backend/requirements-dev.txt
+      - name: Dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Compile
+        run: python -m compileall -q ayniq_api tests
+      - name: Tests
+        run: python -m pytest -q tests --junitxml=pytest-results.xml
+      - name: Node.js for Firebase Emulator
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Java for Firestore Emulator
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Firestore Emulator integration
+        env:
+          GOOGLE_CLOUD_PROJECT: demo-ayniq-emulator
+        run: npx --yes firebase-tools@14 emulators:exec --project demo-ayniq-emulator --only firestore "python -m pytest -q tests/test_firestore_emulator.py --junitxml=pytest-emulator.xml"
+      - name: Test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ayniq-backend-test-report
+          path: |
+            fase-2/backend/pytest-results.xml
+            fase-2/backend/pytest-emulator.xml
+          if-no-files-found: ignore
