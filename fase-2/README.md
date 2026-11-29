@@ -19,6 +19,7 @@ Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada,
 11. **SDD-16** — contratos agénticos de agentes, herramientas, ejecución y gobierno, con JSON Schemas y catálogo: [SDD-16](sdd/SDD-16-CONTRATOS-AGENTICOS-Y-GOBIERNO.md), [contratos](contracts/) (diseño; agentes AYNIQ nuevos no implementados).
 12. **SDD-19** — adaptación de la referencia agéntica v6: Master Mesh/Agent Harness, PROXI, model routing, presupuesto y costo atribuible por proyecto: [SDD-19](sdd/SDD-19-MASTER-MESH-HARNESS-PROXI-FINOPS.md) (diseño y controles pendientes).
 13. **SDD-15** — experiencia UX/UI: navegación responsive por rol, iniciativas, proyectos, asistentes IA, PROXI, costos, flujos humanos y aceptación: [SDD-15](sdd/SDD-15-UX-UI-NAVEGACION-Y-PROTOTIPOS.md) (diseño funcional; sin prototipos gráficos aún).
+14. **Handoff para Claude (prototipado)** — sección de trabajo UX independiente, instrucciones, entregables y checklist de revisión: [Prototipado Claude](prototipado-claude/README.md) y [CLAUDE.md](prototipado-claude/CLAUDE.md). Primer incremento: Mi espacio, listado y detalle de proyectos; **sin código de prototipo aún**.
 
 ## Decisiones
 - **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
