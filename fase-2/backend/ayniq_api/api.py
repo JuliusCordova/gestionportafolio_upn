@@ -4,10 +4,14 @@ from typing import Annotated
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
 from fastapi.responses import JSONResponse
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .auth import IdentityVerifier, default_verifier, resolve_actor
 from .firestore_adapter import InvalidStoredRecord
+from .project_commands import (
+    CreateDirectPort, CommandConflict, CommandDenied, CommandUnavailable,
+    create_direct_command,
+)
 from .domain import (
     InMemoryPrincipalRepository, InMemoryProjectRepository,
     Principal, PrincipalRepository, Project, ProjectRepository,
@@ -31,6 +35,30 @@ class ProjectList(BaseModel):
     next_cursor: str | None
 
 
+class DirectProjectRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    origin_reason: str = Field(min_length=8, max_length=500)
+    name: str = Field(min_length=3, max_length=160)
+    objective: str = Field(min_length=3, max_length=1000)
+    project_manager_id: str = Field(min_length=10, max_length=256)
+    sponsor_id: str = Field(min_length=10, max_length=256)
+
+    @field_validator("origin_reason", "name", "objective", "project_manager_id", "sponsor_id")
+    @classmethod
+    def reject_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("Blank values are not allowed")
+        return value
+
+
+class DirectProjectResponse(BaseModel):
+    project_id: str
+    status: str
+    revision: int
+    created_at: str
+    audit_event_id: str
+
+
 class MeResponse(BaseModel):
     user_id: str
     permissions: list[str]
@@ -41,6 +69,7 @@ def create_app(
     projects: ProjectRepository | None = None,
     principals: PrincipalRepository | None = None,
     verifier: IdentityVerifier | None = None,
+    commands: CreateDirectPort | None = None,
 ) -> FastAPI:
     """Inject mocks only in tests. Default stores are empty; auth fails closed."""
     project_repo = projects if projects is not None else InMemoryProjectRepository()
@@ -97,6 +126,32 @@ def create_app(
         if project is None:
             raise HTTPException(status_code=404, detail="Project not found")
         return ProjectResponse(**asdict(project))
+
+    # Do not expose mutation endpoints in read-only test configuration.
+    if commands is not None:
+        from fastapi import Response
+
+        @app.post("/api/v1/projects", response_model=DirectProjectResponse)
+        def create_direct_project(
+            payload: DirectProjectRequest,
+            actor: Annotated[Principal, Depends(actor_from_bearer)],
+            response: Response,
+            idempotency_key: Annotated[str | None, Header(alias="Idempotency-Key")] = None,
+        ) -> DirectProjectResponse:
+            if idempotency_key is None:
+                raise HTTPException(status_code=400, detail="Idempotency-Key required")
+            try:
+                result, replayed = create_direct_command(
+                    commands, actor, payload.model_dump(), idempotency_key
+                )
+            except CommandDenied as exc:
+                raise HTTPException(status_code=403, detail="Access denied") from exc
+            except CommandConflict as exc:
+                raise HTTPException(status_code=409, detail=str(exc)) from exc
+            except CommandUnavailable as exc:
+                raise HTTPException(status_code=503, detail=str(exc)) from exc
+            response.status_code = 200 if replayed else 201
+            return DirectProjectResponse(**result)
 
     return app
 
