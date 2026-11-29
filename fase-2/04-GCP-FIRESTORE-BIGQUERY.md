@@ -1,10 +1,10 @@
 # AYNIQ — Fase 2: diseño de GCP, Firestore y BigQuery
-**Estado:** diseño objetivo; no se ha creado proyecto ni servicios GCP. **Fecha:** 2026-11-29.
+**Estado:** diseño objetivo; no se ha creado proyecto ni servicios GCP. **Fecha:** 2026-11-29. **Decisión de región:** usar la misma que figura en configuración y evidencia de DataGob original: `us-central1` (Iowa). No verificado todavía contra despliegue GCP en vivo.
 
 ## 1. Naming y proyecto
 - Nombre visible: **AYNIQ — AI Governance Platform**
 - Project ID propuesto: `ayniq-datagob-2026` (**disponibilidad global pendiente de comprobación**); fallback: `ayniq-governance-2026` si está libre.
-- Región objetivo inicial: `southamerica-west1` (Santiago); verificar compatibilidad exacta de Vertex AI/Gemini, precios, política de residencia y restricciones antes de aprovisionar.
+- Región objetivo: **`us-central1` (Iowa, Estados Unidos)**, igual que la configuración/evidencia registrada del ATLAS DataGob original. Cloud Run, Firestore Native y datasets BigQuery se diseñan en esa región; verificar requisitos de residencia, disponibilidad exacta de Vertex AI/Gemini y precios antes de aprovisionar.
 - Entorno: `pilot`, segregado del proyecto original ATLAS DataGob y de SmartRoute.
 - Cloud Run web: `atlas-ayniq-web`. Cloud Run API: `atlas-ayniq-api`. Pipeline propuesto: `atlas-ayniq-events`.
 - Firestore Native DB: `ayniq-pilot`; no usar ninguna colección de producción del piloto original.
@@ -94,7 +94,12 @@ Campos son **propuesta**, no el esquema real confirmado del backend. Antes de im
 7. Web y API Cloud Run: `/health`, invocation auth, smoke E2E y rollback.
 8. Evidencias de CI, commit y gasto observado antes de afirmar despliegue completado.
 
-## 9. Referencias
+## 9. Evidencia de selección de región
+- [DataGob: variables de despliegue de Cloud Run](https://github.com/JuliusCordova/portafoliodatagob/blob/main/docs/deployment/cloud-run.env.example) contiene `ATLAS_GCP_REGION="us-central1"`.
+- [DataGob: evidencia Feature 54](https://github.com/JuliusCordova/portafoliodatagob/blob/main/docs/deployment/evidence/FEATURE_54_CHECKPOINT_2026-08-18.md) registra `Region: us-central1`.
+- Esta evidencia es documental en GitHub, no una consulta actual a la infraestructura GCP.
+
+## 10. Referencias
 - [Project ID / Google Cloud](https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects)
 - [Cloud Run locations](https://docs.cloud.google.com/run/docs/locations)
 - [Firestore Native locations](https://docs.cloud.google.com/firestore/native/docs/locations)
