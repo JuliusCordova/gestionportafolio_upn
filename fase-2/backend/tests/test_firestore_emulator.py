@@ -83,6 +83,10 @@ def test_create_replay_conflict_and_atomic_evidence(env):
     assert snap.to_dict()["progress_reported_pct"] is None
     memberships = list(prj.collection("memberships").stream())
     assert {m.to_dict()["role"] for m in memberships} == {"project_manager", "project_sponsor"}
+    # Read-scope projections are materialized in the same transaction.
+    for subject in (payload["project_manager_id"], payload["sponsor_id"]):
+        user = db.collection("users").document(principal_document_id(subject)).get().to_dict()
+        assert project_id in user["project_scopes"]
 
     assert db.collection("audit_events").document(body["audit_event_id"]).get().exists
     outbox = db.collection("outbox_events").document(body["audit_event_id"]).get().to_dict()
