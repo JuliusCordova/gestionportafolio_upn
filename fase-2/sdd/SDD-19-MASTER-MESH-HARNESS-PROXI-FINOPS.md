@@ -52,6 +52,20 @@ flowchart TD
 
 **Distinción esencial:** el `model proxy` puede ser una implementación detrás de AI Gateway; **PROXI no equivale a proxy de modelos**. Puede materializarse inicialmente como librería/servicio del backend con políticas versionadas.
 
+## 2.1. Master Mesh como capacidad transversal reutilizable (decisión de diseño)
+
+**Decisión:** Master Mesh es una capacidad **compartida y agnóstica del dominio de gestión de proyectos**, igual que PROXI, pero con una responsabilidad diferente. No se denomina «Master Mesa». AYNIQ es el primer consumidor, no el propietario exclusivo de la capacidad.
+
+- **Master Mesh:** descubre capacidades versionadas, arma planes de delegación, invoca agentes de dominio con límites de profundidad y fan-out, y consolida respuestas con evidencia y abstenciones.
+- **Harness:** provee el entorno de ejecución, contexto verificable, sesiones, deadlines, cancelación, trazabilidad y fallbacks autorizados.
+- **PROXI:** evalúa políticas y presupuestos antes/durante/después, y registra decisiones. Ninguna decisión de orquestación de Master Mesh eleva permisos.
+- **Límite de dominios:** los agentes de DataGob y AYNIQ mantienen sus reglas, datos, owners y permisos; Master Mesh no entra directamente a Firestore de cada dominio.
+- **Interoperabilidad:** registro de capabilities y contratos desde el MVP; ADK para subagentes internos. A2A únicamente si hay fronteras reales entre plataformas/agentes, no por defecto.
+- **Entrega:** implementar inicialmente como módulos/puertos de arquitectura Hexagonal Slice dentro del backend piloto; extraer a servicio compartido solo si evals, cargas, gobernanza o reutilización real justifican la separación.
+- **API conceptual:** `ResolveCapabilities(intent, actor_scope)`, `PlanDelegation(capabilities, limits)`, `InvokeGovernedAgent(agent_ref, context)`, `AggregateEvidence(results)`; rutas concretas pendientes SDD-14 y no implican endpoints existentes.
+- **Contrato obligatorio:** cada invocación contiene `trace_id`, `run_id`, `agent_contract_version`, `actor_context_ref`, `resource_scope`, `policy_version` y límites de costo/tiempo. PROXI valida cada salto; no confiar en claims de un agente delegado.
+- **Reutilización futura:** otros productos podrán integrar Master Mesh mediante adaptadores, sin copiar agentes DataGob ni modificar las APIs originales.
+
 ## 3. Master Mesh y Harness: despliegue incremental
 
 **MVP fase 1:** `atlas_intake_orchestrator` y especialistas DataGob ya definidos en código funcionan como núcleo de intake; adaptarlos con `HarnessContext` tipado: `trace_id`, `run_id`, `session_id`, `actor_context_ref`, `project_id?`, `initiative_id?`, `agent_contract_version`, `policy_version`, `budget_context_ref`, `max_hops`, `deadline_at`. No solicitar a usuario elegir agente.
