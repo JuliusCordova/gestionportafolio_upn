@@ -24,7 +24,7 @@ class Project:
 
 class ProjectRepository(Protocol):
     def find_by_id(self, project_id: str) -> Project | None: ...
-    def list_all(self) -> tuple[Project, ...]: ...
+    def list_by_ids(self, project_ids: frozenset[str]) -> tuple[Project, ...]: ...
 
 
 class PrincipalRepository(Protocol):
@@ -39,8 +39,8 @@ class InMemoryProjectRepository:
     def find_by_id(self, project_id: str) -> Project | None:
         return self._projects.get(project_id)
 
-    def list_all(self) -> tuple[Project, ...]:
-        return tuple(self._projects.values())
+    def list_by_ids(self, project_ids: frozenset[str]) -> tuple[Project, ...]:
+        return tuple(self._projects[key] for key in sorted(project_ids) if key in self._projects)
 
 
 class InMemoryPrincipalRepository:
@@ -59,7 +59,7 @@ def authorized_projects(actor: Principal, repo: ProjectRepository) -> tuple[Proj
     if not actor.active or "project:read" not in actor.permissions:
         raise ScopeDenied()
     # Always filter in the application service BEFORE serialization.
-    return tuple(p for p in repo.list_all() if p.project_id in actor.project_scopes)
+    return repo.list_by_ids(actor.project_scopes)
 
 
 def authorized_project(actor: Principal, repo: ProjectRepository, project_id: str) -> Project | None:
