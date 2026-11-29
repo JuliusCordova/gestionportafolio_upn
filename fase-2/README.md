@@ -15,6 +15,7 @@ Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada,
 7. **SDD-11** — identidad Google OIDC, RBAC + ABAC, membresías, separación de funciones y pruebas de seguridad: [SDD-11](sdd/SDD-11-IDENTIDAD-ROLES-Y-AUTORIZACIONES.md) (especificación, no implementación).
 8. **SDD-12** — modelo de datos Firestore, compatibilidad DataGob, proyectos, membresías, índices, transacciones, auditoría y outbox: [SDD-12](sdd/SDD-12-MODELO-DATOS-FIRESTORE.md) (diseño, no base creada).
 9. **SDD-13** — BigQuery: modelo dimensional, KPIs de proyectos, outbox/ingestión, calidad de datos y AgentOps: [SDD-13](sdd/SDD-13-BIGQUERY-ANALITICA-Y-AGENTOPS.md) (especificación, no datasets creados).
+10. **SDD-14** — compatibilidad REST DataGob, endpoints nuevos de gestión de proyectos, autorización de inicio, eventos, estados, idempotencia y contratos de prueba: [SDD-14](sdd/SDD-14-CONTRATOS-API-EVENTOS-Y-ESTADOS.md) (diseño, sin endpoints implementados).
 
 ## Decisiones
 - **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
