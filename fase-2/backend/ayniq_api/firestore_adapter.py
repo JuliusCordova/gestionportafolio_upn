@@ -63,6 +63,7 @@ class FirestorePrincipalRepository:
 class FirestoreProjectRepository:
     """Only read exact allowlisted IDs; never stream every project then filter."""
     def __init__(self, database):
+        self.database = database
         self._projects = database.collection("projects")
 
     def find_by_id(self, project_id: str) -> Project | None:
