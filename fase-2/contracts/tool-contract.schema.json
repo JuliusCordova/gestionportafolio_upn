@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AYNIQ Tool Contract",
+  "description": "Contrato declarativo por herramienta; no demuestra instalación de controles",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "tool_id",
+    "status",
+    "operation",
+    "input_schema_ref",
+    "output_schema_ref",
+    "permission",
+    "side_effect",
+    "approval",
+    "audit",
+    "failure_policy"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "ayniq.tool-contract.v1"
+    },
+    "tool_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "implemented",
+        "tested",
+        "approved",
+        "retired"
+      ]
+    },
+    "operation": {
+      "type": "string"
+    },
+    "input_schema_ref": {
+      "type": "string"
+    },
+    "output_schema_ref": {
+      "type": "string"
+    },
+    "permission": {
+      "type": "object",
+      "required": [
+        "action",
+        "scope_check",
+        "resource_check"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "type": "string"
+        },
+        "scope_check": {
+          "type": "boolean"
+        },
+        "resource_check": {
+          "type": "boolean"
+        }
+      }
+    },
+    "side_effect": {
+      "enum": [
+        "read",
+        "derive_in_session",
+        "write_business_state"
+      ]
+    },
+    "approval": {
+      "enum": [
+        "none",
+        "human_confirmation",
+        "separate_human_approver"
+      ]
+    },
+    "audit": {
+      "type": "boolean"
+    },
+    "idempotency_key_required": {
+      "type": "boolean"
+    },
+    "expected_revision_required": {
+      "type": "boolean"
+    },
+    "failure_policy": {
+      "enum": [
+        "fail_closed",
+        "safe_fallback_read_only"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
