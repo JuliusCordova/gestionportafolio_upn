@@ -3,6 +3,7 @@ import os
 
 from .api import create_app
 from .firestore_adapter import build_firestore_repositories
+from .firestore_commands import FirestoreDirectProjectCommands
 
 
 def build_app():
@@ -15,7 +16,8 @@ def build_app():
         raise RuntimeError("Explicit GCP project and isolated Firestore database required")
     # The identity verifier in create_app also requires a Google OIDC audience.
     projects, principals = build_firestore_repositories(gcp_project, database_id)
-    return create_app(projects=projects, principals=principals)
+    commands = FirestoreDirectProjectCommands(projects.database)
+    return create_app(projects=projects, principals=principals, commands=commands)
 
 
 app = build_app()
