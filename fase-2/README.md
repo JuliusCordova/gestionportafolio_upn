@@ -1,0 +1,27 @@
+# Fase 2 — AYNIQ
+
+**Estado:** diseño aprobado para iniciar implementación; **no** implica software implementado ni Cloud Run desplegado.
+
+## Objetivo
+Construir **AYNIQ**, una variante de ATLAS DataGob con experiencia web renovada, siguiendo el estilo funcional/visual de SmartRoute AI y el patrón **Hexagonal Slice** de DevPattern, reutilizando la lógica, APIs y agentes verificados de `JuliusCordova/portafoliodatagob`. La variante académica vive en `JuliusCordova/gestionportafolio_upn`, rama `fase-2`; no modificar el producto fuente ni la rama `main` sin decisión separada.
+
+## Entregables de Fase 2
+1. Matriz de reutilización del backend y contratos: [01](01-MATRIZ-REUTILIZACION.md).
+2. Arquitectura objetivo, identidad, aislamiento y despliegue: [02](02-ARQUITECTURA-AYNIQ.md).
+3. Backlog técnico verificable, pruebas y criterios de aceptación: [03](03-BACKLOG-Y-GATES.md).
+
+## Decisiones
+- **Marca y Cloud Run:** `atlas-ayniq-web` (Next.js) y `atlas-ayniq-api` (FastAPI). Nombres **reservados/propuestos**, no creados.
+- **Persistencia:** Firestore aislado por ambiente (base o colección propia) y cuenta de servicio mínima; no apuntar a demandas del piloto original.
+- **Identidad:** acceso Google/OIDC con token verificado en servidor; autorización RBAC + control por recurso y auditoría; no confiar en cabeceras `X-ATLAS-USER`/`X-ATLAS-ROLES` llegadas directamente de internet.
+- **Gobierno:** agentes nunca aprueban una demanda ni asignan privilegios sin autorización humana y regla determinista.
+- **Implementación incremental:** mantener contratos OpenAPI, empezar por intake/backlog, luego scoring/comité, administración de identidades y observabilidad.
+- **DevPattern:** aplicar Hexagonal Slice a capacidades que se modifiquen sin refactor masivo antes de obtener una primera versión operativa.
+- **Plazo:** el plan académico vigente del proyecto es de seis semanas; este documento no afirma una nueva fecha de entrega.
+
+## Fuentes
+- [ATLAS DataGob — repositorio de software](https://github.com/JuliusCordova/portafoliodatagob)
+- [ATLAS OpenAPI 0.8.0](https://github.com/JuliusCordova/portafoliodatagob/blob/main/docs/api/openapi.yaml)
+- [ATLAS AuthZ](https://github.com/JuliusCordova/portafoliodatagob/blob/main/apps/api/src/atlas_datagob/services/authz.py)
+- [DevPattern Hexagonal Slice](https://github.com/JuliusCordova/DevPattern/tree/main/patterns/architecture/hexagonal-slice)
+- [SDD UPN — arquitectura objetivo](../sdd/05-ARQUITECTURA-HEXAGONAL.md)
