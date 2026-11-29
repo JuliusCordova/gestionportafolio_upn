@@ -44,10 +44,25 @@ jobs:
         run: python -m compileall -q ayniq_api tests
       - name: Tests
         run: python -m pytest -q tests --junitxml=pytest-results.xml
+      - name: Node.js for Firebase Emulator
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Java for Firestore Emulator
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Firestore Emulator integration
+        env:
+          GOOGLE_CLOUD_PROJECT: demo-ayniq-emulator
+        run: npx --yes firebase-tools@14 emulators:exec --project demo-ayniq-emulator --only firestore "python -m pytest -q tests/test_firestore_emulator.py --junitxml=pytest-emulator.xml"
       - name: Test report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: ayniq-backend-test-report
-          path: fase-2/backend/pytest-results.xml
+          path: |
+            fase-2/backend/pytest-results.xml
+            fase-2/backend/pytest-emulator.xml
           if-no-files-found: ignore
