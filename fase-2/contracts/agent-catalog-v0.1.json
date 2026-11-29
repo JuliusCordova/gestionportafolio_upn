@@ -1,0 +1,82 @@
+{
+  "catalog_version": "ayniq-agent-catalog-v0.1",
+  "status": "proposed",
+  "data_gob_observed": [
+    {
+      "agent_id": "atlas_intake_orchestrator",
+      "type": "adk_root",
+      "module": "agents/agent.py",
+      "status": "defined_in_source"
+    },
+    {
+      "agent_id": "atlas_data_readiness_agent",
+      "type": "adk_specialist",
+      "module": "agents/agent.py",
+      "status": "defined_in_source"
+    },
+    {
+      "agent_id": "atlas_architecture_validation_agent",
+      "type": "adk_specialist",
+      "module": "agents/agent.py",
+      "status": "defined_in_source"
+    },
+    {
+      "agent_id": "atlas_policy_controls_agent",
+      "type": "adk_specialist",
+      "module": "agents/agent.py",
+      "status": "defined_in_source"
+    },
+    {
+      "agent_id": "atlas_business_fact_extractor",
+      "type": "separate_adk_extractor",
+      "module": "agents/business_fact_extractor_agent.py",
+      "status": "defined_in_source"
+    }
+  ],
+  "ayniq_proposals": [
+    {
+      "agent_id": "ayniq_project_planning_assistant",
+      "autonomy": "L1_propose",
+      "tools": [
+        "project_read_context",
+        "propose_project_plan"
+      ],
+      "forbidden": [
+        "project_start",
+        "project_close",
+        "assign_role"
+      ]
+    },
+    {
+      "agent_id": "ayniq_project_status_assistant",
+      "autonomy": "L1_propose",
+      "tools": [
+        "project_read_context",
+        "summarize_project_status"
+      ],
+      "forbidden": [
+        "update_progress",
+        "change_status",
+        "approve_close"
+      ]
+    },
+    {
+      "agent_id": "ayniq_risk_assistant",
+      "autonomy": "L1_propose",
+      "tools": [
+        "project_read_context",
+        "suggest_project_risks"
+      ],
+      "forbidden": [
+        "create_risk_without_confirmation",
+        "cancel_project",
+        "update_permissions"
+      ]
+    }
+  ],
+  "references": {
+    "source_agentops_contract": "atlas.agentops.v1@1.1.0",
+    "source_sql": "data/agent_governance/bigquery_schema_v1.sql",
+    "note": "Los IDs propuestos no implican agentes implementados"
+  }
+}
