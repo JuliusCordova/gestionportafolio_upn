@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AYNIQ Agent Contract",
+  "description": "Esquema objetivo de Agent Contract v1; no constituye un runtime ni registro de agentes desplegados",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "agent_id",
+    "status",
+    "runtime",
+    "mission",
+    "ownership",
+    "autonomy",
+    "allowed_tools",
+    "forbidden_actions",
+    "inputs",
+    "outputs",
+    "execution",
+    "safety"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "ayniq.agent-contract.v1"
+    },
+    "agent_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{2,63}$"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "implemented",
+        "tested",
+        "approved",
+        "retired"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "module": {
+          "type": "string"
+        },
+        "code_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "framework",
+        "model_policy"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "framework": {
+          "enum": [
+            "google_adk",
+            "deterministic_tool",
+            "other"
+          ]
+        },
+        "model_policy": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "environment": {
+          "type": "string"
+        }
+      }
+    },
+    "mission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "purpose",
+        "scope"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 10
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ownership": {
+      "type": "object",
+      "required": [
+        "business_owner_role",
+        "technical_owner_role"
+      ],
+      "properties": {
+        "business_owner_role": {
+          "type": "string"
+        },
+        "technical_owner_role": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "autonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "writes_to_systems",
+        "human_approval_required"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "L0_read_only",
+            "L1_propose",
+            "L2_execute_with_confirmation"
+          ]
+        },
+        "writes_to_systems": {
+          "type": "boolean"
+        },
+        "human_approval_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "allowed_tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "forbidden_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "inputs": {
+      "type": "object",
+      "required": [
+        "schema_ref",
+        "trusted_context_fields"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_ref": {
+          "type": "string"
+        },
+        "trusted_context_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "required": [
+        "schema_ref",
+        "requires_source_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_ref": {
+          "type": "string"
+        },
+        "requires_source_refs": {
+          "type": "boolean"
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "required": [
+        "timeout_ms",
+        "retry_policy",
+        "idempotency"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "retry_policy": {
+          "enum": [
+            "none",
+            "bounded_safe_only"
+          ]
+        },
+        "idempotency": {
+          "enum": [
+            "not_applicable",
+            "required_for_mutations"
+          ]
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorization_policy",
+        "untrusted_input_policy",
+        "data_classification",
+        "audit_policy"
+      ],
+      "properties": {
+        "authorization_policy": {
+          "type": "string"
+        },
+        "untrusted_input_policy": {
+          "type": "string"
+        },
+        "data_classification": {
+          "enum": [
+            "public",
+            "internal",
+            "confidential",
+            "restricted"
+          ]
+        },
+        "audit_policy": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
