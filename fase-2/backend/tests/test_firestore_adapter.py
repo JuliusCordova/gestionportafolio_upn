@@ -119,7 +119,7 @@ def test_missing_project_and_invalid_id_do_not_read_outside_scope():
     {"progress_reported_pct": -2},
 ])
 def test_corrupt_project_record_is_rejected(change):
-    fake = FakeFirestore(projects={"p-001": project("p-001", **change)})
+    fake = FakeFirestore(projects={"p-001": {**project("p-001"), **change}})
     with pytest.raises(InvalidStoredRecord):
         FirestoreProjectRepository(fake).find_by_id("p-001")
 
