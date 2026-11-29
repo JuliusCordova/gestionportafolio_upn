@@ -2,10 +2,12 @@
 from dataclasses import asdict
 from typing import Annotated
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Query
+from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
 from .auth import IdentityVerifier, default_verifier, resolve_actor
+from .firestore_adapter import InvalidStoredRecord
 from .domain import (
     InMemoryPrincipalRepository, InMemoryProjectRepository,
     Principal, PrincipalRepository, Project, ProjectRepository,
@@ -44,7 +46,12 @@ def create_app(
     project_repo = projects if projects is not None else InMemoryProjectRepository()
     principal_repo = principals if principals is not None else InMemoryPrincipalRepository()
     identity = verifier if verifier is not None else default_verifier()
-    app = FastAPI(title="AYNIQ API", version="0.1.0")
+    app = FastAPI(title="AYNIQ API", version="0.2.0")
+
+    @app.exception_handler(InvalidStoredRecord)
+    def invalid_store_record(_: Request, exc: InvalidStoredRecord):
+        # Avoid exposing persisted private values or field names to the client.
+        return JSONResponse(status_code=503, content={"detail": "Project data temporarily unavailable"})
 
     def actor_from_bearer(authorization: Annotated[str | None, Header()] = None) -> Principal:
         if not authorization:
