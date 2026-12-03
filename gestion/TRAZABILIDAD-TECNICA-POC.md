@@ -10,6 +10,27 @@ Se copiaron **8 archivos exactos** desde `portafoliodatagob/main` a [evidencias/
 
 Se preparó una [simulación académica de noviembre](../evidencias/simulacion-academica-noviembre/README.md), con matriz de pruebas referencial del 07/11, cronología DEF-01/despliegue y ejercicio de gate del 23/11. **Es un caso didáctico elaborado el 03/12, no una ejecución real de noviembre**, y se conserva separada del archivo histórico original de agosto.
 
+## Modalidad de colaboración y revisión técnica — declaración del director del proyecto
+
+**Fuente:** declaración del director del proyecto facilitada el 03/12/2026. **Naturaleza:** testimonio de gestión académica, **aún no cotejado con repositorios locales, entregables o constancias individuales**.
+
+- **Base de trabajo:** el director del proyecto, **Julio César Córdova Díaz**, publicó en GitHub los documentos técnicos y funcionales de referencia. **Jorge Luis Caballero Andrada y Oliver Jhonatan Cueva López** utilizaron esa documentación como insumo para sus actividades de AI Engineering.
+- **Entorno de ejecución:** según lo declarado, los desarrollos se efectuaron en **entornos locales individuales**. Por tanto, la ausencia de commits de Jorge y Oliver en el repositorio remoto **no implica automáticamente ausencia de trabajo**; tampoco demuestra por sí sola la existencia de desarrollos no entregados.
+- **Revisión:** según la misma declaración, **Julio revisó posteriormente el trabajo realizado**. Esta revisión académica debe distinguirse de un PR aprobado, una auditoría de calidad formal, un gate ejecutado o una aceptación firmada.
+- **Alcance:** la declaración explica la colaboración del equipo y el origen de los insumos; **no demuestra que los entregables locales se hayan incorporado al producto desplegado** ni asigna por sí misma un commit o una revisión Cloud Run.
+
+### Matriz de respaldo pendiente
+
+| Control | Evidencia que permitiría verificarlo | Estado |
+|---|---|---|
+| Documentación base publicada por Julio | Archivo, ruta y commit SHA de especificaciones en GitHub | Repositorios identificados; asignación de documentos específicos por validar |
+| Trabajo local de Jorge | Carpeta/código o paquete con fecha, capturas o reporte de ejecución y prueba | Declaración de dirección; artefacto local no aportado aquí |
+| Trabajo local de Oliver | Carpeta/código o paquete con fecha, capturas o reporte de ejecución y prueba | Declaración de dirección; artefacto local no aportado aquí |
+| Revisión realizada por Julio | Checklist, comentarios, correo, cambios solicitados, acta o constancia de revisión | Declaración de dirección; detalle de revisión por vincular |
+| Integración a baseline / despliegue | Diff, commit, release, image digest o revisión Cloud Run | Pendiente |
+
+**Criterio académico de trazabilidad:** se permiten entregables locales y revisión del director como forma de colaboración; para verificar resultados técnicos, anexar el entregable local y la evidencia de revisión sin atribuir a noviembre las pruebas históricas del producto de referencia.
+
 ## Preexistencia frente al trabajo de la PoC
 El repositorio técnico **existía antes del inicio académico**. Sus especificaciones y software son **base reutilizada**, no evidencia automática de desarrollo del Grupo 5 durante octubre–noviembre. La documentación publicada después tampoco demuestra retroactivamente una corrección antigua.
 
