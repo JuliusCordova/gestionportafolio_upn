@@ -14,6 +14,8 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 
 **Uso académico de fechas:** [simulación de validaciones ambientada en noviembre](../evidencias/simulacion-academica-noviembre/README.md), elaborada el 03/12, con cronología y gate didácticos separados de las evidencias originales de agosto. No se afirma que fueron ejecutados en noviembre.
 
+**Modalidad de trabajo declarada por el director del proyecto:** Julio publicó en GitHub documentos que sirvieron de base a Jorge y Oliver; estos desarrollaron en sus respectivos entornos locales y Julio revisó posteriormente los trabajos. Esta modalidad explica por qué las contribuciones individuales pueden no aparecer como commits directos en GitHub. Es una **declaración del director**, pendiente de cotejo con entregables locales y constancias de revisión, no una validación automática de implementación o gate. Véase [trazabilidad técnica](TRAZABILIDAD-TECNICA-POC.md).
+
 ## Estado por área
 
 | Dimensión | Situación al corte | Evidencia |
