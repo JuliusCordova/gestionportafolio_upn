@@ -6,7 +6,7 @@
 
 | ID | Prioridad | Requisito | Situación observada | Acción/evidencia necesaria | Cierre |
 |---|---|---|---|---|---|
-| B01 | Crítica | Trazabilidad de código y trabajo del equipo | Repositorio técnico preexistente; no hay vínculo de commits para DEF-01, QA y despliegues de noviembre | Evidencia de corrección, CI, Cloud Run revisions, hashes, autores y comparación antes/después ([matriz técnica](TRAZABILIDAD-TECNICA-POC.md)) | Abierto |
+| B01 | Crítica | Trazabilidad de código y trabajo del equipo | **8 artefactos históricos originales copiados y cotejados** ([índice](../evidencias/software-referencia/README.md)); faltan commits o pruebas del trabajo de noviembre, DEF-01, QA y despliegues | Conseguir revisiones Cloud Run, CI, autoría, logs y comparación antes/después ([matriz técnica](TRAZABILIDAD-TECNICA-POC.md)) | **Parcial: baseline heredado verificado** |
 | B02 | Crítica | Gestión del cambio de tiempo | **S7 de nivelación adoptada y documentada**, preservando línea base S1–S6; fechas 23–24/11 reportadas aún sin respaldo primario | Verificar gate/cierre, horas adicionales si las hubo y conformidad formal del [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md) | **Parcial** |
 | B03 | Alta | Costos y valor ganado XV | AC ilustrativo S/ 94,300 sustituido por **AC académico aprovisionado S/ 17,540.38** en nuevos documentos; CPI 0.975 sin sustento tras cambio | Conciliar EV/PV/BAC del informe original y calcular CPI/CV/SPI sin comparar alcances distintos ([EVM](VALOR-GANADO-POC.md)) | Parcial |
 | B04 | Alta | Video 22.1 | Sin URL y tabla real mm:ss | [Registrar vínculo y capítulos](VIDEO-DEMO-22-1.md) | Abierto |
@@ -19,7 +19,7 @@
 | B11 | Media | Revisiones cruzadas con otro equipo | [Trazabilidad](TRAZABILIDAD-UPN.md) señala pendiente | Acta/lista de comentarios real o declarar no realizada | Abierto |
 | B12 | Alta | Composición del equipo | S02 tiene cinco integrantes; modelo de 2 FTE fue distribuido entre cuatro; retiro de Robinson propuesto pero parche no compartido | Verificar roster definitivo, dos AI Engineers nominales y autoría; no borrar historia sin fuente | Abierto |
 | B13 | Media | Carpeta compartida de evidencias | S02/README mencionan carpeta sin URL | Añadir enlace con permisos apropiados o identificar ubicación final | Abierto |
-| B14 | Alta | Métricas UAT, scoring y OIDC | El diagnóstico afirma evidencia en informe final, pero no fue cotejada aquí | Relacionar fuente, pruebas, resultados y criterios CA; no marcar completado solo por mención | Abierto |
+| B14 | Alta | Métricas UAT, scoring y OIDC | Smoke histórico agosto `failed=0`, bloqueo viewer `403` con auth `header/static`; **no acredita OIDC ni UAT de noviembre** | Relacionar evidencia específica de PoC, resultados UAT/weights y OIDC con CA; ver [índice histórico](../evidencias/software-referencia/README.md) | **Parcial: antecedentes copiados** |
 | B15 | Media | Reuniones de cierre posteriores al 19/11 | Cuatro minutas están como borradores | Confirmar fecha, participantes, decisiones o registrar no celebradas ([issue #5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5)) | Abierto |
 
 ## Puertas para cierre
