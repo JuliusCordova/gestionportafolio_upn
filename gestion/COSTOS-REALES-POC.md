@@ -1,3 +1,5 @@
+**FUENTE VIGENTE — INFORME FINAL WORD v2:** [Conciliación](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md). La Tabla 30 p.45 contiene un presupuesto académico de **AI Engineer 240 h (S/4,500) + Arquitecto 240 h (S/6,000)** y total **S/17,540.38**; la Tabla 28 p.44 conserva **S/110,000** total y **S/102,000** de línea base comercial. En roles académicos, Julio = GP y líder técnico, Oliver = analista funcional, Jorge = calidad, Nicol = negocio/cambio. La asignación nominal de *capacidad equivalente* de este archivo es una adaptación presupuestaria y no se debe confundir con el RACI del informe. EVM vigente S6 CPI/SPI 0.97, S7 1.00 modelado (horas adicionales por confirmar).
+
 # Fase 1 — costos académicos aprovisionados de la PoC y estimación referencial del desarrollo futuro
 
 **Proyecto académico:** ATLAS DataGob / UPN Grupo 5 (alcance de PoC y futura evolución AYNIQ).  
