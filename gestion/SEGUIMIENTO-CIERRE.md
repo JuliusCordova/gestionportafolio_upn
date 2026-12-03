@@ -1,5 +1,7 @@
 # Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
 
+**Fuente original prevalente:** Word `S02_Grupo5_Taller2 (2).docx` v1.1, 24/10/2026. La ficha histórica registra cinco integrantes, S1–S6 y presupuesto S/110,000; las listas de cuatro y S7 son actualizaciones posteriores. [Conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
+
 **Corte documental:** 03/12/2026 · **Línea base:** 6 semanas · **Nivelación documental:** S7 acordada por el equipo · **Fuente:** [PLAN-6-SEMANAS](PLAN-6-SEMANAS.md), [S02 Taller 2](../entregas/S02_Taller2.md) · **Estado:** tablero documental GitHub + Issues, **no** vista GitHub Projects ni captura del tablero.
 
 ## Tablero de seguimiento (Kanban en repositorio)
