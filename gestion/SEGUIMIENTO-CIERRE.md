@@ -76,8 +76,8 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 - [Modelo financiero documentado](COSTOS-REALES-POC.md) actualizado con **S/ 2,000 de capacitación RPH**, imputados provisionalmente a la semana 6 de la PoC.
 - **PoC (6 semanas): AC académico aprovisionado S/ 17,540.38**, acordado por el equipo para su escenario de ejecución, que incluye recurso técnico, provisión de carga laboral, GCP, IA y capacitación. **No equivale a comprobantes ni pagos realizados**.
-- **Industrialización futura (4 semanas): S/ 11,327.00** proyectados, fuera del AC de la PoC.
-- **Total presupuestado y proyectado: S/ 28,867.38** (PoC aprovisionada + industrialización futura).
+- **Fase 2 — desarrollo futuro:** se prevé un bloque preliminar de industrialización de 4 semanas, S/ 11,327.00 proyectados. Es solo una parte referencial del desarrollo futuro y queda fuera del AC de la PoC.
+- **Suma parcial de referencia: S/ 28,867.38** (PoC aprovisionada + bloque de industrialización futuro). No representa el presupuesto completo de la Fase 2.
 - [FIN-AC #7](https://github.com/JuliusCordova/gestionportafolio_upn/issues/7): registrar base de costo académico aprovisionado y conciliar evidencias contables opcionales; recalcular CPI solo con EV comparable y actualizar curva S.
 - [ ] Obtener recibo por honorarios de S/ 2,000 y evidencia de servicio de capacitación realizado; **no asignar automáticamente el 40% de carga laboral a este tercero**.
 
@@ -89,7 +89,7 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 - [Curva S por semana](CURVA-S-POC.md) · [datos CSV](curva-s-ac-aprovisionado.csv).
 - [Informe de estado de cierre](INFORME-ESTADO-CIERRE.md).
 - [Acta de entrega Fase 1, borrador sujeto a validación](../entregas/ACTA-ENTREGA-POC.md).
-- Industrialización de cuatro semanas = **Fase 2 proyectada**, fuera del AC de Fase 1.
+- **Fase 2 es desarrollo futuro**, aún sin alcance ni presupuesto integral aprobado; cuatro semanas de industrialización = **componente estimado**, fuera del AC de Fase 1.
 
 ## Criterios de cierre
 
