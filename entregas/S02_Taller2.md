@@ -114,24 +114,24 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 | 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Julio (arquitectura), Jorge y Oliver (AI Engineering); autor de despliegue por comprobar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
 
 ## Ficha 5. Recursos y responsabilidades
-**Organigrama posterior a la actualización de nómina (NO equivale a la Ficha 5 original del Word):** Sponsor ficticio → GP y arquitecto (Julio) → análisis funcional/AI Engineering (Oliver), QA/AI Engineering (Jorge) y negocio/cambio (Nicol). **Roles presupuestarios identificados; autoría de despliegues y entregas técnicas pendiente de verificar con pruebas y registros**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
+**Organigrama académico al cierre (Informe Final v2, §3.4 y Tabla 47):** sponsor ficticio → Julio (GP, facilitador y líder técnico/arquitectura GCP), Oliver (analista funcional), Jorge (analista de calidad), Nicol (analista de negocio y gestión del cambio). El documento fue actualizado después de S02; **prevalece el RACI del Informe Final v2** para el cierre. La capacidad financiera AI Engineer del modelo de costos **no equivale a reasignación del RACI académico**, ni acredita por sí misma autoría de despliegues.
 
-**RACI (R ejecuta, A único por fila, C consulta, I informado):**
+**RACI académico de cierre — según Informe Final v2, Tabla 47** (R ejecuta, A responde por aprobación, C consulta, I informado):
 
-| Entregable | Sponsor ficticio | Julio | Oliver | Jorge | Nicol | Ejecución técnica pendiente |
-|---|---|---|---|---|---|---|
-| Acta 1.1.1 | A | R | I | I | I | — |
-| Alcance/EDT 1.2.1 | A | R | C | I | C | — |
-| Specs 2.1 | I | A | R | C | C | — |
-| Arquitectura 2.2 | I | A/R | C | C | C | — |
-| Sprint 1 3.1 | I | A | R (capacidad AI) | R (capacidad AI) | I | — |
-| Sprint 2 3.2 | I | A | R (capacidad AI) | R (capacidad AI) | I | — |
-| Pruebas UAT 3.3 | I | A | C | R | C | — |
-| Gate 4.1 | A | C | I | R (QA) | I | **R despliegue por designar** |
-| Capacitación y guías 5.1–5.3 | I | A | C | I | R | — |
-| Cierre 5.4 | A | R | C | C | C | — |
+| Entregable | Sponsor ficticio | Julio | Oliver | Jorge | Nicol |
+|---|---|---|---|---|---|
+| Acta / constitución 1.1.1 | A | R | I | I | I |
+| Alcance, EDT y cronograma 1.2.1 | A | R | C | I | C |
+| Specs 2.1 | I | A | R | C | C |
+| Diseño de arquitectura e identidad 2.2 | I | A/R | C | C | I |
+| Sprint 1 3.1 | I | A/R | C | C | I |
+| Sprint 2 3.2 | I | A/R | C | C | I |
+| Pruebas integrales y UAT 3.3 | I | A | C | R | C |
+| Despliegue y gate 4.1 | A | R | I | R (pruebas/evidencia) | I |
+| Capacitación y guías 5.1–5.3 | I | A | C | I | R |
+| Acta de entrega y cierre 5.4 | A | R | C | C | C |
 
-**Nota de control de RACI:** se mantiene **un solo A** por entregable. La asignación de responsables técnicos corresponde al modelo de roles indicado por el equipo, pero **no acredita que realizaron cada desarrollo, gate o despliegue**. La autoría y ejecución real siguen sujetas a prueba.
+**Nota de jerarquía:** el informe v2 asigna a Julio la responsabilidad técnica de arquitectura, incrementos y despliegue; a Jorge calidad; a Oliver especificación funcional; a Nicol negocio/cambio. Las **240 h de arquitectura y 240 h de AI Engineering** del costeo son capacidades técnicas equivalentes, **no porcentajes de contribución ni dedicación real**. El sponsor y PO son actores ficticios de la simulación académica. **Un A por entregable.**
 
 **Rol GP:** planifica alcance, plazo y costo; lidera acuerdos y revisiones; gestiona interesados, bloqueos, presupuesto, riesgos y acta final; reporta al sponsor. Requiere conocimientos PMBOK, ágil y liderazgo.
 
