@@ -90,7 +90,7 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 ## Documentación financiera y acta de entrega — Fase 1
 
-- [Valor ganado y AC académico aprovisionado S/ 17,540.38](VALOR-GANADO-POC.md) — CPI pendiente EV/PV comparables.
+- [Valor ganado y AC académico aprovisionado S/ 17,540.38](VALOR-GANADO-POC.md) — PV de base académica y EV simulado; **CPI/SPI S6 de escenario = 0.80**, no desempeño real certificado.
 - [Curva S por semana](CURVA-S-POC.md) · [datos CSV](curva-s-ac-aprovisionado.csv).
 - [Informe de estado de cierre](INFORME-ESTADO-CIERRE.md).
 - [Acta de entrega Fase 1, borrador sujeto a validación](../entregas/ACTA-ENTREGA-POC.md).
