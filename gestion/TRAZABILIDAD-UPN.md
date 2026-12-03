@@ -1,5 +1,5 @@
 # Matriz de trazabilidad académico → SDD → evidencia
-**Fuente primaria académica: guías resueltas Grupo 5 de semanas 01 y 02 recibidas el 24/10/2026.** Versión normalizada no sustituye archivo DOCX original entregado en Blackboard.
+**Fuente primaria académica prevalente: Word `S02_Grupo5_Taller2 (2).docx` v1.1 fechado 24/10/2026.** Las adaptaciones Markdown posteriores **no sustituyen los hechos del Word original**. Consultar [conciliación de contradicciones](CONCILIACION-WORD-S02-FASE1-2026-12-03.md): nómina histórica de cinco (incluye líder técnico), nómina vigente posterior de cuatro, seis semanas, presupuesto S/110,000, firma y revisiones pendientes de acreditación.
 
 ## 1. Elementos que solicita la UPN
 | Guía | Ficha o criterio | Artefacto GitHub UPN | Relación con SDD | Estado |
@@ -47,7 +47,7 @@
 - **Resuelto:** sponsor es cargo ficticio conforme a la guía; el estado de firma es simulado/sin firma real, no se inventa identidad.
 - **Conservado por instrucción:** payback 1.5 años **(est.)** como supuesto ficticio; flujo original anual no lo demuestra de manera exacta.
 - **Conciliado:** los dos desglose de S/ 110,000 son vistas alternativas de la misma inversión, no adiciones.
-- **Pendiente:** URL real tablero GitHub Projects, carpeta compartida, evidencias individuales del curso y revisión cruzada.
+- **Pendiente según Word Fichas 1, 6 y 7:** URL real tablero GitHub Projects, carpeta compartida `APS_Grupo5`, capturas individuales y revisión por otro equipo. El Word tiene ✔ de autorrevisión en Ficha 6, pero **columnas del revisor y observaciones vacías**; no declarar revisión externa realizada.
 - **Pendiente:** contraste API-01..12 con OpenAPI real antes de implementar; validar pesos del scoring y mecanismo final de OIDC con el equipo.
 - **Pendiente:** aceptación del sponsor se representa solo como ejercicio simulado y no como acuerdo de una entidad externa.
 
