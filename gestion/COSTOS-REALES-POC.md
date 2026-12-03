@@ -1,4 +1,4 @@
-# Acápite financiero — costos reales aprovisionados de la PoC académica y proyección de industrialización
+# Fase 1 — costos académicos aprovisionados de la PoC y estimación referencial del desarrollo futuro
 
 **Proyecto académico:** ATLAS DataGob / UPN Grupo 5 (alcance de PoC y futura evolución AYNIQ).  
 **Fecha de elaboración:** 03/12/2026. **Versión:** 1.2 — línea base académica de costos aprovisionados, validada como criterio de presentación por el equipo.  
@@ -106,7 +106,7 @@ Para facilitar la curva S y la comparación financiera, los **costos técnicos r
 
 **Nota técnica para curva S:** esta es la curva del **AC académico aprovisionado**, con gastos técnicos distribuidos por semana y capacitación provisionada en S6. **No es evidencia de desembolsos semanales reales**. Para presentar curva S completa y CPI se requiere PV y EV por semana sobre la misma línea base.
 
-## 7. Industrialización — cuatro semanas futuras, NO AC de la PoC
+## 7. Desarrollo futuro (Fase 2) — estimación preliminar de industrialización, cuatro semanas; NO AC de la PoC
 
 | Partida | Proyección |
 |---|---:|
@@ -120,7 +120,7 @@ Para facilitar la curva S y la comparación financiera, los **costos técnicos r
 
 **Gemini productivo, supuesto de volumen:** 5,000 solicitudes de negocio/mes × 3 llamadas/solicitud = 15,000 llamadas/mes; 3,000 tokens de entrada y 1,000 de salida por llamada; costo base USD 51.00/mes + 20% de contingencia (USD 10.20) = USD 61.20/mes. No incluye operación continua después de estas cuatro semanas ni soporte de producción posterior.
 
-**Costo económico modelado total de 10 semanas: S/ 28,867.38** (S/ 17,540.375 + S/ 11,327.00, con redondeo al mostrar). No describir este importe como AC o costo ya ejecutado.
+**Escenario económico ampliado, Fase 1 + componente estimado de Fase 2, 10 semanas: S/ 28,867.38** (S/ 17,540.375 + S/ 11,327.00, con redondeo al mostrar). No describir este importe como AC o costo ya ejecutado.
 
 ## 8. Tratamiento de AC, CPI, CV, curva S y entregables académicos
 
@@ -165,12 +165,12 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 
 - **Costo real aprovisionado (contexto académico):** importe calculado y asumido por el equipo para reflejar el esfuerzo y servicios del piloto; S/ 17,540.38 en seis semanas. Es el **AC académico del ejercicio**, no una declaración de pago.
 - **Costo efectivo documentado:** salida o devengo sustentado por nómina, facturas, recibos y métricas; aún no proporcionado.
-- **Industrialización:** S/ 11,327.00 para cuatro semanas futuras, **no ejecutadas ni incluidas en el AC**.
+- **Fase 2 — desarrollo futuro:** incluye como **componente preliminar** cuatro semanas de industrialización por S/ 11,327.00, **no ejecutadas ni incluidas en el AC**. Esta previsión **no delimita todo el alcance, duración ni presupuesto de Fase 2**, que se definirán por un SDD/roadmap y presupuesto propios.
 - **Capacitación:** S/ 2,000 provisionados bajo modalidad RPH como costo directo; **no se ha declarado recibo emitido o pagado** y no se carga 40% adicional.
 - **Resultados de capacitación:** 14/16 asistentes y 4.4/5 satisfacción siguen siendo cifras **ilustrativas**, no resultados constatados.
 
 ## 10. Conclusión utilizable en el informe final
 
-> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, distribuida entre cuatro miembros del equipo. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado requieren EV comparable. La evolución a producción requiere cuatro semanas adicionales, con **S/ 11,327.00 proyectados**, excluidos del AC de la PoC.
+> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, distribuida entre cuatro miembros del equipo. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado requieren EV comparable. Se contempla como referencia preliminar un bloque de industrialización de cuatro semanas y **S/ 11,327.00 proyectados** dentro del **desarrollo futuro (Fase 2)**; este monto no representa el presupuesto completo de Fase 2 ni entra al AC de la PoC.
 
 **Responsable de consolidación:** GP / Grupo 5. **Control de calidad documental:** la aprobación de la provisión académica por el equipo no equivale a facturas, pagos, firmas de sponsor, asistencia ni métricas de aprendizaje verificadas.  
