@@ -1,12 +1,11 @@
 # Semana 02 — Taller 2 | Equipo, acta, interesados, alcance y recursos
-**Grupo 5 · Versión normalizada 1.1 · 24/10/2026**. Organización, patrocinio y presupuesto de **simulación académica**.
+**Grupo 5 · Línea base S02 de 24/10/2026; nómina y RACI actualizados el 03/12/2026 para fase-1.** Organización, patrocinio y presupuesto de **simulación académica**.
 
 ## Ficha 1. Acuerdo de equipo
 | Integrante | Responsabilidad |
 |---|---|
 | Julio César Córdova Díaz | Gerencia de proyecto |
 | Oliver Jhonatan Cueva López | Análisis funcional |
-| Robinson Eduardo Guevara Ángeles | Arquitectura GCP y liderazgo técnico |
 | Jorge Luis Caballero Andrada | Aseguramiento de calidad |
 | Nicol Grijaldo Chicana Chicana | Negocio, stakeholders y cambio |
 
@@ -29,7 +28,7 @@
 - **Objetivo de tiempo:** gate Go/Conditional Go/No-Go en semana 6.
 - **Objetivo de costo:** no superar S/ 110,000 del escenario.
 - **Factores críticos:** specs aprobadas semana 1; PO disponible para revisión en 2 días; cuentas GCP y Seguridad autorizadas.
-- **Restricciones:** 6 semanas, S/ 110,000, cinco integrantes parciales (lunes-viernes 19–22 y sábados 9–13, est.).
+- **Restricciones:** 6 semanas, S/ 110,000, cuatro integrantes parciales (lunes-viernes 19–22 y sábados 9–13, est.).
 - **Supuestos:** sponsor/PO validan, Seguridad permite IdP existente antes de S2, Data Owners prueban, GCP disponible S1.
 - **Organizaciones:** Grupo 5 (equipo de ejecución), organización piloto ficticia (cliente), Seguridad TI simulada (aprobador) y Google Cloud (plataforma tecnológica).
 - **Autoridad del GP:** asignación de trabajo y gestión de entregables bajo alcance aprobado; cambios de línea base se elevan al sponsor.
@@ -110,33 +109,35 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 ### Diccionario de tres paquetes
 | Código | Objetivo | Requisitos | Recursos | Dependencias | Aceptación | Supuestos/restricciones |
 |---|---|---|---|---|---|---|
-| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Robinson, Nicol | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
-| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Robinson, Jorge | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
-| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Robinson, Jorge; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
+| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Nicol; apoyo técnico por asignar | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
+| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Jorge; desarrollo técnico por asignar | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
+| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Jorge; despliegue técnico por asignar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
 
 ## Ficha 5. Recursos y responsabilidades
-**Organigrama:** Sponsor → GP (Julio) → líder técnico (Robinson), analista funcional (Oliver), calidad (Jorge) y negocio/cambio (Nicol). Sponsor reporta al comité estratégico ficticio.
+**Organigrama actualizado:** Sponsor ficticio → GP (Julio) → analista funcional (Oliver), calidad (Jorge) y negocio/cambio (Nicol). La responsabilidad de coordinación técnica/GCP queda **pendiente de asignación nominal y validación**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
 
 **RACI (R ejecuta, A único por fila, C consulta, I informado):**
 
-| Entregable | Sponsor | Julio | Robinson | Oliver | Jorge | Nicol |
+| Entregable | Sponsor ficticio | Julio | Oliver | Jorge | Nicol | Ejecución técnica pendiente |
 |---|---|---|---|---|---|---|
-| Acta 1.1.1 | A | R | I | I | I | I |
-| Alcance/EDT 1.2.1 | A | R | C | C | I | C |
-| Specs 2.1 | I | A | C | R | C | C |
-| Arquitectura 2.2 | I | A | R | C | I | I |
-| Sprint 1 3.1 | I | A | R | C | C | I |
-| Sprint 2 3.2 | I | A | R | C | C | I |
-| Pruebas UAT 3.3 | I | A | C | C | R | C |
-| Gate 4.1 | A | C | R | I | R | I |
-| Capacitación y guías 5.1–5.3 | I | A | C | C | I | R |
-| Cierre 5.4 | A | R | C | C | C | C |
+| Acta 1.1.1 | A | R | I | I | I | — |
+| Alcance/EDT 1.2.1 | A | R | C | I | C | — |
+| Specs 2.1 | I | A | R | C | C | — |
+| Arquitectura 2.2 | I | A | C | C | C | **R por designar** |
+| Sprint 1 3.1 | I | A | C | C | I | **R por designar** |
+| Sprint 2 3.2 | I | A | C | C | I | **R por designar** |
+| Pruebas UAT 3.3 | I | A | C | R | C | — |
+| Gate 4.1 | A | C | I | R (QA) | I | **R despliegue por designar** |
+| Capacitación y guías 5.1–5.3 | I | A | C | I | R | — |
+| Cierre 5.4 | A | R | C | C | C | — |
+
+**Nota de control de RACI:** se mantiene **un solo A** por entregable; los **R técnicos pendientes no son nombramientos efectivos**. El gerente debe designarlos entre los cuatro integrantes y validar capacidad y evidencias antes de marcar esos entregables como cerrados.
 
 **Rol GP:** planifica alcance, plazo y costo; lidera acuerdos y revisiones; gestiona interesados, bloqueos, presupuesto, riesgos y acta final; reporta al sponsor. Requiere conocimientos PMBOK, ágil y liderazgo.
 
-**Rol líder técnico:** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
+**Rol técnico por asignar:** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
 
-**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); líder técnico S1 a gate S6 (Gemini/ADK/GCP); calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
+**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); responsabilidad técnica S1 a gate y nivelación S7 (Gemini/ADK/GCP), asignación nominal pendiente; calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
 
 ## Fichas 6 y 7
 Checklist cruzada requiere revisión del otro equipo y sus observaciones; no inventar revisión. Captura individual del curso autoinstructivo permanece **pendiente**. Conservarlas como evidencias separadas.
