@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- [Asignación de responsables de los issues #2–#7](gestion/ASIGNACION-ISSUES-CIERRE-FASE1.md): Julio como coordinador GitHub, responsables funcionales individualizados; evidencias aún pendientes.
 - [Expediente de actas de Fase 1 — seis borradores de coordinación y gate](gestion/actas-cierre/README.md) (19, 23, 24, 26/11 y 01, 03/12); sin atribuir reuniones ni aprobaciones no verificadas.
 - [Contribuciones individuales obligatorias: Oliver, Jorge y Nicol](gestion/CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md) — issues #8–#10, commits y PR desde sus respectivas cuentas, revisión posterior del GP; pendientes de ejecución personal.
 - [Control documental de nómina Fase 1 (4 integrantes)](gestion/CONTROL-CAMBIO-NOMINA-FASE1-2026-12-03.md) — actualización de integrantes, RACI y anexos, con responsabilidades técnicas pendientes de designar.
