@@ -20,9 +20,9 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del presupue
 | Participantes que distribuyen esfuerzo | 4 personas | Nómina vigente de fase-1 actualizada a cuatro integrantes; validar horas nominales |
 | Capacidad total | 2 FTE equivalentes | Declaración del equipo |
 | AI Engineer | 1 FTE, distribuido | Confirmado como capacidad equivalente |
-| Arquitecto de Soluciones | 1 FTE, distribuido | Confirmado como capacidad equivalente |
-| Participantes en arquitectura | Julio César Córdova Díaz y Nicol Grijaldo Chicana Chicana | Declaración del equipo |
-| Participantes en AI Engineering | Otros 2 integrantes | Identificación nominal pendiente |
+| Arquitecto de Soluciones | 1 FTE equivalente, Julio César Córdova Díaz | Rol confirmado; horas reales por contrastar |
+| Responsable de arquitectura | Julio César Córdova Díaz | 1 FTE equivalente presupuestario |
+| Participantes en AI Engineering | Jorge Luis Caballero Andrada y Oliver Jhonatan Cueva López | Identificados por el equipo; comparten 1 FTE equivalente |
 | Jornada de costeo | 40 h/semana por FTE | Supuesto explícito, por contrastar con horas registradas |
 | Mes de valorización | 4 semanas = 160 h/FTE | Convención de presupuesto |
 | Tarifa AI Engineer | S/ 3,000/mes = S/ 18.75/h | Tarifa mensual declarada |
@@ -30,19 +30,19 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del presupue
 | Carga laboral adicional | 40% sobre remuneración base | **Supuesto provisionado**, NO tasa legal verificada ni carga comprobada |
 | Tipo de cambio | 1 USD = S/ 3.75 | Supuesto presupuestario; NO TC bancario/tributario observado |
 
-**Regla de no duplicidad:** aunque cuatro personas hayan trabajado, la valorización suma solo **1 FTE de AI Engineering + 1 FTE de Arquitectura**. Las participaciones individuales deben repartirse dentro de ese máximo, no multiplicarlo.
+**Regla de no duplicidad:** el equipo académico tiene cuatro integrantes, pero el modelo valoriza solamente **1 FTE equivalente de arquitectura (Julio) + 1 FTE equivalente de AI Engineering (Jorge y Oliver)**. Nicol mantiene negocio y cambio; no es arquitecta ni AI Engineer ni se añade su dedicación como tercer FTE técnico. Sus horas y eventual costo adicional requieren respaldo independiente.
 
 ### Distribución individual provisional (no parte de horas)
 
 | Participación | Rol | Porcentaje de su FTE de rol | Horas/semana *estimadas* | Seis semanas *estimadas* |
 |---|---|---:|---:|---:|
-| Julio | Arquitectura | 50% | 20 | 120 |
-| Nicol | Arquitectura | 50% | 20 | 120 |
-| AI Engineer A (identidad pendiente) | AI Engineering | 50% | 20 | 120 |
-| AI Engineer B (identidad pendiente) | AI Engineering | 50% | 20 | 120 |
-| **Total** | **2 FTE** | 100% de cada rol | **80** | **480** |
+| Julio César Córdova Díaz | Arquitectura | 100% del FTE de arquitectura | 40 | 240 |
+| Jorge Luis Caballero Andrada | AI Engineering / QA | 50% del FTE de AI Engineering | 20 | 120 |
+| Oliver Jhonatan Cueva López | AI Engineering / análisis funcional | 50% del FTE de AI Engineering | 20 | 120 |
+| Nicol Grijaldo Chicana Chicana | Negocio y gestión del cambio | Fuera del costeo FTE técnico | No estimadas | No estimadas |
+| **Total valorizado** | **2 FTE técnicos** | 1 FTE arquitectura + 1 FTE AI Engineering | **80** | **480** |
 
-Esta distribución 50/50 es exclusivamente **referencial** hasta que los cuatro participantes validen sus horas por semana. La nómina vigente de la S02 en fase-1 ha sido actualizada a cuatro personas; sigue pendiente identificar nominalmente a los dos participantes del rol AI Engineer y validar las horas por persona, sin atribuir trabajo falsamente.
+La distribución de 240 h para Julio y de 120 h para cada AI Engineer (Jorge y Oliver) es **provisión presupuestaria**, no registro de horas efectivamente trabajadas. Nicol conserva negocio y cambio sin horas de arquitectura; no sumar costo de Nicol sin valorización separada y sustentada.
 
 ## 3. Costos de personal — PoC de seis semanas
 
@@ -149,7 +149,7 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 | Dato | Valor inicial | Evidencia requerida | Estado |
 |---|---|---|---|
 | 4 participantes y reparto semanal | 20 h/sem cada uno, aproximación 50/50 | Parte de horas semanal y responsable con visto bueno | PENDIENTE |
-| Dos AI Engineers nominales | No identificados | Confirmación del equipo y conciliación con nómina vigente S02 de cuatro | PENDIENTE |
+| Dos AI Engineers nominales | Jorge Luis Caballero Andrada y Oliver Jhonatan Cueva López | Roles confirmados; faltan partes de horas y evidencias individuales | NOMBRES CONFIRMADOS; HORAS PENDIENTES |
 | Tarifas mensuales por rol | S/ 3,000 y S/ 4,000 | Definición de sueldo bruto/honorarios y fuente | PENDIENTE |
 | Carga laboral | 40% provisional | Régimen y desagregación sustentada | PENDIENTE |
 | GCP | USD 100/mes PoC | Google Cloud Billing correspondiente al período | PENDIENTE |
@@ -171,6 +171,6 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 
 ## 10. Conclusión utilizable en el informe final
 
-> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, distribuida entre cuatro miembros del equipo. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado requieren EV comparable. Se contempla como referencia preliminar un bloque de industrialización de cuatro semanas y **S/ 11,327.00 proyectados** dentro del **desarrollo futuro (Fase 2)**; este monto no representa el presupuesto completo de Fase 2 ni entra al AC de la PoC.
+> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, asignada nominalmente a Julio (arquitectura) y Jorge/Oliver (AI Engineering), dentro de una nómina académica de cuatro integrantes con Nicol a cargo de negocio/cambio sin FTE técnico adicional. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado requieren EV comparable. Se contempla como referencia preliminar un bloque de industrialización de cuatro semanas y **S/ 11,327.00 proyectados** dentro del **desarrollo futuro (Fase 2)**; este monto no representa el presupuesto completo de Fase 2 ni entra al AC de la PoC.
 
 **Responsable de consolidación:** GP / Grupo 5. **Control de calidad documental:** la aprobación de la provisión académica por el equipo no equivale a facturas, pagos, firmas de sponsor, asistencia ni métricas de aprendizaje verificadas.  
