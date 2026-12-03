@@ -7,7 +7,7 @@
 | ID | Prioridad | Requisito | Situación observada | Acción/evidencia necesaria | Cierre |
 |---|---|---|---|---|---|
 | B01 | Crítica | Trazabilidad de código y trabajo del equipo | Repositorio técnico preexistente; no hay vínculo de commits para DEF-01, QA y despliegues de noviembre | Evidencia de corrección, CI, Cloud Run revisions, hashes, autores y comparación antes/después ([matriz técnica](TRAZABILIDAD-TECNICA-POC.md)) | Abierto |
-| B02 | Crítica | Gestión del cambio de tiempo | [Gantt](PLAN-6-SEMANAS.md) conserva gate S6; diagnóstico reporta nivelación S7 y eventos 23–24/11 | Verificar datos originales y aprobar o rechazar [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md); preservar base | Abierto |
+| B02 | Crítica | Gestión del cambio de tiempo | **S7 de nivelación adoptada y documentada**, preservando línea base S1–S6; fechas 23–24/11 reportadas aún sin respaldo primario | Verificar gate/cierre, horas adicionales si las hubo y conformidad formal del [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md) | **Parcial** |
 | B03 | Alta | Costos y valor ganado XV | AC ilustrativo S/ 94,300 sustituido por **AC académico aprovisionado S/ 17,540.38** en nuevos documentos; CPI 0.975 sin sustento tras cambio | Conciliar EV/PV/BAC del informe original y calcular CPI/CV/SPI sin comparar alcances distintos ([EVM](VALOR-GANADO-POC.md)) | Parcial |
 | B04 | Alta | Video 22.1 | Sin URL y tabla real mm:ss | [Registrar vínculo y capítulos](VIDEO-DEMO-22-1.md) | Abierto |
 | B05 | Alta | Sustentación 22.2 | Sin URL e intervalos individuales | [Registrar enlace y tiempos](VIDEO-SUSTENTACION-22-2.md) | Abierto |
