@@ -32,7 +32,7 @@ Documentar la entrega académica de la PoC y sus costos aprovisionados, con iden
 |---|---|
 | Charter, EDT, SDD y Gantt base S1–S6 + nivelación S7 | Documentación referenciada en repositorio |
 | Incrementos Sprint 1 y Sprint 2 | Requieren vincular evidencias/aceptaciones de cada hito |
-| Gate Cloud Run, identidad y smoke | Evidencia de ejecución/aceptación pendiente de conciliación |
+| Gate Cloud Run, identidad y smoke | [Evidencias históricas del software reutilizado](../evidencias/software-referencia/README.md) archivadas: smoke de agosto y gate `CONDITIONAL-GO`; gate y OIDC de noviembre pendientes de acreditar |
 | Informe financiero de costos y curva S | Publicados y versionados |
 | Capacitación y manuales | Costo provisionado; realización, asistencia y satisfacción sin evidencia suficiente |
 | Tablero GitHub Projects y captura | IMP-03 pendiente |
