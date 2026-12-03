@@ -16,6 +16,8 @@
 | EV en S6 (escenario) | S/ 14,032.3000 | Simulación didáctica: 80 % de alcance ganado |
 | EV en S7 (escenario) | S/ 15,786.3375 | Simulación didáctica: 90 % de alcance ganado tras nivelación |
 
+**Prevalencia documental:** el Word S02 v1.1 es la **fuente primaria** del BAC del charter (**S/ 110,000**) y del plazo original (**seis semanas**). El BAC de S/17,540.375 y EV del 80 %/90 % son **exclusivamente hipótesis del modelo educativo posterior**. El Word **no contiene aprobación de una nueva línea base EVM ni avance certificado**. Véase [conciliación Word](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
+
 **El BAC original permanece en el charter.** El supuesto BAC del ejercicio de S/ 17,540.375 se elige exclusivamente para comparar PV/EV con el AC académico provisional de **igual perímetro**. Para un EVM contractual real es imprescindible aprobar formalmente alcance, presupuesto rebaselined, ponderaciones de EDT y criterios de aceptación.
 
 ## 2. Regla de cálculo
