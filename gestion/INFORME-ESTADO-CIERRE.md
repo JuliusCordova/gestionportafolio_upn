@@ -12,6 +12,8 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 
 **Antecedente técnico localizado:** se archivaron en [Fase 1 ocho documentos de evidencia histórica de ATLAS](../evidencias/software-referencia/README.md) (agosto 2026), incluidos gate `CONDITIONAL-GO` y smoke estándar/autenticado con `failed=0`. No acreditan el gate académico del 23/11 ni OIDC empresarial; tampoco implican CI actual verde. Se mantiene pendiente la ejecución verificable de noviembre.
 
+**Uso académico de fechas:** [simulación de validaciones ambientada en noviembre](../evidencias/simulacion-academica-noviembre/README.md), elaborada el 03/12, con cronología y gate didácticos separados de las evidencias originales de agosto. No se afirma que fueron ejecutados en noviembre.
+
 ## Estado por área
 
 | Dimensión | Situación al corte | Evidencia |
