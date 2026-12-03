@@ -14,7 +14,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - [Pruebas y controles de entrega](sdd/04-VALIDACION-Y-OPERACION.md).
 - [Matriz de trazabilidad académica y técnica](gestion/TRAZABILIDAD-UPN.md).
 - [Plan de seis semanas y dependencias](gestion/PLAN-6-SEMANAS.md).
-- [Acápite financiero: PoC, capacitación RPH, curva semanal y proyección de industrialización](gestion/COSTOS-REALES-POC.md) — cifras valorizadas por validar, no AC contable verificado.
+- [Acápite financiero: PoC, capacitación RPH, curva semanal y proyección de industrialización](gestion/COSTOS-REALES-POC.md) — **AC académico aprovisionado S/ 17,540.38**; no implica gastos pagados o facturas verificadas.
 - [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; enlace/captura de GitHub Projects aún pendientes.
 - [Actas de preparación de cierre y taller posteriores al 19/11](gestion/actas-cierre/README.md) — borradores pendientes de confirmar contra reuniones efectivas.
 
