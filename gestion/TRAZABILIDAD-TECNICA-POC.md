@@ -6,6 +6,10 @@
 
 Se copiaron **8 archivos exactos** desde `portafoliodatagob/main` a [evidencias/software-referencia](../evidencias/software-referencia/README.md), con **SHA de contenido verificado (8/8)**: gate del 09/08/2026 `CONDITIONAL-GO`, paquete piloto de Cloud Run, smokes estándar y autenticado `failed=0` (con acciones mutantes omitidas), aceptación histórica, checkpoint Gemini ADK 18/08/2026 y dos runbooks. Estos artefactos son anteriores a la PoC académica; prueban antecedente reutilizable pero **no acreditan pruebas, cambios de código ni gate de noviembre**. La autenticación histórica fue `header/static`, **no OIDC empresarial**; los últimos runs de CI consultados del 31/08/2026 fallaron.
 
+## Escenario académico de noviembre
+
+Se preparó una [simulación académica de noviembre](../evidencias/simulacion-academica-noviembre/README.md), con matriz de pruebas referencial del 07/11, cronología DEF-01/despliegue y ejercicio de gate del 23/11. **Es un caso didáctico elaborado el 03/12, no una ejecución real de noviembre**, y se conserva separada del archivo histórico original de agosto.
+
 ## Preexistencia frente al trabajo de la PoC
 El repositorio técnico **existía antes del inicio académico**. Sus especificaciones y software son **base reutilizada**, no evidencia automática de desarrollo del Grupo 5 durante octubre–noviembre. La documentación publicada después tampoco demuestra retroactivamente una corrección antigua.
 
