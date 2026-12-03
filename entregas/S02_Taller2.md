@@ -1,5 +1,5 @@
 # Semana 02 — Taller 2 | Equipo, acta, interesados, alcance y recursos
-**Grupo 5 · Línea base S02 de 24/10/2026; nómina y RACI actualizados el 03/12/2026 para fase-1.** Organización, patrocinio y presupuesto de **simulación académica**.
+**Grupo 5 · Documento Markdown adaptado posteriormente para fase-1 (03/12/2026), NO transcripción literal del Word.** **Fuente original prevalente:** Word `S02_Grupo5_Taller2 (2).docx` v1.1, 24/10/2026. La Ficha 1 original registró **cinco miembros, incluido Robinson Eduardo Guevara Ángeles como líder técnico**; Ficha 5 original lo mantuvo como R en arquitectura, sprints y gate. El equipo actual de cuatro que aparece debajo responde a una **actualización posterior solicitada por el GP**; no se atribuye retroactivamente al Word. [Comparación y RACI histórico exacto](../gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md). Organización, patrocinio y presupuesto corresponden a **simulación académica**.
 
 ## Ficha 1. Acuerdo de equipo
 | Integrante | Responsabilidad |
@@ -21,7 +21,7 @@
 - **Product Owner simulado:** Líder de Gobierno de Datos de la misma organización.
 - **Director del proyecto:** Julio César Córdova Díaz (Grupo 5).
 - **Plazo único:** 6 semanas, equivalente aproximado a 1.5 meses.
-- **Presupuesto total:** S/ 110,000 (est.).
+- **Presupuesto total de línea base del Word:** S/ 110,000 (est.); el modelo de costos posteriores S/ 17,540.38 es una provisión de PoC separada, no modificación formal del presupuesto del charter.
 - **Alcance:** (1) intake agéntico, (2) validación de política/arquitectura, (3) comité y scoring VAN/TIR/payback, (4) backlog y tablero, (5) Cloud Run, identidad OIDC y gate.
 - **Fuera del alcance:** arreglar calidad de sistemas fuente; modificar legados o integrar fuentes no aprobadas; implementar un proveedor corporativo de identidad.
 - **Objetivo de alcance:** entregar los cinco bloques con criterios CA-01..CA-10 y aceptación simulada al cierre de semana 6.
@@ -114,7 +114,7 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 | 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Julio (arquitectura), Jorge y Oliver (AI Engineering); autor de despliegue por comprobar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
 
 ## Ficha 5. Recursos y responsabilidades
-**Organigrama actualizado:** Sponsor ficticio → GP y arquitecto (Julio) → análisis funcional/AI Engineering (Oliver), QA/AI Engineering (Jorge) y negocio/cambio (Nicol). **Roles presupuestarios identificados; autoría de despliegues y entregas técnicas pendiente de verificar con pruebas y registros**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
+**Organigrama posterior a la actualización de nómina (NO equivale a la Ficha 5 original del Word):** Sponsor ficticio → GP y arquitecto (Julio) → análisis funcional/AI Engineering (Oliver), QA/AI Engineering (Jorge) y negocio/cambio (Nicol). **Roles presupuestarios identificados; autoría de despliegues y entregas técnicas pendiente de verificar con pruebas y registros**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
 
 **RACI (R ejecuta, A único por fila, C consulta, I informado):**
 
