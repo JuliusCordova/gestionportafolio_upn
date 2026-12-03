@@ -23,6 +23,10 @@
 | B16 | Alta | Autoría individual exigida por el docente | En los 100 commits recientes consultados de fase-1, todos aparecen asociados a Julio; trabajo local de Jorge/Oliver informado por GP, sin PR individuales verificados | Cada integrante debe crear sus propios commits y PR a fase-1, revisar los entregables y dejar revisión del GP; [plan](CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md), [Oliver #8](https://github.com/JuliusCordova/gestionportafolio_upn/issues/8), [Jorge #9](https://github.com/JuliusCordova/gestionportafolio_upn/issues/9), [Nicol #10](https://github.com/JuliusCordova/gestionportafolio_upn/issues/10) | Abierto |
 | B15 | Media | Reuniones de cierre posteriores al 19/11 | Cuatro minutas más dos nuevas fichas de regularización (19/11 y gate 23/11) están como borradores/acta no verificada | Confirmar fecha, participantes, decisiones o registrar no celebradas ([issue #5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5)) | Abierto |
 
+## Control de prevalencia Word S02
+
+Se cotejó el [Word S02 v1.1 prevalente](CONCILIACION-WORD-S02-FASE1-2026-12-03.md): **cinco integrantes y líder técnico en octubre**, línea base seis semanas, presupuesto **S/110,000**, tablero y carpeta sin enlaces, checklist de autorrevisión ✔ sin revisor externo, curso con captura pendiente y aceptación académica simulada. Las versiones Markdown posteriores usan cuatro integrantes por actualización expresamente posterior. **No reescribir el Word histórico ni presentar el AC reducido o el EV simulado como sustitución aprobada de la línea base.**
+
 ## Escenario de noviembre con finalidad educativa
 
 Se añadió una [carpeta de simulación académica de noviembre](../evidencias/simulacion-academica-noviembre/README.md): casos del 07/11 (pruebas) y 23/11 (gate), distinguidos de las evidencias originales del 09 y 18/08. **Esta simulación no cierra B01, B02 ni B14 como evidencia de ejecución real**.
