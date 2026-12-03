@@ -4,15 +4,15 @@
 
 **Grupo 5 UPN · Corte documental:** Fase 1, **línea base S1–S6 y semana S7 de nivelación/cierre documental**. **Naturaleza:** informe académico de seguimiento; no equivale a certificación de producción, pagos o aceptación firmada del sponsor.
 
-**Jerarquía documental:** prevalece el Word `S02_Grupo5_Taller2 (2).docx` v1.1 del 24/10/2026 para hechos históricos (cinco integrantes y líder técnico original, seis semanas y presupuesto S/110,000). Las referencias posteriores a cuatro integrantes, S7 y AC de PoC corresponden a ajustes documentales distintos y **no reemplazan el Word original**. [Conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
+**Jerarquía documental vigente:** prevalece el **Informe Final APS Grupo 5 v2** para el cierre: cuatro autores, actas N.°1 a 6, Julio líder técnico, KolorCroma ficticia, seis semanas más nivelación S7; el S02 de octubre permanece como registro histórico, pero no como fuente del resultado final. [Fuente prevalente](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md).
 
 ## Resumen ejecutivo
 
 El equipo actualizó la línea de costeo de la PoC a un **AC académico aprovisionado de S/ 17,540.38**. Este importe considera dos FTE técnicos equivalentes —Julio como arquitecto (1 FTE) y Jorge y Oliver como AI Engineers (0.5 FTE cada uno)— dentro de un equipo de cuatro integrantes; Nicol mantiene negocio y gestión del cambio sin un FTE técnico adicional valorizado, cargas laborales provisionales, GCP, herramientas IA, inferencia Gemini y S/ 2,000 de capacitación mediante recibo por honorarios.
 
-Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deben figurar como resultados reales. Se completó un **escenario académico ilustrativo** con PV presupuestado y EV simulado en la misma base de S/ 17,540.375: **CPI y SPI S6 = 0.80** en el ejercicio. **No equivalen a indicadores medidos**; faltan evidencias de aceptación y un AC verificado de S7 para calcular resultados reales.
+Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deben figurar como resultados reales. La **Tabla 40 del Word final v2** es la serie vigente del escenario: **S6 PV 17,540, EV 16,977, AC 17,540 y CPI/SPI 0.97**; tras S7 de nivelación se declara **PV=EV=AC 17,540 y CPI/SPI 1.00**. Es resultado **académico simulado** con AC provisionado, y **no se valorizó esfuerzo adicional S7**; las horas siguen por confirmar. La simulación anterior 0.80/0.90 está descartada.
 
-**Cronograma actualizado:** seis semanas de línea base y una **S7 de nivelación**, preservada por decisión del equipo y descrita en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El gate del 23/11 y cierre del 24/11 están **reportados** pero su evidencia primaria aún debe cotejarse. **No se declara aprobación final.**
+**Cronograma actualizado:** seis semanas de línea base y una **S7 de nivelación**; el Informe Final v2 declara **Go simulado el 23/11 y cierre académico el 24/11**, con CA-01–CA-10 aceptados dentro de ese escenario, **no una aprobación empresarial firmada ni prueba independiente de despliegue real**. [Gate documental](actas-cierre/ACTA-GATE-2026-11-23.md).
 
 **Antecedente técnico localizado:** se archivaron en [Fase 1 ocho documentos de evidencia histórica de ATLAS](../evidencias/software-referencia/README.md) (agosto 2026), incluidos gate `CONDITIONAL-GO` y smoke estándar/autenticado con `failed=0`. No acreditan el gate académico del 23/11 ni OIDC empresarial; tampoco implican CI actual verde. Se mantiene pendiente la ejecución verificable de noviembre.
 
@@ -25,13 +25,13 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 | Dimensión | Situación al corte | Evidencia |
 |---|---|---|
 | Costos de ejecución académica | AC **aprovisionado S/ 17,540.38** | [Modelo financiero](COSTOS-REALES-POC.md) |
-| Serie temporal financiera | AC provisionado, PV modelado y EV **simulado** en curva S y CSV; no son medidas de avance real | [Curva S](CURVA-S-POC.md) |
-| Desempeño de valor ganado | **Escenario académico:** CPI y SPI S6 = 0.80; valor ganado real pendiente de aceptación y AC S7 no verificado | [Análisis EVM](VALOR-GANADO-POC.md) |
+| Serie temporal financiera | AC provisionado y PV/EV de la **Tabla 40 del Word v2** en curva S y CSV; modelo académico, no medidas contables | [Curva S](CURVA-S-POC.md) |
+| Desempeño de valor ganado | **Informe v2, escenario académico:** CPI/SPI S6 **0.97**, S7 **1.00** (AC S7 sin horas extras valorizadas) | [Análisis EVM](VALOR-GANADO-POC.md) |
 | Sprint 1 (S2–S3) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Sprint 2 (S4–S5) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Gate base S6 → nivelación S7 | Ajuste documentado; evidencia de gate/cierre reportados 23–24/11 pendiente de cotejar | [CR de nivelación](CR-FASE1-CRONO-01.md) |
 | GitHub Projects y captura | Pendiente IMP-03 | [Issue #2](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) |
-| Actas de reuniones posteriores al 19/11 | Borradores no verificados | [Actas](actas-cierre/README.md) |
+| Actas del equipo | **Seis actas N.° 1–6 documentadas en §3.1 del Word v2 (13/10–19/11)**; agendas adicionales de cierre siguen como borradores no verificados | [Actas](actas-cierre/README.md) |
 | Responsabilidad social: organización y fecha | Pendiente de confirmación con Nicol/equipo | [Issues #3 y #4](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) |
 | Curso autoinstructivo | Capturas individuales pendientes | [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6) |
 
@@ -44,4 +44,4 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 - **Sponsor, PO y Seguridad:** aprobaciones simuladas por diseño del curso, no firmas reales.
 - **BAC histórico de S/ 110,000:** permanece documentado, pendiente de conciliación con el alcance de PoC para cualquier comparación de costo.
 
-**Conclusión:** base de costos de Fase 1 corregida; expediente de cierre con pendientes de evidencia. No confundir costos aprovisionados con facturas pagadas.
+**Conclusión:** expediente **conciliado con el informe Word final v2** (CPI/SPI 0.97→1.00, seis actas, cierre académico simulado); siguen pendientes las evidencias externas de Projects, curso, RS, videos y horas efectivas S7. No confundir costos aprovisionados con facturas pagadas.
