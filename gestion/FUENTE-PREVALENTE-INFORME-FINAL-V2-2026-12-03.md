@@ -33,6 +33,12 @@
 6. **Datos ausentes:** no inventar URL de Projects, organización social, fecha del taller, capturas del curso, videos, revisión cruzada, aprobación manuscrita ni registro de horas S7.
 7. **Control de calidad editorial del propio Word:** la p.10 aún dice «cinco integrantes» al describir el equipo, pese a su portada y §3.4 de cuatro; la Tabla 7 del acta en p.29 también conserva «5 integrantes a tiempo parcial» en restricciones. La nómina **final de cuatro** prevalece para autoría. Señalar estas frases como erratas pendientes de una posible corrección del **DOCX**, sin alterar un archivo externo sin instrucción.
 
+## Aclaración definitiva sobre aportes y capacidad técnica
+
+El Word final §3.4 p.17 asigna **Julio 35 %, Oliver 21.7 %, Jorge 21.7 % y Nicol 21.7 %** de aporte **académico**, mientras que la Tabla 30 p.45 valoriza **2 FTE técnicos equivalentes (480 h de provisión)**. No son la misma métrica: la participación de Nicol en diagnóstico, adopción y capacitación **sí existe aunque no se hayan asignado sus horas a la partida técnica**. El modelo de costos deberá calificarse como **parcial** si se usa para medir el costo económico de todo el trabajo humano; nunca decir que Nicol trabajó cero horas. [Detalle](COSTOS-REALES-POC.md).
+
+**RACI de cierre:** Julio asume dirección y liderazgo técnico/arquitectura; Oliver specs, Jorge QA/UAT y Nicol negocio/cambio. El RACI vigente se concilia en [S02 Markdown de cierre](../entregas/S02_Taller2.md) sin modificar el Word de octubre.
+
 ## Regla de uso
 
 - **Word final v2:** fuente prioritaria del **relato académico de cierre**.
