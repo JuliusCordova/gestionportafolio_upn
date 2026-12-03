@@ -46,6 +46,10 @@ El repositorio técnico **existía antes del inicio académico**. Sus especifica
 | GATE-01 | Gate reportado 23/11 | [Gate histórico agosto CONDITIONAL-GO](../evidencias/software-referencia/docs/deployment/evidence/generated/20260809T213945Z/release-candidate-gate.md); para noviembre se requiere acta o decisión académica y evidencias al corte | **Gate heredado confirmado; gate UPN 23/11 pendiente** |
 | CIERRE-01 | Cierre reportado 24/11 | Entregables, acta/conformidad y fecha verificable | Pendiente |
 
+## Evidencia de autoría GitHub requerida por el profesor
+
+La consulta de los **100 commits más recientes** de `fase-1` mostró `JuliusCordova` como autor asociado en los 100. Eso **no cubre necesariamente todo el historial** y no invalida por sí solo trabajo local. Para demostrar contribuciones individuales, [el plan de GitHub](CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md) define issues [#8 Oliver](https://github.com/JuliusCordova/gestionportafolio_upn/issues/8), [#9 Jorge](https://github.com/JuliusCordova/gestionportafolio_upn/issues/9) y [#10 Nicol](https://github.com/JuliusCordova/gestionportafolio_upn/issues/10), cada uno con commit de su cuenta, evidencia propia, PR y revisión auténtica por Julio. **Estos pasos están pendientes**, no declararlos realizados.
+
 ## Datos para cada evidencia
 Registrar `id`, `fecha del evento`, `fecha de documentación`, `responsable real`, `commit/revisión/run-ID`, `URL`, `prueba`, `alcance del cambio`, `relación con requisito` y `resultado`. Evitar publicar credenciales, tokens, nombres de cuentas privados o datos personales.
 
