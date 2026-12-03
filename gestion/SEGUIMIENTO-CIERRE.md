@@ -1,6 +1,6 @@
 # Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
 
-**Corte documental:** 03/12/2026 · **Línea base:** 6 semanas · **Fuente:** [PLAN-6-SEMANAS](PLAN-6-SEMANAS.md), [S02 Taller 2](../entregas/S02_Taller2.md) · **Estado:** tablero documental GitHub + Issues, **no** vista GitHub Projects ni captura del tablero.
+**Corte documental:** 03/12/2026 · **Línea base:** 6 semanas · **Nivelación documental:** S7 acordada por el equipo · **Fuente:** [PLAN-6-SEMANAS](PLAN-6-SEMANAS.md), [S02 Taller 2](../entregas/S02_Taller2.md) · **Estado:** tablero documental GitHub + Issues, **no** vista GitHub Projects ni captura del tablero.
 
 ## Tablero de seguimiento (Kanban en repositorio)
 
@@ -49,6 +49,10 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 **Issue de validación de reuniones:** [#5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5).
 
+## Nivelación de cronograma y cierre de Fase 1
+
+**Decisión del equipo:** mantener **S7** como semana de nivelación y cierre documental, sin reescribir el Gantt original de seis semanas. El gate del **23/11/2026** y el cierre del **24/11/2026** están reportados, pero no verificados con acta o evidencia primaria. Ver [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El AC académico S/ 17,540.38 cubre S1–S6; no se ha confirmado costo incremental de S7.
+
 ## Hitos y entregables de Gantt (referencia)
 
 | Semana | Hito esperado | Evidencia documental | Responsable RACI | Estado verificable |
@@ -56,7 +60,9 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 | S1 | Charter, EDT y specs | [S02](../entregas/S02_Taller2.md), [SDD](../sdd/00-SDD-MAESTRO.md) | Julio / Oliver | Documentado |
 | S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Julio | Aceptación/evidencia por confirmar |
 | S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Jorge | Pruebas finales específicas por confirmar |
-| S6 | Gate, smoke, cierre, transición y taller | [Plan S1–S6](PLAN-6-SEMANAS.md) y minutas de preparación | Julio / Jorge / Nicol | Aceptación/gate/taller por confirmar |
+| S6 (base) | Gate, smoke, cierre, transición y taller planificados | [Plan S1–S6](PLAN-6-SEMANAS.md) y minutas de preparación | Julio / Jorge / Nicol | Aceptación/gate/taller por confirmar |
+
+| S7 (nivelación) | Regularización documental, validación del gate reportado y cierre Fase 1 | [CR](CR-FASE1-CRONO-01.md) | Julio / equipo | Adopción documental confirmada; evidencia de ejecución y aprobación formal pendientes |
 
 **No combinar** las pruebas de desarrollo de AYNIQ en `fase-2` con la evidencia académica específica del piloto ATLAS: son frentes relacionados, pero no son la misma entrega ni la misma aceptación.
 
