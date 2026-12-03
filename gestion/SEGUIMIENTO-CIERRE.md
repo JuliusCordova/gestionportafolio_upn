@@ -1,3 +1,5 @@
+**FUENTE MÁS RECIENTE:** [Informe Final APS Grupo 5 v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md), 70 páginas. Las seis **actas de reuniones del Word** están fechadas 13/10, 22/10, 29/10, 05/11, 12/11 y 19/11; los archivos de regularización de finales de noviembre/diciembre **no se equiparan** a esas actas. El reporte de cierre académico sitúa el gate simulado el 23/11 y el cierre el 24/11; tabla EVM ahora S6 0.97 y S7 1.00 condicionado al AC provisionado sin horas extra S7.
+
 # Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
 
 **Fuente original prevalente:** Word `S02_Grupo5_Taller2 (2).docx` v1.1, 24/10/2026. La ficha histórica registra cinco integrantes, S1–S6 y presupuesto S/110,000; las listas de cuatro y S7 son actualizaciones posteriores. [Conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
