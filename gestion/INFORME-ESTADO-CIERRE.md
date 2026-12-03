@@ -10,6 +10,8 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 
 **Cronograma actualizado:** seis semanas de línea base y una **S7 de nivelación**, preservada por decisión del equipo y descrita en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El gate del 23/11 y cierre del 24/11 están **reportados** pero su evidencia primaria aún debe cotejarse. **No se declara aprobación final.**
 
+**Antecedente técnico localizado:** se archivaron en [Fase 1 ocho documentos de evidencia histórica de ATLAS](../evidencias/software-referencia/README.md) (agosto 2026), incluidos gate `CONDITIONAL-GO` y smoke estándar/autenticado con `failed=0`. No acreditan el gate académico del 23/11 ni OIDC empresarial; tampoco implican CI actual verde. Se mantiene pendiente la ejecución verificable de noviembre.
+
 ## Estado por área
 
 | Dimensión | Situación al corte | Evidencia |
