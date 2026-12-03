@@ -22,6 +22,10 @@
 | B14 | Alta | Métricas UAT, scoring y OIDC | Smoke histórico agosto `failed=0`, bloqueo viewer `403` con auth `header/static`; **no acredita OIDC ni UAT de noviembre** | Relacionar evidencia específica de PoC, resultados UAT/weights y OIDC con CA; ver [índice histórico](../evidencias/software-referencia/README.md) | **Parcial: antecedentes copiados** |
 | B15 | Media | Reuniones de cierre posteriores al 19/11 | Cuatro minutas están como borradores | Confirmar fecha, participantes, decisiones o registrar no celebradas ([issue #5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5)) | Abierto |
 
+## Escenario de noviembre con finalidad educativa
+
+Se añadió una [carpeta de simulación académica de noviembre](../evidencias/simulacion-academica-noviembre/README.md): casos del 07/11 (pruebas) y 23/11 (gate), distinguidos de las evidencias originales del 09 y 18/08. **Esta simulación no cierra B01, B02 ni B14 como evidencia de ejecución real**.
+
 ## Puertas para cierre
 
 **Gate de integridad técnica:** resolver B01, B02 y B14 con evidencia trazable.  
