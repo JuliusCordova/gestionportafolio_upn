@@ -17,7 +17,7 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del presupue
 
 | Parámetro | Valor | Calidad del dato |
 |---|---:|---|
-| Participantes que distribuyen esfuerzo | 4 personas | Declaración del equipo; conciliar con nómina académica original de 5 |
+| Participantes que distribuyen esfuerzo | 4 personas | Nómina vigente de fase-1 actualizada a cuatro integrantes; validar horas nominales |
 | Capacidad total | 2 FTE equivalentes | Declaración del equipo |
 | AI Engineer | 1 FTE, distribuido | Confirmado como capacidad equivalente |
 | Arquitecto de Soluciones | 1 FTE, distribuido | Confirmado como capacidad equivalente |
@@ -42,7 +42,7 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del presupue
 | AI Engineer B (identidad pendiente) | AI Engineering | 50% | 20 | 120 |
 | **Total** | **2 FTE** | 100% de cada rol | **80** | **480** |
 
-Esta distribución 50/50 es exclusivamente **referencial** hasta que los cuatro participantes validen sus horas por semana. El equipo académico de la S02 tenía cinco personas; la selección de cuatro para el costeo necesita dejar constancia del cuarto participante y de la exclusión administrativa del quinto, sin atribuir trabajo falsamente.
+Esta distribución 50/50 es exclusivamente **referencial** hasta que los cuatro participantes validen sus horas por semana. La nómina vigente de la S02 en fase-1 ha sido actualizada a cuatro personas; sigue pendiente identificar nominalmente a los dos participantes del rol AI Engineer y validar las horas por persona, sin atribuir trabajo falsamente.
 
 ## 3. Costos de personal — PoC de seis semanas
 
@@ -149,7 +149,7 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 | Dato | Valor inicial | Evidencia requerida | Estado |
 |---|---|---|---|
 | 4 participantes y reparto semanal | 20 h/sem cada uno, aproximación 50/50 | Parte de horas semanal y responsable con visto bueno | PENDIENTE |
-| Dos AI Engineers nominales | No identificados | Confirmación del equipo y reconciliación con roster académico S02 de cinco | PENDIENTE |
+| Dos AI Engineers nominales | No identificados | Confirmación del equipo y conciliación con nómina vigente S02 de cuatro | PENDIENTE |
 | Tarifas mensuales por rol | S/ 3,000 y S/ 4,000 | Definición de sueldo bruto/honorarios y fuente | PENDIENTE |
 | Carga laboral | 40% provisional | Régimen y desagregación sustentada | PENDIENTE |
 | GCP | USD 100/mes PoC | Google Cloud Billing correspondiente al período | PENDIENTE |
