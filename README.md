@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- **[Fuente prevalente: Informe final APS Grupo 5 v2 (70 páginas)](gestion/FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md)** — autores definitivos, actas 1–6, KolorCroma, línea base y costos, valor ganado CPI/SPI 0.97→1.00; sustituye el orden de prevalencia anterior que priorizaba S02.
 - [Conciliación con el Word S02 v1.1 — fuente histórica prevalente](gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md) — distingue cinco miembros y RACI de octubre de cuatro miembros de la actualización posterior; plazo, BAC, revisión cruzada y evidencias.
 - [Asignación de responsables de los issues #2–#7](gestion/ASIGNACION-ISSUES-CIERRE-FASE1.md): Julio como coordinador GitHub, responsables funcionales individualizados; evidencias aún pendientes.
 - [Expediente de actas de Fase 1 — seis borradores de coordinación y gate](gestion/actas-cierre/README.md) (19, 23, 24, 26/11 y 01, 03/12); sin atribuir reuniones ni aprobaciones no verificadas.
