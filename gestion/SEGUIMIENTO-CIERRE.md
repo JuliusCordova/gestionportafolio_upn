@@ -42,7 +42,7 @@ No declarar taller ejecutado/organización confirmada sin soporte. **El responsa
 
 ## Actas posteriores al 19/11: control de evidencias
 
-El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y revisión quincenal de sprint los sábados. También se incluyeron un corte documental de 19/11 y una ficha de gate reportado de 23/11, **sin presumir reuniones realizadas**. **La cadencia no demuestra asistencia o celebración.** El plan semanal no tiene fechas exactas de S5/S6, por lo que la adscripción es orientativa.
+El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**. El Informe Final v2 **documenta seis actas N.°1–6**, incluidas las intervenciones/acuerdos del **19/11**, y un **gate Go simulado** el 23/11. Las agendas de regularización posterior **no son nuevas reuniones acreditadas**. **La cadencia no demuestra asistencia o celebración.** El plan semanal no tiene fechas exactas de S5/S6, por lo que la adscripción es orientativa.
 
 | Fecha de referencia | Acta preparada | Hito vinculado (propuesto) | Evidencia de sesión | Estado |
 |---|---|---|---|---|
