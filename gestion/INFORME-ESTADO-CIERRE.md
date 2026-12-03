@@ -4,7 +4,7 @@
 
 ## Resumen ejecutivo
 
-El equipo actualizó la línea de costeo de la PoC a un **AC académico aprovisionado de S/ 17,540.38**. Este importe considera dos FTE equivalentes —un AI Engineer y un Arquitecto de Soluciones— distribuidos entre cuatro integrantes, cargas laborales provisionales, GCP, herramientas IA, inferencia Gemini y S/ 2,000 de capacitación mediante recibo por honorarios.
+El equipo actualizó la línea de costeo de la PoC a un **AC académico aprovisionado de S/ 17,540.38**. Este importe considera dos FTE técnicos equivalentes —Julio como arquitecto (1 FTE) y Jorge y Oliver como AI Engineers (0.5 FTE cada uno)— dentro de un equipo de cuatro integrantes; Nicol mantiene negocio y gestión del cambio sin un FTE técnico adicional valorizado, cargas laborales provisionales, GCP, herramientas IA, inferencia Gemini y S/ 2,000 de capacitación mediante recibo por honorarios.
 
 Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deben figurar como resultados reales. La determinación de CPI, CV, SV y SPI sigue pendiente de un EV y un PV comparables con el alcance medido.
 
