@@ -108,6 +108,6 @@ Se copiaron y verificaron por SHA **8 artefactos originales** de [portafoliodata
 - [ ] Actas: confirmar cuáles reuniones posteriores al 19/11 ocurrieron y participantes/acuerdos reales.
 - [ ] Matriz de entrega final, validación académica y aceptación simulada sustentadas.
 - [ ] Registrar decisión Go/Conditional Go/No-Go si existe acta verificable.
-- [ ] Anexo 4: recopilar capturas individuales auténticas (Grupo 5: cinco miembros; instrucción de “4” por aclarar) y registrar evidencia sin exponer datos privados.
+- [ ] Anexo 4: recopilar capturas individuales auténticas (Grupo 5: cuatro integrantes vigentes de fase-1) y registrar evidencia sin exponer datos privados.
 
 **Estado general: seguimiento creado; cierre documental condicionado a evidencias pendientes.**
