@@ -1,3 +1,5 @@
+**ACTUALIZACIÓN PREVALENTE DEL 03/12/2026:** [Informe Final APS Grupo 5 v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md) reemplaza la conciliación S02 para el estado de cierre. El Word v2 reporta **cuatro autores**, KolorCroma S. A. ficticia, actas 1–6 (13/10–19/11), gate Go **simulado** 23/11, cierre académico 24/11, y **CPI/SPI 0.97 en S6 → 1.00 en S7** (no el escenario previo 0.80→0.90). El cierre no equivale a firma empresarial real; las horas S7 no están verificadas.
+
 # Fase 1 — Informe de estado final de la PoC académica
 
 **Grupo 5 UPN · Corte documental:** Fase 1, **línea base S1–S6 y semana S7 de nivelación/cierre documental**. **Naturaleza:** informe académico de seguimiento; no equivale a certificación de producción, pagos o aceptación firmada del sponsor.
