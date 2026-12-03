@@ -1,6 +1,6 @@
 # Fase 1 — Análisis de valor ganado de la PoC académica
 
-**Fecha de actualización:** 03/12/2026. **Alcance:** PoC de 6 semanas (S1–S6). **Base:** [Costos reales aprovisionados](COSTOS-REALES-POC.md). **Estado:** costos aprobados como provisión académica; EV y PV pendientes de conciliación.
+**Fecha de actualización:** 03/12/2026. **Alcance:** PoC con 6 semanas de costo modelado (S1–S6) y **S7 de nivelación/cierre documental** sin costo incremental confirmado. **Base:** [Costos reales aprovisionados](COSTOS-REALES-POC.md). **Estado:** costos aprobados como provisión académica; EV y PV pendientes de conciliación.
 
 ## Indicadores corregidos
 
@@ -28,6 +28,8 @@ El AC académico de S/ 17,540.38 incluye remuneraciones de dos FTE equivalentes 
 | S6 | 4,590.0625 | 17,540.3750 | Cierre + capacitación RPH S/ 2,000 |
 
 Las semanas distribuyen costos mediante una **regla de provisión académica**, no mediante fechas de pagos observadas.
+
+**Nota de cronograma:** S7 se mantiene por decisión del equipo como nivelación, documentada en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El AC acumulado hasta S6 es S/ 17,540.38; **no existen horas incrementales verificadas para calcular AC de S7**. No prolongar la curva con un desembolso supuesto ni tratar S7 como un tercer sprint.
 
 ## Validación del valor ganado
 
