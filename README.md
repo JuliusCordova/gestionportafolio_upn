@@ -6,11 +6,11 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 
 ## Documentos
 - **[Fuente prevalente: Informe final APS Grupo 5 v2 (70 páginas)](gestion/FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md)** — autores definitivos, actas 1–6, KolorCroma, línea base y costos, valor ganado CPI/SPI 0.97→1.00; sustituye el orden de prevalencia anterior que priorizaba S02.
-- [Conciliación con el Word S02 v1.1 — fuente histórica prevalente](gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md) — distingue cinco miembros y RACI de octubre de cuatro miembros de la actualización posterior; plazo, BAC, revisión cruzada y evidencias.
+- [Conciliación con el Word S02 v1.1 — referencia histórica superada para el cierre](gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md) — distingue cinco miembros y RACI de octubre de cuatro miembros de la actualización posterior; plazo, BAC, revisión cruzada y evidencias.
 - [Asignación de responsables de los issues #2–#7](gestion/ASIGNACION-ISSUES-CIERRE-FASE1.md): Julio como coordinador GitHub, responsables funcionales individualizados; evidencias aún pendientes.
 - [Actas oficiales del Informe Final v2: seis reuniones documentadas](gestion/actas-cierre/README.md) (13/10, 22/10, 29/10, 05/11, 12/11, 19/11), con gate **Go simulado** el 23/11; otras agendas permanecen como anexos.
 - [Contribuciones individuales obligatorias: Oliver, Jorge y Nicol](gestion/CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md) — issues #8–#10, commits y PR desde sus respectivas cuentas, revisión posterior del GP; pendientes de ejecución personal.
-- [Control documental de nómina Fase 1 (4 integrantes)](gestion/CONTROL-CAMBIO-NOMINA-FASE1-2026-12-03.md) — actualización de integrantes, RACI y anexos, con responsabilidades técnicas pendientes de designar.
+- [Control documental de nómina Fase 1 (4 integrantes)](gestion/CONTROL-CAMBIO-NOMINA-FASE1-2026-12-03.md) — equipo vigente y RACI final conciliado con Tabla 47 del Informe v2.
 - [Escenario educativo de noviembre de 2026 — pruebas y gate simulados](evidencias/simulacion-academica-noviembre/README.md) — documentos didácticos fechados en noviembre como escenario; evidencia histórica de agosto conservada sin alteración.
 - [Evidencias originales del software de referencia (8 copias cotejadas)](evidencias/software-referencia/README.md) — gate histórico CONDITIONAL-GO, smoke estándar/autenticado, Cloud Run y Gemini ADK; anteriores a la PoC, no certifican pruebas de noviembre.
 - [Validación documental Fase 1 — 15 archivos confirmados](gestion/VALIDACION-DOCUMENTOS-FASE1-2026-12-03.md) — inventario verificado, sin duplicaciones; distingue documentos existentes de evidencias todavía pendientes.
@@ -30,7 +30,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - **Cierre Fase 1:** [análisis de valor ganado](gestion/VALOR-GANADO-POC.md), [curva S](gestion/CURVA-S-POC.md), [informe de estado](gestion/INFORME-ESTADO-CIERRE.md) y [acta de entrega de PoC](entregas/ACTA-ENTREGA-POC.md). AC académico aprovisionado S/ 17,540.38; PV/EV según Tabla 40 del Word final v2: **CPI/SPI S6 = 0.97; S7 = 1.00**, como escenario académico y AC aprovisionado.
 - [Acápite financiero: PoC, capacitación RPH, curva semanal y proyección de industrialización](gestion/COSTOS-REALES-POC.md) — **Fase 1: AC académico aprovisionado S/ 17,540.38**; Fase 2 = desarrollo futuro, con presupuesto y alcance por definir; no implica pagos o facturas verificadas.
 - [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; enlace/captura de GitHub Projects aún pendientes.
-- [Actas de preparación de cierre y taller posteriores al 19/11](gestion/actas-cierre/README.md) — borradores pendientes de confirmar contra reuniones efectivas.
+- [Anexos de coordinación posteriores al 19/11](gestion/actas-cierre/README.md) — separados de las seis actas del Word; reuniones adicionales no verificadas.
 
 **Colaboración técnica declarada:** Julio publicó documentos base en GitHub; Jorge y Oliver desarrollaron en ambientes locales y Julio revisó posteriormente los trabajos. Los archivos locales y constancias de revisión siguen por adjuntar. [Detalle de trazabilidad](gestion/TRAZABILIDAD-TECNICA-POC.md).
 
