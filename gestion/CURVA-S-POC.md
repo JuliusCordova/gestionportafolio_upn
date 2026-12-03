@@ -1,27 +1,31 @@
-# Fase 1 — Curva S del costo académico aprovisionado (PoC)
+# Fase 1 — Curva S de AC académico, PV y EV simulado
 
-**Horizonte financiero:** seis semanas de esfuerzo modelado (S1–S6); **semana S7 adicional de nivelación sin costo incremental confirmado**, que no se representa como un desembolso observado; datos de [costeo aprobado](COSTOS-REALES-POC.md). **No incluye Fase 2 (desarrollo futuro)**; la estimación de cuatro semanas de industrialización es solo un componente preliminar de esa fase.
+**Línea base:** seis semanas S1–S6 de PoC; **S7 de nivelación**. **BAC del escenario EVM:** S/ 17,540.375, supuesto pedagógico acotado a la PoC; **BAC histórico del charter:** S/ 110,000, conservado sin modificación. **AC:** provisión académica no auditada. **PV:** programación supuesta equivalente al patrón de distribución presupuestaria del AC. **EV:** trayectoria **100 % SIMULADA**, no progreso certificado por UAT o gate.
 
 ```mermaid
 xychart-beta
-    title "Curva S - AC aprovisionado PoC Fase 1 (S/)"
-    x-axis ["S0","S1","S2","S3","S4","S5","S6"]
+    title "Curva S didactica PoC Fase 1 — PV/EV/AC (S/)"
+    x-axis ["S0","S1","S2","S3","S4","S5","S6","S7"]
     y-axis "Soles acumulados" 0 --> 18000
-    line [0,2590.0625,5180.125,7770.1875,10360.25,12950.3125,17540.375]
+    line [0,2590.0625,5180.125,7770.1875,10360.25,12950.3125,17540.375,17540.375]
+    line [0,1754.0375,3858.8825,6139.13125,9647.20625,12278.2625,14032.3,15786.3375]
 ```
 
-| Semana | AC semanal (S/) | AC acumulado (S/) |
-|---|---:|---:|
-| S0 | 0.00 | 0.00 |
-| S1 | 2,590.0625 | 2,590.0625 |
-| S2 | 2,590.0625 | 5,180.1250 |
-| S3 | 2,590.0625 | 7,770.1875 |
-| S4 | 2,590.0625 | 10,360.2500 |
-| S5 | 2,590.0625 | 12,950.3125 |
-| S6 | 4,590.0625 | **17,540.3750** |
+**Línea 1:** PV académico acumulado del escenario. **Línea 2:** EV simulado acumulado. La serie de **AC aprovisionado S0–S6 coincide numéricamente con PV por convención de modelación**; para S7 no se dibuja nuevo punto AC como costo observado porque su incremento es desconocido.
 
-El aumento en S6 corresponde a **S/ 2,000 por servicio de capacitación bajo recibo por honorarios**, provisionado para el cierre de la PoC. Los costos restantes se imputan uniformemente por semana, como criterio académico acordado. **No son desembolsos reales registrados semana por semana.**
+| Semana | AC aprovisionado acumulado S/ | PV acumulado S/ (modelo) | EV acumulado S/ (simulación) | Avance ilustrativo |
+|---|---:|---:|---:|---:|
+| S0 | 0 | 0 | 0 | 0 % |
+| S1 | 2,590.0625 | 2,590.0625 | 1,754.0375 | 10 % |
+| S2 | 5,180.1250 | 5,180.1250 | 3,858.8825 | 22 % |
+| S3 | 7,770.1875 | 7,770.1875 | 6,139.13125 | 35 % |
+| S4 | 10,360.2500 | 10,360.2500 | 9,647.20625 | 55 % |
+| S5 | 12,950.3125 | 12,950.3125 | 12,278.2625 | 70 % |
+| S6 | 17,540.3750 | 17,540.3750 | 14,032.3000 | 80 % |
+| S7 nivelación | **No determinado** | 17,540.3750 | 15,786.3375 | 90 % |
 
-**Nivelación S7:** el cronograma de seguimiento mantiene una séptima semana, pero se requiere validar si generó horas adicionales antes de agregarla a la serie de AC; **no asignar automáticamente S/ 0 como costo efectivamente observado**. Ver [CR de cronograma](CR-FASE1-CRONO-01.md).
+**Indicadores didácticos:** en S6, CPI = 0.80, SPI = 0.80, CV = SV = −S/ 3,508.08. En S7, SPI simulado = 0.90; **CPI = 0.90 solamente si AC no aumentó durante S7**, hipótesis no verificada. El retraso supuesto no sustituye pruebas reales ni acta de aceptación.
 
-La curva muestra **solo AC académico**; no grafica PV ni EV sin datos comparables. No afirmar un CPI, SPI o variación de cronograma hasta completar esas series. Archivo CSV: [serie de curva S](curva-s-ac-aprovisionado.csv). Indicadores: [Valor ganado](VALOR-GANADO-POC.md).
+La capacitación de S/ 2,000 está imputada como provisión a S6. Los importes de S7 no se consideran automáticamente cero ni permiten afirmar desembolsos observados. El CSV contiene PV y EV con estados claros: [curva-s-ac-aprovisionado.csv](curva-s-ac-aprovisionado.csv). Desarrollo futuro Fase 2 excluido.
+
+**Metodología completa:** [VALOR-GANADO-POC.md](VALOR-GANADO-POC.md).
