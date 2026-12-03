@@ -27,6 +27,8 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; enlace/captura de GitHub Projects aún pendientes.
 - [Actas de preparación de cierre y taller posteriores al 19/11](gestion/actas-cierre/README.md) — borradores pendientes de confirmar contra reuniones efectivas.
 
+**Colaboración técnica declarada:** Julio publicó documentos base en GitHub; Jorge y Oliver desarrollaron en ambientes locales y Julio revisó posteriormente los trabajos. Los archivos locales y constancias de revisión siguen por adjuntar. [Detalle de trazabilidad](gestion/TRAZABILIDAD-TECNICA-POC.md).
+
 ## Relación con el producto de referencia
 **Fuente técnica, no copiada a este repositorio:** https://github.com/JuliusCordova/portafoliodatagob
 
