@@ -83,6 +83,14 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 **Regla financiera:** reemplazar el AC ilustrativo anterior de S/ 94,300 por **AC académico aprovisionado S/ 17,540.38** en los entregables de la PoC. El CPI 0.975 deja de ser válido hasta disponer de EV comparable. No afirmar que existe factura o pago de las partidas.
 
+## Documentación financiera y acta de entrega — Fase 1
+
+- [Valor ganado y AC académico aprovisionado S/ 17,540.38](VALOR-GANADO-POC.md) — CPI pendiente EV/PV comparables.
+- [Curva S por semana](CURVA-S-POC.md) · [datos CSV](curva-s-ac-aprovisionado.csv).
+- [Informe de estado de cierre](INFORME-ESTADO-CIERRE.md).
+- [Acta de entrega Fase 1, borrador sujeto a validación](../entregas/ACTA-ENTREGA-POC.md).
+- Industrialización de cuatro semanas = **Fase 2 proyectada**, fuera del AC de Fase 1.
+
 ## Criterios de cierre
 
 - [ ] IMP-03: URL real GitHub Projects y captura real adjunta.
