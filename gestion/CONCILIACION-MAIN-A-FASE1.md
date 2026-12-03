@@ -38,7 +38,7 @@ Estos SHA son identificadores de **contenido**, no evidencia de ejecución de ac
 3. El cambio real del cronograma a semana 7 debe quedar en CR validado, sin editar retrospectivamente el Gantt original como si hubiera sido la línea base.
 4. Acta de entrega, métricas UAT y aprobaciones deben corresponder a informes/evidencias comprobables.
 5. Videos 22.1/22.2, GitHub Projects 14.1, Anexo 4, responsabilidad social 23.1 y revisión cruzada conservan los pendientes del [diagnóstico de cierre](DIAGNOSTICO-CIERRE-CLAUDE-2026-12-03.md).
-6. No se aplica `repo_retirar_Robinson.patch` sin disponer de su contenido y validar la modificación del equipo.
+6. **Actualización posterior de la rama fase-1 (03/12/2026):** se ajustó la nómina académica a cuatro integrantes y se reasignaron referencias de responsabilidad técnica como pendientes de designación. La tabla de SHA superior refleja el **cotejo histórico realizado antes** de esta actualización y no el SHA actual de todos los archivos; para una nueva comparación debe obtenerse otro snapshot.
 
 ## Resultado
 
