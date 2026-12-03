@@ -148,7 +148,7 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 
 | Dato | Valor inicial | Evidencia requerida | Estado |
 |---|---|---|---|
-| 4 participantes y reparto semanal | 20 h/sem cada uno, aproximación 50/50 | Parte de horas semanal y responsable con visto bueno | PENDIENTE |
+| Reparto semanal técnico de los 2 FTE | Julio 40 h/sem estimadas; Jorge 20 h/sem; Oliver 20 h/sem; Nicol en negocio/cambio sin horas técnicas valorizadas | Partes de horas y responsabilidades efectivas | PENDIENTE |
 | Dos AI Engineers nominales | Jorge Luis Caballero Andrada y Oliver Jhonatan Cueva López | Roles confirmados; faltan partes de horas y evidencias individuales | NOMBRES CONFIRMADOS; HORAS PENDIENTES |
 | Tarifas mensuales por rol | S/ 3,000 y S/ 4,000 | Definición de sueldo bruto/honorarios y fuente | PENDIENTE |
 | Carga laboral | 40% provisional | Régimen y desagregación sustentada | PENDIENTE |
