@@ -35,9 +35,9 @@ Documentar la entrega académica de la PoC y sus costos aprovisionados, con iden
 | Registro de reuniones después del 19/11 | Actas preliminares, no confirmar celebración sin soporte |
 | Taller con organización social | Organización, contacto y fecha por confirmar |
 
-## 4. Industrialización fuera de Fase 1
+## 4. Fase 2 — desarrollo futuro fuera de esta acta de Fase 1
 
-**Cuatro semanas adicionales, S/ 11,327.00 proyectados**. No deben sumarse al AC de la PoC entregada; el costo económico de PoC + proyección es S/ 28,867.38. La industrialización no forma parte de una aceptación simulada de Fase 1.
+**La Fase 2 consiste en desarrollo futuro del producto**, cuyo alcance completo, cronograma, aceptación y presupuesto se definirán separadamente. Se dispone de una **estimación preliminar de industrialización de cuatro semanas por S/ 11,327.00** como componente potencial, no como definición integral de Fase 2. No debe sumarse al AC de la PoC; la suma de S/ 28,867.38 es solo un escenario parcial de referencia, no costo total aprobado del producto. Ningún componente de Fase 2 forma parte de la aceptación de esta acta.
 
 ## 5. Conformidad
 
