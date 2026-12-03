@@ -33,10 +33,10 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 El repositorio UPN es la **fuente de verdad de la gestión académica y del alcance del piloto de seis semanas**. El repositorio técnico contiene el software existente, documentación de arquitectura, políticas, pruebas y guías operativas que se reutilizan como referencias. No se afirma que todas las capacidades estén implantadas ni que exista certificación productiva.
 
 ## Equipo
-**Equipo académico vigente de Fase 1: cuatro integrantes.** La reasignación técnica formal debe documentarse en el RACI actualizado.
-- Julio César Córdova Díaz — gerente del proyecto.
-- Oliver Jhonatan Cueva López — analista funcional.
-- Jorge Luis Caballero Andrada — calidad.
+**Equipo académico vigente de Fase 1: cuatro integrantes.** Costeo: Julio arquitecto (1 FTE técnico equivalente); Jorge y Oliver AI Engineers (1 FTE técnico equivalente compartido); Nicol negocio/cambio, sin tercer FTE técnico. Horas reales pendientes de validar.
+- Julio César Córdova Díaz — gerente del proyecto y arquitecto de soluciones.
+- Oliver Jhonatan Cueva López — analista funcional y AI Engineer (capacidad equivalente).
+- Jorge Luis Caballero Andrada — calidad y AI Engineer (capacidad equivalente).
 - Nicol Grijaldo Chicana Chicana — negocio y gestión del cambio.
 
 ## Pendientes de evidencia
