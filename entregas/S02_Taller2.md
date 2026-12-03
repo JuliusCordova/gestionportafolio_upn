@@ -4,9 +4,9 @@
 ## Ficha 1. Acuerdo de equipo
 | Integrante | Responsabilidad |
 |---|---|
-| Julio César Córdova Díaz | Gerencia de proyecto |
-| Oliver Jhonatan Cueva López | Análisis funcional |
-| Jorge Luis Caballero Andrada | Aseguramiento de calidad |
+| Julio César Córdova Díaz | Gerencia de proyecto y arquitectura de soluciones |
+| Oliver Jhonatan Cueva López | Análisis funcional y capacidad equivalente AI Engineering |
+| Jorge Luis Caballero Andrada | Aseguramiento de calidad y capacidad equivalente AI Engineering |
 | Nicol Grijaldo Chicana Chicana | Negocio, stakeholders y cambio |
 
 **Comunicación:** martes/jueves 21:00, 30 min Meet; revisión quincenal de sprint los sábados 60 min; WhatsApp diario (respuesta hasta 12 h; urgencias 2 h). **Decisiones:** primero evidencia/spec/tablero, luego mayoría; decisiones de diseño dentro de especificación corresponden al líder técnico, cambios de alcance/plazo/costo al gerente con autorización del sponsor cuando corresponda. **Conflictos:** conversación privada → conversación moderada → acuerdo documentado → escalamiento al docente ante doble incumplimiento. Diversidad de perfiles y horarios se aborda mediante trabajo asincrónico y actas escritas.
@@ -109,12 +109,12 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 ### Diccionario de tres paquetes
 | Código | Objetivo | Requisitos | Recursos | Dependencias | Aceptación | Supuestos/restricciones |
 |---|---|---|---|---|---|---|
-| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Nicol; apoyo técnico por asignar | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
-| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Jorge; desarrollo técnico por asignar | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
-| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Jorge; despliegue técnico por asignar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
+| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Nicol y Julio (arquitectura) | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
+| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Jorge y Oliver (capacidad AI Engineering), Julio (arquitectura) | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
+| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Julio (arquitectura), Jorge y Oliver (AI Engineering); autor de despliegue por comprobar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
 
 ## Ficha 5. Recursos y responsabilidades
-**Organigrama actualizado:** Sponsor ficticio → GP (Julio) → analista funcional (Oliver), calidad (Jorge) y negocio/cambio (Nicol). La responsabilidad de coordinación técnica/GCP queda **pendiente de asignación nominal y validación**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
+**Organigrama actualizado:** Sponsor ficticio → GP y arquitecto (Julio) → análisis funcional/AI Engineering (Oliver), QA/AI Engineering (Jorge) y negocio/cambio (Nicol). **Roles presupuestarios identificados; autoría de despliegues y entregas técnicas pendiente de verificar con pruebas y registros**, sin atribuir implementaciones no comprobadas. Sponsor reporta al comité estratégico ficticio.
 
 **RACI (R ejecuta, A único por fila, C consulta, I informado):**
 
@@ -123,21 +123,21 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 | Acta 1.1.1 | A | R | I | I | I | — |
 | Alcance/EDT 1.2.1 | A | R | C | I | C | — |
 | Specs 2.1 | I | A | R | C | C | — |
-| Arquitectura 2.2 | I | A | C | C | C | **R por designar** |
-| Sprint 1 3.1 | I | A | C | C | I | **R por designar** |
-| Sprint 2 3.2 | I | A | C | C | I | **R por designar** |
+| Arquitectura 2.2 | I | A/R | C | C | C | — |
+| Sprint 1 3.1 | I | A | R (capacidad AI) | R (capacidad AI) | I | — |
+| Sprint 2 3.2 | I | A | R (capacidad AI) | R (capacidad AI) | I | — |
 | Pruebas UAT 3.3 | I | A | C | R | C | — |
 | Gate 4.1 | A | C | I | R (QA) | I | **R despliegue por designar** |
 | Capacitación y guías 5.1–5.3 | I | A | C | I | R | — |
 | Cierre 5.4 | A | R | C | C | C | — |
 
-**Nota de control de RACI:** se mantiene **un solo A** por entregable; los **R técnicos pendientes no son nombramientos efectivos**. El gerente debe designarlos entre los cuatro integrantes y validar capacidad y evidencias antes de marcar esos entregables como cerrados.
+**Nota de control de RACI:** se mantiene **un solo A** por entregable. La asignación de responsables técnicos corresponde al modelo de roles indicado por el equipo, pero **no acredita que realizaron cada desarrollo, gate o despliegue**. La autoría y ejecución real siguen sujetas a prueba.
 
 **Rol GP:** planifica alcance, plazo y costo; lidera acuerdos y revisiones; gestiona interesados, bloqueos, presupuesto, riesgos y acta final; reporta al sponsor. Requiere conocimientos PMBOK, ágil y liderazgo.
 
-**Rol técnico por asignar:** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
+**Rol de AI Engineering (Jorge y Oliver, capacidad equivalente):** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
 
-**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); responsabilidad técnica S1 a gate y nivelación S7 (Gemini/ADK/GCP), asignación nominal pendiente; calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
+**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); responsabilidad técnica S1 a gate y nivelación S7 (Gemini/ADK/GCP), asignación de autores de despliegue pendiente de evidencia; calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
 
 ## Fichas 6 y 7
 Checklist cruzada requiere revisión del otro equipo y sus observaciones; no inventar revisión. Captura individual del curso autoinstructivo permanece **pendiente**. Conservarlas como evidencias separadas.
