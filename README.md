@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- [Validación documental Fase 1 — 15 archivos confirmados](gestion/VALIDACION-DOCUMENTOS-FASE1-2026-12-03.md) — inventario verificado, sin duplicaciones; distingue documentos existentes de evidencias todavía pendientes.
 - [Matriz maestra de brechas Fase 1](gestion/BRECHAS-CIERRE-FASE1.md) · [trazabilidad técnica](gestion/TRAZABILIDAD-TECNICA-POC.md) · [inventario de entregables](gestion/INVENTARIO-ENTREGABLES-FASE1.md).
 - [Video demostración 22.1](gestion/VIDEO-DEMO-22-1.md), [sustentación 22.2](gestion/VIDEO-SUSTENTACION-22-2.md), [Anexo 4](gestion/ANEXO4-EVIDENCIA-INDIVIDUAL.md) y [responsabilidad social 23.1](gestion/RESPONSABILIDAD-SOCIAL-23-1.md) — controles de evidencia pendientes.
 - [S01: Caso de negocio, enfoque, FAE/APO](entregas/S01_Taller1.md).
