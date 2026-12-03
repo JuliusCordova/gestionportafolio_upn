@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- [Conciliación con el Word S02 v1.1 — fuente histórica prevalente](gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md) — distingue cinco miembros y RACI de octubre de cuatro miembros de la actualización posterior; plazo, BAC, revisión cruzada y evidencias.
 - [Asignación de responsables de los issues #2–#7](gestion/ASIGNACION-ISSUES-CIERRE-FASE1.md): Julio como coordinador GitHub, responsables funcionales individualizados; evidencias aún pendientes.
 - [Expediente de actas de Fase 1 — seis borradores de coordinación y gate](gestion/actas-cierre/README.md) (19, 23, 24, 26/11 y 01, 03/12); sin atribuir reuniones ni aprobaciones no verificadas.
 - [Contribuciones individuales obligatorias: Oliver, Jorge y Nicol](gestion/CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md) — issues #8–#10, commits y PR desde sus respectivas cuentas, revisión posterior del GP; pendientes de ejecución personal.
@@ -38,7 +39,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 El repositorio UPN es la **fuente de verdad de la gestión académica y del alcance del piloto de seis semanas**. El repositorio técnico contiene el software existente, documentación de arquitectura, políticas, pruebas y guías operativas que se reutilizan como referencias. No se afirma que todas las capacidades estén implantadas ni que exista certificación productiva.
 
 ## Equipo
-**Equipo académico vigente de Fase 1: cuatro integrantes.** Costeo: Julio arquitecto (1 FTE técnico equivalente); Jorge y Oliver AI Engineers (1 FTE técnico equivalente compartido); Nicol negocio/cambio, sin tercer FTE técnico. Horas reales pendientes de validar.
+**Equipo vigente en expediente actualizado: cuatro integrantes (posterior al Word S02 original, que registraba cinco).** Costeo: Julio arquitecto (1 FTE técnico equivalente); Jorge y Oliver AI Engineers (1 FTE técnico equivalente compartido); Nicol negocio/cambio, sin tercer FTE técnico. Horas reales pendientes de validar.
 - Julio César Córdova Díaz — gerente del proyecto y arquitecto de soluciones.
 - Oliver Jhonatan Cueva López — analista funcional y AI Engineer (capacidad equivalente).
 - Jorge Luis Caballero Andrada — calidad y AI Engineer (capacidad equivalente).
