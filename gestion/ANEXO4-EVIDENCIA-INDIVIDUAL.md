@@ -6,8 +6,7 @@
 |---|---|---|---|---|
 | Julio César Córdova Díaz | Pendiente | Pendiente | Pendiente | Sin evidencia |
 | Oliver Jhonatan Cueva López | Pendiente | Pendiente | Pendiente | Sin evidencia |
-| Robinson Eduardo Guevara Ángeles | Pendiente | Pendiente | Pendiente | Sin evidencia |
 | Jorge Luis Caballero Andrada | Pendiente | Pendiente | Pendiente | Sin evidencia |
 | Nicol Grijaldo Chicana Chicana | Pendiente | Pendiente | Pendiente | Sin evidencia |
 
-**Discrepancia de composición del equipo:** el usuario confirmó cuatro personas para distribuir costos de dos FTE, pero ello **no acredita que el grupo académico haya sido formalmente reducido de cinco a cuatro**. Si el parche de retiro de Robinson es válido, actualizar la lista prospectivamente y registrar fecha/causa sin alterar evidencia histórica. Seguimiento [#6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6). No publicar datos privados innecesarios.
+**Nómina vigente de Fase 1:** cuatro integrantes (Julio, Oliver, Jorge y Nicol), conforme a la instrucción de actualización documental del equipo del 03/12/2026. Se requieren cuatro capturas individuales auténticas. La distribución de dos FTE es un modelo de costos, no prueba de horas o autoría individual. Seguimiento [#6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6).
