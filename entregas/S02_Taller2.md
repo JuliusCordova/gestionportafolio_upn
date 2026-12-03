@@ -123,7 +123,7 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 | Acta / constitución 1.1.1 | A | R | I | I | I |
 | Alcance, EDT y cronograma 1.2.1 | A | R | C | I | C |
 | Specs 2.1 | I | A | R | C | C |
-| Diseño de arquitectura e identidad 2.2 | I | A/R | C | C | I |
+| Diseño de arquitectura e identidad 2.2 | I | A/R | C | I | I |
 | Sprint 1 3.1 | I | A/R | C | C | I |
 | Sprint 2 3.2 | I | A/R | C | C | I |
 | Pruebas integrales y UAT 3.3 | I | A | C | R | C |
