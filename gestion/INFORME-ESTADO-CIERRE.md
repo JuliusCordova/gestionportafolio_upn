@@ -6,7 +6,7 @@
 
 El equipo actualizó la línea de costeo de la PoC a un **AC académico aprovisionado de S/ 17,540.38**. Este importe considera dos FTE técnicos equivalentes —Julio como arquitecto (1 FTE) y Jorge y Oliver como AI Engineers (0.5 FTE cada uno)— dentro de un equipo de cuatro integrantes; Nicol mantiene negocio y gestión del cambio sin un FTE técnico adicional valorizado, cargas laborales provisionales, GCP, herramientas IA, inferencia Gemini y S/ 2,000 de capacitación mediante recibo por honorarios.
 
-Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deben figurar como resultados reales. La determinación de CPI, CV, SV y SPI sigue pendiente de un EV y un PV comparables con el alcance medido.
+Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deben figurar como resultados reales. Se completó un **escenario académico ilustrativo** con PV presupuestado y EV simulado en la misma base de S/ 17,540.375: **CPI y SPI S6 = 0.80** en el ejercicio. **No equivalen a indicadores medidos**; faltan evidencias de aceptación y un AC verificado de S7 para calcular resultados reales.
 
 **Cronograma actualizado:** seis semanas de línea base y una **S7 de nivelación**, preservada por decisión del equipo y descrita en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El gate del 23/11 y cierre del 24/11 están **reportados** pero su evidencia primaria aún debe cotejarse. **No se declara aprobación final.**
 
@@ -19,8 +19,8 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 | Dimensión | Situación al corte | Evidencia |
 |---|---|---|
 | Costos de ejecución académica | AC **aprovisionado S/ 17,540.38** | [Modelo financiero](COSTOS-REALES-POC.md) |
-| Serie temporal financiera | AC por semana documentado | [Curva S](CURVA-S-POC.md) |
-| Desempeño de valor ganado | CPI, CV, SPI y SV pendientes | [Análisis EVM](VALOR-GANADO-POC.md) |
+| Serie temporal financiera | AC provisionado, PV modelado y EV **simulado** en curva S y CSV; no son medidas de avance real | [Curva S](CURVA-S-POC.md) |
+| Desempeño de valor ganado | **Escenario académico:** CPI y SPI S6 = 0.80; valor ganado real pendiente de aceptación y AC S7 no verificado | [Análisis EVM](VALOR-GANADO-POC.md) |
 | Sprint 1 (S2–S3) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Sprint 2 (S4–S5) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Gate base S6 → nivelación S7 | Ajuste documentado; evidencia de gate/cierre reportados 23–24/11 pendiente de cotejar | [CR de nivelación](CR-FASE1-CRONO-01.md) |
