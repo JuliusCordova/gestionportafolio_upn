@@ -1,3 +1,5 @@
+**AVISO DE VERSIÓN SUPERADA (03/12/2026):** Este análisis contrasta con el Word S02 histórico. La nueva **fuente prevalente para el estado final** es el [Informe Final APS Grupo 5 v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md), con cuatro autores, seis actas de octubre-noviembre, CPI/SPI 0.97 en S6 y 1.00 en S7. Este archivo se preserva únicamente para explicar la evolución de los documentos.
+
 # Conciliación de contradicciones — prevalece el Word S02 original
 
 **Documento fuente prioritario:** `S02_Grupo5_Taller2 (2).docx` (versión 1.1, fecha documental 24/10/2026, archivo conservado por el equipo; consultado el 03/12/2026). **Autoridad:** contiene el relato y datos académicos originales del Taller 2. **Este informe es una actualización documental posterior**, no corrige retroactivamente el documento entregado ni certifica su aprobación externa.
