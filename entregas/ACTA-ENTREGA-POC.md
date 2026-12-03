@@ -8,7 +8,7 @@
 
 Documentar la entrega académica de la PoC y sus costos aprovisionados, con identificación del trabajo de industrialización que queda fuera de la presente entrega. Referencias: [cronograma académico](../gestion/PLAN-6-SEMANAS.md), [valor ganado](../gestion/VALOR-GANADO-POC.md) y [modelo de costos](../gestion/COSTOS-REALES-POC.md).
 
-**Cronograma de entrega:** S1–S6 es la línea base; el equipo mantiene S7 de nivelación y cierre documental según [CR de cronograma](../gestion/CR-FASE1-CRONO-01.md). Gate 23/11 y cierre 24/11 son fechas **reportadas y pendientes de contraste**. El acta continúa como **borrador sin conformidad final certificada**.
+**Cronograma de entrega:** S1–S6 es la línea base; el equipo mantiene S7 de nivelación y cierre documental según [CR de cronograma](../gestion/CR-FASE1-CRONO-01.md). El **Informe Final v2** declara un **Go simulado el 23/11 y entrega/cierre académico el 24/11**, con CA-01 a CA-10 aceptados dentro del caso. Esto no equivale a firma de sponsor empresarial; **las casillas de conformidad de esta acta auxiliar permanecen sin firma real**.
 
 ## 2. Costo reconocido en el escenario académico de Fase 1
 
