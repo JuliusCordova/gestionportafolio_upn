@@ -60,6 +60,18 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 **No combinar** las pruebas de desarrollo de AYNIQ en `fase-2` con la evidencia académica específica del piloto ATLAS: son frentes relacionados, pero no son la misma entrega ni la misma aceptación.
 
+## Anexo 4 — Curso autoinstructivo (evidencia individual)
+
+| Requisito | Responsable | Evidencia | Estado |
+|---|---|---|---|
+| Captura de avance de Julio César Córdova Díaz | Julio | Captura individual identificable, curso, módulo/% y fecha | Pendiente |
+| Captura de avance de Oliver Jhonatan Cueva López | Oliver | Igual requisito | Pendiente |
+| Captura de avance de Robinson Eduardo Guevara Ángeles | Robinson | Igual requisito | Pendiente |
+| Captura de avance de Jorge Luis Caballero Andrada | Jorge | Igual requisito | Pendiente |
+| Captura de avance de Nicol Grijaldo Chicana Chicana | Nicol | Igual requisito | Pendiente |
+
+**Diferencia detectada:** el checklist de entrega dice “(4)”, pero la guía UPN solicita la evidencia **de cada estudiante** y el Grupo 5 tiene cinco integrantes. Preparar cinco casillas, confirmar con docente si realmente solo exige cuatro. No atribuir avances que no se han visto. **Consolidación:** Julio. Seguimiento: [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6).
+
 ## Criterios de cierre
 
 - [ ] IMP-03: URL real GitHub Projects y captura real adjunta.
@@ -68,5 +80,6 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 - [ ] Actas: confirmar cuáles reuniones posteriores al 19/11 ocurrieron y participantes/acuerdos reales.
 - [ ] Matriz de entrega final, validación académica y aceptación simulada sustentadas.
 - [ ] Registrar decisión Go/Conditional Go/No-Go si existe acta verificable.
+- [ ] Anexo 4: recopilar capturas individuales auténticas (Grupo 5: cinco miembros; instrucción de “4” por aclarar) y registrar evidencia sin exponer datos privados.
 
 **Estado general: seguimiento creado; cierre documental condicionado a evidencias pendientes.**
