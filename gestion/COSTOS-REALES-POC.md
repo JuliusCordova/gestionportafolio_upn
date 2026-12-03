@@ -104,7 +104,7 @@ Para facilitar la curva S y la comparación financiera, los **costos técnicos r
 
 **Reconciliación con sprints del Gantt:** S1 = diseño y gestión; S2–S3 = Sprint 1; S4–S5 = Sprint 2; S6 = gate, transición y cierre **planificados en línea base**. El equipo mantiene **S7 como nivelación/cierre documental** dentro de Fase 1, registrada en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El presupuesto de 480 horas corresponde **solo a seis semanas**; **no se han confirmado horas adicionales ni costo incremental en S7**. No presentar S7 como Sprint 3 ni incluirla en Fase 2.
 
-**Nota técnica para curva S:** esta es la curva del **AC académico aprovisionado**, con gastos técnicos distribuidos por semana y capacitación provisionada en S6. **No es evidencia de desembolsos semanales reales**. Para presentar curva S completa y CPI se requiere PV y EV por semana sobre la misma línea base.
+**Nota técnica para curva S:** el [CSV actualizado](curva-s-ac-aprovisionado.csv) presenta **PV académico** y **EV explícitamente simulado** sobre el supuesto BAC de ejercicio S/ 17,540.375, separadamente del BAC histórico del charter S/ 110,000. **CPI/SPI S6 = 0.80 en el escenario educativo**, sin constituir indicadores reales certificados. Se conserva el AC como provisión, no como desembolsos reales.
 
 ## 7. Desarrollo futuro (Fase 2) — estimación preliminar de industrialización, cuatro semanas; NO AC de la PoC
 
@@ -124,13 +124,13 @@ Para facilitar la curva S y la comparación financiera, los **costos técnicos r
 
 ## 8. Tratamiento de AC, CPI, CV, curva S y entregables académicos
 
-Las cifras anteriores **AC S/ 94,300 y CPI 0.975** estaban marcadas como **ilustrativas**. Para la **PoC académica de seis semanas**, el equipo **adopta AC aprovisionado S/ 17,540.38** como dato base de costo a incorporar en el informe, curva S, informe de estado, Acta 6, objetivos y acta de entrega, siempre con la calificación de **aprovisionado**. El **CPI anterior no es válido** para este nuevo AC; calcular `EV / 17,540.38` solo después de definir y verificar el **EV comparable en el mismo alcance y corte**. Mantener el presupuesto simulado de S/ 110,000 como línea base histórica: **no reinterpretar la mejora aparente en costos como ahorro real**, ni comparar sin conciliar alcance/EV/BAC.
+Las cifras anteriores **AC S/ 94,300 y CPI 0.975** estaban marcadas como **ilustrativas**. Para la **PoC académica de seis semanas**, el equipo **adopta AC aprovisionado S/ 17,540.38** como dato base de costo a incorporar en el informe, curva S, informe de estado, Acta 6, objetivos y acta de entrega, siempre con la calificación de **aprovisionado**. El **CPI anterior no es válido** para este nuevo AC. Se documenta un **ejercicio de PV/EV simulado** sobre BAC académico S/ 17,540.375, con CPI/SPI S6 = 0.80 hipotéticos; solo presentar CPI real después de verificar EV comparable en el mismo alcance y corte. Mantener el presupuesto simulado de S/ 110,000 como línea base histórica: **no reinterpretar la mejora aparente en costos como ahorro real**, ni comparar sin conciliar alcance/EV/BAC.
 
 Fórmulas:
 - `AC_academico_aprovisionado(S6) = costo laboral valorizado + carga laboral provisionada + GCP presupuestado + licencias IA presupuestadas + tokens Gemini estimados + capacitación RPH provisionada = S/ 17,540.38`.
 - `AC_contable_verificado = costos realmente devengados y documentados` (sin valor acreditado aún; no confundir con provisión).
-- `CPI_academico = EV_comparable / AC_academico_aprovisionado` (**pendiente**; falta EV de la PoC al mismo corte y alcance).
-- `CV_academico = EV_comparable - AC_academico_aprovisionado` (**pendiente**).
+- `CPI_academico_simulado_S6 = EV_simulado(14032.30) / AC_aprovisionado(17540.375) = 0.80` (**solo ejercicio**; CPI real pendiente de EV verificado).
+- `CV_academico_simulado_S6 = EV_simulado(14032.30) - AC_aprovisionado(17540.375) = -3508.075` (**solo ejercicio**).
 - `EAC` y `ETC` solo cuando se definan el BAC/EV/AC comparables.
 - En la curva S académica, usar la **serie de AC aprovisionado por semana** de la sección 6 y, cuando se disponga de ellos, incorporar PV y EV comparables. Mantener separado cualquier gráfico de AC contable real.
 
@@ -157,7 +157,7 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 | Gemini | 500 solicitudes de PoC estimadas | Logs de tokens o factura/Vertex AI Usage | PENDIENTE |
 | Capacitación por recibo por honorarios | S/ 2,000 imputados provisionalmente a S6 | Recibo por honorarios, conformidad del servicio, fecha real y constancia de pago si se afirma pagado | PENDIENTE |
 | Tipo de cambio | S/ 3.75 presupuestario | Tipo de cambio aplicable al gasto real según fecha | PENDIENTE |
-| EV/PV/BAC para CPI | No validado para este corte | Plan y mediciones de avance, aprobación académica | PENDIENTE |
+| EV/PV/BAC para CPI real | PV modelo y EV simulado del ejercicio publicados; EV de entregables aceptados y BAC rebaselined formalmente no validados | Plan/EDT ponderada, evidencias y aprobación académica | PENDIENTE PARA MEDICIÓN REAL |
 
 **Anexos recomendados:** planilla de horas semanal firmada/validada, extracto GCP Billing, constancia de licencias, extracto de uso de modelo anonimizado, hoja de cálculo con fórmulas, y registro CR de actualización de informes. No almacenar nóminas o datos de pago personales en repositorio público.
 
@@ -171,6 +171,6 @@ Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académic
 
 ## 10. Conclusión utilizable en el informe final
 
-> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, asignada nominalmente a Julio (arquitectura) y Jorge/Oliver (AI Engineering), dentro de una nómina académica de cuatro integrantes con Nicol a cargo de negocio/cambio sin FTE técnico adicional. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado requieren EV comparable. Se contempla como referencia preliminar un bloque de industrialización de cuatro semanas y **S/ 11,327.00 proyectados** dentro del **desarrollo futuro (Fase 2)**; este monto no representa el presupuesto completo de Fase 2 ni entra al AC de la PoC.
+> Para valorizar económicamente la PoC de seis semanas se adoptó la capacidad equivalente de **un AI Engineer y un Arquitecto de Soluciones a tiempo completo**, asignada nominalmente a Julio (arquitectura) y Jorge/Oliver (AI Engineering), dentro de una nómina académica de cuatro integrantes con Nicol a cargo de negocio/cambio sin FTE técnico adicional. Sobre tarifas mensuales declaradas de S/ 3,000 y S/ 4,000, una jornada convencional de 40 horas por semana y una provisión presupuestaria provisional del 40% por carga laboral, el esfuerzo de 480 horas representa un costo de personal de **S/ 14,700.00**. Se presupuestan adicionalmente S/ 562.50 para Google Cloud, S/ 258.75 para herramientas IA, S/ 19.13 para inferencia de Gemini durante pruebas y **S/ 2,000.00 de capacitación por recibo por honorarios**, alcanzando **S/ 17,540.38 como costo total valorizado de la PoC**. Este importe **sustituye el AC ilustrativo solo como AC académico aprovisionado**, no como desembolso contable acreditado; los indicadores de valor ganado reales requieren EV comparable; existe un escenario educativo con CPI/SPI S6 = 0.80, no medidos. Se contempla como referencia preliminar un bloque de industrialización de cuatro semanas y **S/ 11,327.00 proyectados** dentro del **desarrollo futuro (Fase 2)**; este monto no representa el presupuesto completo de Fase 2 ni entra al AC de la PoC.
 
 **Responsable de consolidación:** GP / Grupo 5. **Control de calidad documental:** la aprobación de la provisión académica por el equipo no equivale a facturas, pagos, firmas de sponsor, asistencia ni métricas de aprendizaje verificadas.  
