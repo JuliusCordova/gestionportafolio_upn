@@ -1,6 +1,6 @@
 # Fase 1 — Conciliación de pendientes de cierre frente a diagnóstico de Claude
 
-**Corte:** 03/12/2026. **Estado:** evaluación basada en hallazgos entregados por el usuario y comprobación de README, Gantt y trazabilidad de las ramas `main` / `fase-1` con GitHub. No se contó aquí con el informe final fuente ni el parche `repo_retirar_Robinson.patch`; **las afirmaciones sobre esos archivos no se consideran verificadas**. La Fase 2 es **desarrollo futuro**, fuera de esta entrega de PoC.
+**Corte:** 03/12/2026. **Estado:** evaluación basada en hallazgos entregados por el usuario y comprobación de README, Gantt y trazabilidad de las ramas `main` / `fase-1` con GitHub. En el diagnóstico original no se contó con informe final fuente ni el parche de nómina citado por el equipo; **las afirmaciones sobre esos archivos no se consideraron verificadas**. **Actualización posterior de 03/12/2026:** el equipo solicitó expresamente que la documentación vigente de fase-1 refleje cuatro integrantes. La Fase 2 es **desarrollo futuro**, fuera de esta entrega de PoC.
 
 ## Semáforo de pendientes y soporte
 
@@ -15,7 +15,7 @@
 | P1 | Anexo 4 autoinstructivo | Capturas por integrante | Pendientes en [issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6) | Evidencia auténtica individual; confirmar roster cuatro vs cinco |
 | P1 | 23.1 responsabilidad social | Organización/contacto/fecha | Pendientes en [issues #3 y #4](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) | Confirmar organización real, contacto autorizado, fecha y respaldo |
 | P1 | Entregables S03–S06 | No están en `main` | README `main` solo indexa S01/S02, mientras `fase-1` contiene anexos de cierre, costos, EVM, informe de estado y borrador de acta. No se han validado talleres 3–6 originales | Localizar entregas efectivas, subirlas con procedencia real, indexar y preparar PR a `main` |
-| P1 | Membresía Robinson | Parche para retirar Robinson en cinco archivos | `main` y `fase-1` siguen listando cinco personas. El equipo declaró **cuatro participantes del esfuerzo de costeo**, no necesariamente baja académica de alguien; parche no disponible aquí | Revisar causa/evidencia antes de aplicar parche; no borrar historial sin confirmación |
+| P1 | Nómina académica | Diagnóstico original observó cinco integrantes en documentos antiguos | **Actualizado posteriormente en fase-1 a cuatro integrantes** por solicitud expresa del equipo; la base original en `main` no se modifica | Pendiente designación de responsables técnicos y confirmación de evidencias individuales |
 | P1 | Trazabilidad del README | Ya existen UAT, pesos scoring y OIDC en informe | `main` sigue consignando verificaciones pendientes; no se consultó el informe fuente en esta revisión | Vincular capturas/actas/commits y marcar solo lo probado |
 | P2 | Revisión cruzada | No hay registro verificable | `TRAZABILIDAD-UPN.md` la tiene pendiente; no se ha recibido acta | Registrar no realizada si procede o adjuntar revisión auténtica |
 
