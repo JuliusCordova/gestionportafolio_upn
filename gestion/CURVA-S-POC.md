@@ -1,6 +1,6 @@
 # Fase 1 — Curva S del costo académico aprovisionado (PoC)
 
-**Horizonte:** seis semanas (S1–S6); datos de [costeo aprobado](COSTOS-REALES-POC.md). **No incluye** las cuatro semanas futuras de industrialización.
+**Horizonte:** seis semanas (S1–S6); datos de [costeo aprobado](COSTOS-REALES-POC.md). **No incluye Fase 2 (desarrollo futuro)**; la estimación de cuatro semanas de industrialización es solo un componente preliminar de esa fase.
 
 ```mermaid
 xychart-beta
