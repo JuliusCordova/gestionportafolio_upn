@@ -67,3 +67,11 @@ La Ficha 4 (S02) — EDT 2.2, 3.1, 3.2 y 4.1 — se conecta a [SDD 05 arquitectu
 
 ## 7. Trazabilidad de modelos y agentes ADK
 EDT 2.1/2.2 y RF-02/03/04/05 se respaldan en [SDD 08 ADK](../sdd/08-ADK-AGENTES-Y-ORQUESTACION.md), diagrama de subagentes y contracts; EDT 2.2/3.1/3.2, RF-01/06/07/10 y CA-03/04/06/08 en [SDD 09 Data/Metadata](../sdd/09-MODELOS-DATOS-Y-METADATOS.md). Catálogos y diccionario copiados de DataGob, contrato AgentOps versionado, arquitectura GCP sigue en SDD 06. Cotejar DTO/OpenAPI real antes de ejecutar migraciones.
+
+
+## 8. Seguimiento de cierre (secciones 14.1 y 23.1)
+
+- [Tablero de seguimiento documentado](SEGUIMIENTO-CIERRE.md) con issues GitHub enlazados y Gantt S1–S6. **IMP-03 sigue abierto:** enlace y captura de un tablero GitHub Projects específico no obtenidos.
+- [Actas preliminares de cierre](actas-cierre/README.md), correspondientes a fechas de cadencia posteriores al 19/11; **no se consideran reuniones efectivamente realizadas sin evidencia del equipo**.
+- Sección 23.1: [issue organización/contacto](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) y [issue fecha](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4), ambos responsables Nicol / equipo, **pendientes de confirmación real**.
+- [IMP-03](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) y [validación de reuniones](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5) pendientes.
