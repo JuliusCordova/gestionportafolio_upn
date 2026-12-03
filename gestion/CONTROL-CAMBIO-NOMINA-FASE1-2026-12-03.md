@@ -31,4 +31,4 @@ Esta es una **rectificación de documentación vigente a solicitud del equipo**,
 ## Verificación
 Se volvió a leer el contenido vigente de los quince archivos identificados para el cambio: **cero apariciones del nombre retirado** en esos quince documentos. También se corrigieron menciones residuales de una nómina de cinco miembros en el seguimiento y el modelo de costos.
 
-**Próxima acción:** completar el RACI técnico final y las cuatro capturas del curso con responsables/evidencias auténticos.
+**RACI final:** conciliado con Tabla 47 del Informe Final v2: Julio GP y líder técnico, Oliver funcional, Jorge QA y Nicol negocio/cambio. La identidad de roles no convierte en horas medidas las capacidades técnicas presupuestarias. **Pendiente:** capturas individuales originales del curso y horas reales de S7.
