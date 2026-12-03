@@ -139,6 +139,10 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 
 **Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); responsabilidad técnica S1 a gate y nivelación S7 (Gemini/ADK/GCP), asignación de autores de despliegue pendiente de evidencia; calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
 
+### Modalidad de trabajo técnico declarada en seguimiento de Fase 1
+
+Julio publicó en GitHub documentos base del proyecto; Jorge y Oliver trabajaron a partir de ellos en entornos de desarrollo locales; Julio revisó después sus entregables, según su declaración posterior de dirección. La modalidad **no requiere inferir commits individuales en GitHub**, pero la ejecución y la revisión deben sustentarse con entregables y constancias para certificar criterios de aceptación. Véase [matriz técnica](../gestion/TRAZABILIDAD-TECNICA-POC.md). La presente sección es una **actualización posterior** a la ficha S02 original, no una reconstrucción de actas anteriores.
+
 ## Fichas 6 y 7
 Checklist cruzada requiere revisión del otro equipo y sus observaciones; no inventar revisión. Captura individual del curso autoinstructivo permanece **pendiente**. Conservarlas como evidencias separadas.
 
