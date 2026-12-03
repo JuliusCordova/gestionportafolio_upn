@@ -1,12 +1,14 @@
 # Fase 1 — Acta de entrega académica de PoC (borrador de validación)
 
-**Proyecto:** ATLAS DataGob / AYNIQ — Grupo 5 UPN. **Alcance:** PoC ejecutada de seis semanas.  
+**Proyecto:** ATLAS DataGob / AYNIQ — Grupo 5 UPN. **Alcance:** PoC con base de seis semanas y **S7 de nivelación documental/cierre**.  
 **Director del proyecto:** Julio César Córdova Díaz. **Sponsor/PO/Seguridad:** figuras simuladas en el marco de la evaluación académica.  
 **Estado:** **BORRADOR**, sin firmas de conformidad ni aceptación final demostrada.
 
 ## 1. Objeto
 
 Documentar la entrega académica de la PoC y sus costos aprovisionados, con identificación del trabajo de industrialización que queda fuera de la presente entrega. Referencias: [cronograma académico](../gestion/PLAN-6-SEMANAS.md), [valor ganado](../gestion/VALOR-GANADO-POC.md) y [modelo de costos](../gestion/COSTOS-REALES-POC.md).
+
+**Cronograma de entrega:** S1–S6 es la línea base; el equipo mantiene S7 de nivelación y cierre documental según [CR de cronograma](../gestion/CR-FASE1-CRONO-01.md). Gate 23/11 y cierre 24/11 son fechas **reportadas y pendientes de contraste**. El acta continúa como **borrador sin conformidad final certificada**.
 
 ## 2. Costo reconocido en el escenario académico de Fase 1
 
@@ -20,13 +22,15 @@ Documentar la entrega académica de la PoC y sus costos aprovisionados, con iden
 | Capacitación mediante recibo por honorarios | 2,000.00 |
 | **Total, S6** | **17,540.375 (S/ 17,540.38)** |
 
+**Alcance de la provisión:** S/ 17,540.38 corresponde a **seis semanas de esfuerzo valorizado**. S7 no cuenta con horas incrementales confirmadas y no se presupuestan horas adicionales sin evidencia. **No afirmar costo adicional cero medido.**
+
 **Tratamiento del cambio:** El AC ilustrativo de S/ 94,300 se sustituye en el ejercicio por **AC académico aprovisionado de S/ 17,540.38**. El CPI ilustrativo 0.975 no es transferible y se mantiene pendiente hasta disponer de EV comparable. **No se afirma que el costo se pagó ni que exista un RPH emitido.**
 
 ## 3. Entregables y criterios de aceptación
 
 | Entregable / criterio | Estado de evidencia |
 |---|---|
-| Charter, EDT, SDD y Gantt S1–S6 | Documentación referenciada en repositorio |
+| Charter, EDT, SDD y Gantt base S1–S6 + nivelación S7 | Documentación referenciada en repositorio |
 | Incrementos Sprint 1 y Sprint 2 | Requieren vincular evidencias/aceptaciones de cada hito |
 | Gate Cloud Run, identidad y smoke | Evidencia de ejecución/aceptación pendiente de conciliación |
 | Informe financiero de costos y curva S | Publicados y versionados |
