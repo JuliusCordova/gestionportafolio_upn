@@ -13,7 +13,7 @@
 
 Establecer el costo económico atribuible a la **PoC ejecutada de seis semanas** y una estimación **separada** para cuatro semanas futuras de industrialización, manteniendo la línea base académica de seis semanas del cronograma S1–S6.
 
-Se diferencia el costo de recursos y servicios imputado al proyecto del **presupuesto original prevalente del Word S02 v1.1: S/ 110,000 (simulación académica)**. El Word también registra una **nómina histórica de cinco** y un **RACI distinto**; el costeo técnico que sigue representa la adaptación posterior del equipo de cuatro e **hipótesis de provisión**, no los roles ni la programación económica original. [Matriz de conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md). No reemplazar automáticamente el BAC o la línea base originalmente aprobada: el análisis de valor ganado compara PV/EV/AC con igual alcance y fecha de corte.
+Se diferencia el costo de recursos y servicios imputado al proyecto del **presupuesto original prevalente del Word S02 v1.1: S/ 110,000 (simulación académica)**. El Word **S02 histórico** registraba cinco personas y un RACI diferente, pero el **Informe Final v2 prevalece** para la nómina definitiva de cuatro y los roles académicos de cierre. El costeo técnico siguiente es una **hipótesis de capacidad equivalente separada del aporte de los cuatro autores**. [Fuente vigente](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md). No reemplazar automáticamente el BAC o la línea base originalmente aprobada: el análisis de valor ganado compara PV/EV/AC con igual alcance y fecha de corte.
 
 ## 2. Setup de recursos y tarifas — base de costeo acordada
 
@@ -149,7 +149,7 @@ Fórmulas:
 - `CPI_academico_simulado_S6 = EV_escenario_Word_v2(16977) / AC_aprovisionado(17540.375) ≈ 0.97` (**solo ejercicio**; CPI real pendiente de EV verificado).
 - `CV_academico_simulado_S6 = EV_escenario_Word_v2(16977) - AC_aprovisionado(17540.375) = -563.375` (**solo ejercicio**).
 - `EAC` y `ETC` solo cuando se definan el BAC/EV/AC comparables.
-- En la curva S académica, usar la **serie de AC aprovisionado por semana** de la sección 6 y, cuando se disponga de ellos, incorporar PV y EV comparables. Mantener separado cualquier gráfico de AC contable real.
+- En la curva S académica se usan **PV y EV de Tabla 40 del Word final v2**, junto con AC aprovisionado semanal de la sección 6; mantener separado cualquier gráfico de AC contable real.
 
 Documentos en los que se debe reemplazar el AC ilustrativo por el **AC académico aprovisionado** y recalcular indicadores solo con EV comparable:
 1. Análisis de valor ganado (AC/CPI/CV).
