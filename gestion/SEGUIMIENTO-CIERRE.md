@@ -38,10 +38,12 @@ No declarar taller ejecutado/organización confirmada sin soporte. **El responsa
 
 ## Actas posteriores al 19/11: control de evidencias
 
-El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y revisión quincenal de sprint los sábados. **La cadencia no demuestra asistencia o celebración.** El plan semanal no tiene fechas exactas de S5/S6, por lo que la adscripción es orientativa.
+El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y revisión quincenal de sprint los sábados. También se incluyeron un corte documental de 19/11 y una ficha de gate reportado de 23/11, **sin presumir reuniones realizadas**. **La cadencia no demuestra asistencia o celebración.** El plan semanal no tiene fechas exactas de S5/S6, por lo que la adscripción es orientativa.
 
 | Fecha de referencia | Acta preparada | Hito vinculado (propuesto) | Evidencia de sesión | Estado |
 |---|---|---|---|---|
+| 19/11/2026 | [ACTA-00](actas-cierre/ACTA-00-2026-11-19.md) | Control de avance y evidencia | Sin evidencia encontrada | **Borrador, no confirmada** |
+| 23/11/2026 | [ACTA-GATE](actas-cierre/ACTA-GATE-2026-11-23.md) | Gate reportado dentro de nivelación S7 | Sin acta/evidencia primaria de aprobación | **Ficha de gate, no aprobado** |
 | 24/11/2026 | [ACTA-01](actas-cierre/ACTA-01-2026-11-24.md) | S5: Sprint 2 y QA | Sin evidencia encontrada | **Borrador, no confirmada** |
 | 26/11/2026 | [ACTA-02](actas-cierre/ACTA-02-2026-11-26.md) | S5/S6: gate y evidencia | Sin evidencia encontrada | **Borrador, no confirmada** |
 | 01/12/2026 | [ACTA-03](actas-cierre/ACTA-03-2026-12-01.md) | S6: preentrega y taller | Sin evidencia encontrada | **Borrador, no confirmada** |
