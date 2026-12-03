@@ -1,0 +1,51 @@
+# Fase 1 — Acta de entrega académica de PoC (borrador de validación)
+
+**Proyecto:** ATLAS DataGob / AYNIQ — Grupo 5 UPN. **Alcance:** PoC ejecutada de seis semanas.  
+**Director del proyecto:** Julio César Córdova Díaz. **Sponsor/PO/Seguridad:** figuras simuladas en el marco de la evaluación académica.  
+**Estado:** **BORRADOR**, sin firmas de conformidad ni aceptación final demostrada.
+
+## 1. Objeto
+
+Documentar la entrega académica de la PoC y sus costos aprovisionados, con identificación del trabajo de industrialización que queda fuera de la presente entrega. Referencias: [cronograma académico](../gestion/PLAN-6-SEMANAS.md), [valor ganado](../gestion/VALOR-GANADO-POC.md) y [modelo de costos](../gestion/COSTOS-REALES-POC.md).
+
+## 2. Costo reconocido en el escenario académico de Fase 1
+
+| Rubro | AC académico aprovisionado (S/) |
+|---|---:|
+| Personal base (1 AI Engineer + 1 Arquitecto equivalentes, seis semanas) | 10,500.00 |
+| Carga laboral provisionada (40%) | 4,200.00 |
+| GCP durante PoC | 562.50 |
+| Licencias de IA de desarrollo | 258.75 |
+| Gemini, pruebas de la PoC | 19.125 |
+| Capacitación mediante recibo por honorarios | 2,000.00 |
+| **Total, S6** | **17,540.375 (S/ 17,540.38)** |
+
+**Tratamiento del cambio:** El AC ilustrativo de S/ 94,300 se sustituye en el ejercicio por **AC académico aprovisionado de S/ 17,540.38**. El CPI ilustrativo 0.975 no es transferible y se mantiene pendiente hasta disponer de EV comparable. **No se afirma que el costo se pagó ni que exista un RPH emitido.**
+
+## 3. Entregables y criterios de aceptación
+
+| Entregable / criterio | Estado de evidencia |
+|---|---|
+| Charter, EDT, SDD y Gantt S1–S6 | Documentación referenciada en repositorio |
+| Incrementos Sprint 1 y Sprint 2 | Requieren vincular evidencias/aceptaciones de cada hito |
+| Gate Cloud Run, identidad y smoke | Evidencia de ejecución/aceptación pendiente de conciliación |
+| Informe financiero de costos y curva S | Publicados y versionados |
+| Capacitación y manuales | Costo provisionado; realización, asistencia y satisfacción sin evidencia suficiente |
+| Tablero GitHub Projects y captura | IMP-03 pendiente |
+| Registro de reuniones después del 19/11 | Actas preliminares, no confirmar celebración sin soporte |
+| Taller con organización social | Organización, contacto y fecha por confirmar |
+
+## 4. Industrialización fuera de Fase 1
+
+**Cuatro semanas adicionales, S/ 11,327.00 proyectados**. No deben sumarse al AC de la PoC entregada; el costo económico de PoC + proyección es S/ 28,867.38. La industrialización no forma parte de una aceptación simulada de Fase 1.
+
+## 5. Conformidad
+
+| Cargo | Identidad | Estado |
+|---|---|---|
+| Gerente de proyecto | Julio César Córdova Díaz | Revisión/validación del acta pendiente |
+| Sponsor | Gerente de Datos e IA — organización piloto ficticia | Aprobación académica simulada; firma no acreditada |
+| Product Owner | Líder de Gobierno de Datos — organización piloto ficticia | Validación académica simulada; sin firma |
+| Seguridad | Oficial de Seguridad — personaje del caso académico | Revisión simulada; no autorización real de GCP |
+
+**Resultado de acta:** expediente de entrega de **Fase 1 documentado, aceptación final no certificada**. No falsear fechas de reunión, asistentes o firmas.
