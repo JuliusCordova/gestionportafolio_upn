@@ -1,0 +1,72 @@
+# Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
+
+**Corte documental:** 03/12/2026 · **Línea base:** 6 semanas · **Fuente:** [PLAN-6-SEMANAS](PLAN-6-SEMANAS.md), [S02 Taller 2](../entregas/S02_Taller2.md) · **Estado:** tablero documental GitHub + Issues, **no** vista GitHub Projects ni captura del tablero.
+
+## Tablero de seguimiento (Kanban en repositorio)
+
+| Por hacer | En curso | En revisión | Hecho |
+|---|---|---|---|
+| [RS-23.1 organización/contacto](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) | [Validar reuniones después del 19/11](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5) | Actas 01–04 publicadas como **borradores** | Cronograma seis semanas publicado |
+| [RS-23.1 fecha confirmada](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4) | [IMP-03 GitHub Projects y captura](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) | — | Charter, alcance y EDT publicados |
+
+**Las columnas representan el seguimiento documentado aquí**, no un tablero GitHub Projects nativo. Una tarea solo pasa a **Hecho** cuando tiene fuente verificable (archivo/captura/URL o validación registrada). No se ha verificado una URL de GitHub Projects para este repo.
+
+## 14.1 Tablero de seguimiento — IMP-03
+
+| Campo | Registro |
+|---|---|
+| Requisito | URL y captura del tablero **GitHub Projects** |
+| Responsable de completar | **Julio César Córdova Díaz (GP) / equipo** |
+| Issue de control | [#2 IMP-03](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) |
+| URL real del tablero GitHub Projects | **PENDIENTE — no verificada** |
+| Captura real GitHub Projects | **PENDIENTE — no obtenida** |
+| Evidencia ya disponible | [Este tablero documental Markdown](SEGUIMIENTO-CIERRE.md), [issues del repositorio](https://github.com/JuliusCordova/gestionportafolio_upn/issues), [cronograma](PLAN-6-SEMANAS.md) |
+| Cierre | **IMP-03 ABIERTO**: registrar URL nativa + captura y validación |
+
+> **Importante:** el enlace a `/projects` de un repositorio es la página general de Proyectos y **no prueba que haya un proyecto/board específico creado**. No usarla como enlace de evidencia hasta identificar el tablero concreto. Las herramientas GitHub conectadas permiten crear issues y archivos, pero no expusieron creación de GitHub Projects ni captura gráfica verificable.
+
+## 23.1 Responsabilidad social — Taller con organización
+
+| Campo solicitado | Valor/evidencia | Responsable | Seguimiento | Estado |
+|---|---|---|---|---|
+| Nombre de la organización | **POR CONFIRMAR** — no sustituir por organización piloto ficticia del caso ATLAS | Nicol / equipo | [#3](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) | Pendiente |
+| Contacto institucional | **POR CONFIRMAR** — registrar nombre/rol y canal con permiso; no publicar datos personales sin consentimiento | Nicol / equipo | [#3](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) | Pendiente |
+| Fecha acordada con organización | **POR CONFIRMAR** — falta confirmación con organización real | Nicol / equipo | [#4](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4) | Pendiente |
+| Evidencia de coordinación | **POR ADJUNTAR** — correo, carta, mensaje verificable o acta de aceptación | Nicol / equipo | [#3](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3), [#4](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4) | Pendiente |
+
+No declarar taller ejecutado/organización confirmada sin soporte. **El responsable del seguimiento es Nicol / equipo**; la identidad de la organización no se infiere del sponsor ficticio.
+
+## Actas posteriores al 19/11: control de evidencias
+
+El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y revisión quincenal de sprint los sábados. **La cadencia no demuestra asistencia o celebración.** El plan semanal no tiene fechas exactas de S5/S6, por lo que la adscripción es orientativa.
+
+| Fecha de referencia | Acta preparada | Hito vinculado (propuesto) | Evidencia de sesión | Estado |
+|---|---|---|---|---|
+| 24/11/2026 | [ACTA-01](actas-cierre/ACTA-01-2026-11-24.md) | S5: Sprint 2 y QA | Sin evidencia encontrada | **Borrador, no confirmada** |
+| 26/11/2026 | [ACTA-02](actas-cierre/ACTA-02-2026-11-26.md) | S5/S6: gate y evidencia | Sin evidencia encontrada | **Borrador, no confirmada** |
+| 01/12/2026 | [ACTA-03](actas-cierre/ACTA-03-2026-12-01.md) | S6: preentrega y taller | Sin evidencia encontrada | **Borrador, no confirmada** |
+| 03/12/2026 | [ACTA-04](actas-cierre/ACTA-04-2026-12-03.md) | S6: expediente de cierre | Sin evidencia encontrada | **Borrador, no confirmada** |
+
+**Issue de validación de reuniones:** [#5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5).
+
+## Hitos y entregables de Gantt (referencia)
+
+| Semana | Hito esperado | Evidencia documental | Responsable RACI | Estado verificable |
+|---|---|---|---|---|
+| S1 | Charter, EDT y specs | [S02](../entregas/S02_Taller2.md), [SDD](../sdd/00-SDD-MAESTRO.md) | Julio / Oliver | Documentado |
+| S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Julio | Aceptación/evidencia por confirmar |
+| S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Jorge | Pruebas finales específicas por confirmar |
+| S6 | Gate, smoke, cierre, transición y taller | [Plan S1–S6](PLAN-6-SEMANAS.md) y minutas de preparación | Julio / Jorge / Nicol | Aceptación/gate/taller por confirmar |
+
+**No combinar** las pruebas de desarrollo de AYNIQ en `fase-2` con la evidencia académica específica del piloto ATLAS: son frentes relacionados, pero no son la misma entrega ni la misma aceptación.
+
+## Criterios de cierre
+
+- [ ] IMP-03: URL real GitHub Projects y captura real adjunta.
+- [ ] Sección 23.1: organización y contacto verificados por Nicol / equipo.
+- [ ] Sección 23.1: fecha del taller confirmada con organización y evidencia.
+- [ ] Actas: confirmar cuáles reuniones posteriores al 19/11 ocurrieron y participantes/acuerdos reales.
+- [ ] Matriz de entrega final, validación académica y aceptación simulada sustentadas.
+- [ ] Registrar decisión Go/Conditional Go/No-Go si existe acta verificable.
+
+**Estado general: seguimiento creado; cierre documental condicionado a evidencias pendientes.**
