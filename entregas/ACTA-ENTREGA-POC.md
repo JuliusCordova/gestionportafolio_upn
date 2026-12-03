@@ -14,7 +14,7 @@ Documentar la entrega académica de la PoC y sus costos aprovisionados, con iden
 
 | Rubro | AC académico aprovisionado (S/) |
 |---|---:|
-| Personal base (1 AI Engineer + 1 Arquitecto equivalentes, seis semanas) | 10,500.00 |
+| Personal base (Julio: arquitecto 1 FTE equivalente; Jorge y Oliver: AI Engineers 1 FTE equivalente compartido, seis semanas) | 10,500.00 |
 | Carga laboral provisionada (40%) | 4,200.00 |
 | GCP durante PoC | 562.50 |
 | Licencias de IA de desarrollo | 258.75 |
