@@ -1,3 +1,5 @@
+**FUENTE PREVALENTE:** el informe final Word v2 registra **seis actas de reunión** en §3.1 (13/10, 22/10, 29/10, 05/11, 12/11 y 19/11), con asistentes y acuerdos. Este directorio contiene **fichas de regularización de otros hitos**, no reemplaza esas seis actas ni acredita por sí solo nuevas reuniones. [Conciliación del informe final](../FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md).
+
 # Actas de coordinación de cierre y preparación de taller (Grupo 5)
 
 **Estado:** agendas/minutas retrospectivas preliminares; no son actas firmadas ni evidencia de reuniones celebradas.
