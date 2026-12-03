@@ -97,6 +97,10 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 - [Acta de entrega Fase 1, borrador sujeto a validación](../entregas/ACTA-ENTREGA-POC.md).
 - **Fase 2 es desarrollo futuro**, aún sin alcance ni presupuesto integral aprobado; cuatro semanas de industrialización = **componente estimado**, fuera del AC de Fase 1.
 
+## Evidencias de software reutilizado
+
+Se copiaron y verificaron por SHA **8 artefactos originales** de [portafoliodatagob](../evidencias/software-referencia/README.md): smoke estándar/autenticado de agosto 2026, paquete Cloud Run, gate histórico `CONDITIONAL-GO`, aceptación, checkpoint Gemini ADK y guías de gate/despliegue. Estas pruebas **anteceden la Fase 1**; no equivalen al gate reportado del 23/11 ni prueban OIDC de noviembre. [Matriz de trazabilidad técnica](TRAZABILIDAD-TECNICA-POC.md).
+
 ## Criterios de cierre
 
 - [ ] IMP-03: URL real GitHub Projects y captura real adjunta.
