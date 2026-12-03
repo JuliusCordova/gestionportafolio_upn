@@ -43,7 +43,7 @@ El repositorio técnico **existía antes del inicio académico**. Sus especifica
 | SEC-01 | OIDC y seguridad reportados | [Smoke auth de agosto](../evidencias/software-referencia/docs/deployment/evidence/generated/20260809T213945Z/authenticated-smoke.json) acredita `403` para viewer con `header/static`; OIDC empresarial requiere prueba distinta | **Antecedente confirmado; OIDC de PoC pendiente** |
 | QA-01 | Ejecución de pruebas reportada 07/11 | Log original CI/test, versión o checksum, número de tests y resultado | Pendiente |
 | DEP-01 | Despliegue reportado 19–21/11 | Revisión de Cloud Run, URL, timestamp, image digest, cuenta de servicio y logs | Pendiente |
-| GATE-01 | Gate reportado 23/11 | [Gate histórico agosto CONDITIONAL-GO](../evidencias/software-referencia/docs/deployment/evidence/generated/20260809T213945Z/release-candidate-gate.md); para noviembre se requiere acta o decisión académica y evidencias al corte | **Gate heredado confirmado; gate UPN 23/11 pendiente** |
+| GATE-01 | Gate reportado 23/11 | [Gate histórico agosto CONDITIONAL-GO](../evidencias/software-referencia/docs/deployment/evidence/generated/20260809T213945Z/release-candidate-gate.md); para noviembre se requiere acta o decisión académica y evidencias al corte | **Informe v2 declara Go académico SIMULADO 23/11; evidencia técnica independiente del despliegue del período pendiente** |
 | CIERRE-01 | Cierre reportado 24/11 | Entregables, acta/conformidad y fecha verificable | Pendiente |
 
 ## Evidencia de autoría GitHub requerida por el profesor
