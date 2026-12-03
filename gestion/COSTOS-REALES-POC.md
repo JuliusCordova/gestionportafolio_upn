@@ -32,6 +32,19 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del **presup
 | Carga laboral adicional | 40% sobre remuneración base | **Supuesto provisionado**, NO tasa legal verificada ni carga comprobada |
 | Tipo de cambio | 1 USD = S/ 3.75 | Supuesto presupuestario; NO TC bancario/tributario observado |
 
+### Conciliación entre aportes académicos y costeo técnico (Informe Final v2)
+
+| Integrante | Rol académico y aporte documental del Word v2 (§3.4, p.17) | Capacidad técnica presupuestaria posterior | Diferencia explicada |
+|---|---|---|---|
+| Julio César Córdova Díaz | GP, facilitador, líder técnico/GCP · **35 %** del aporte académico | Arquitectura 1 FTE equivalente; 240 h estimadas | Lidera diseño, desarrollo y gate según RACI final |
+| Oliver Jhonatan Cueva López | Análisis funcional · **21.7 %** del aporte académico | 0.5 FTE AI Engineering equivalente; 120 h estimadas | El rol académico de specs no cambia por la partida presupuestaria |
+| Jorge Luis Caballero Andrada | Calidad/UAT · **21.7 %** del aporte académico | 0.5 FTE AI Engineering equivalente; 120 h estimadas | QA se conserva en el RACI; horas no equivalen a commits/pruebas observadas |
+| Nicol Grijaldo Chicana Chicana | Negocio/cambio, capacitación y guías · **21.7 %** del aporte académico | **Sin horas técnicas imputadas en las 480 h de 2 FTE** | **No equivale a cero horas de trabajo ni a cero contribución**; sus aportes se documentan en el Word, pero el modelo acotado no valoriza su dedicación ni autoriza inventar una tarifa |
+
+**Principio:** los porcentajes de aporte del informe son una **valoración académica del trabajo y entregables**, no la distribución de horas ni del costo. 35 + 21.7×3 = 100.1 % por redondeo: el Word explica que el resto 65 % se distribuye en tercios (21.666… %). La provisión técnica 240+120+120=480 h es **capacidad presupuestaria**, no partes de asistencia reales. Para un costo integral del esfuerzo del equipo, estimar y aprobar **separadamente** horas/tarifa de Nicol (y tareas de gestión de los demás si están fuera de los 2 FTE), con cuidado de no duplicar partidas. No se alteran los S/17,540.38 acordados en el ejercicio.
+
+**Prevalencia:** [Informe Final v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md) para RACI/participación de cierre; [Tabla 30](VALOR-GANADO-POC.md) para costeo PoC; roles de capacidad equivalente son una convención posterior y **no se sustituyen por cargos oficiales de Oliver/Jorge**.
+
 **Regla de no duplicidad:** el equipo académico tiene cuatro integrantes, pero el modelo valoriza solamente **1 FTE equivalente de arquitectura (Julio) + 1 FTE equivalente de AI Engineering (Jorge y Oliver)**. Nicol mantiene negocio y cambio; no es arquitecta ni AI Engineer ni se añade su dedicación como tercer FTE técnico. Sus horas y eventual costo adicional requieren respaldo independiente.
 
 ### Distribución individual provisional (no parte de horas)
