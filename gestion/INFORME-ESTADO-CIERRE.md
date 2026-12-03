@@ -26,8 +26,8 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 ## Control económico
 
 - **AC académico PoC S6:** S/ 17,540.38 aprovisionados.
-- **Industrialización futura, Fase 2:** S/ 11,327.00 proyectados, fuera del AC y de la entrega Fase 1.
-- **Costo ampliado de referencia:** S/ 28,867.38, **no ejecutado íntegramente**.
+- **Fase 2 — desarrollo futuro:** presupuesto aún por definir; se estima únicamente un bloque referencial de industrialización de cuatro semanas por S/ 11,327.00, fuera del AC y de la entrega de Fase 1.
+- **Suma parcial orientativa (Fase 1 + bloque estimado de Fase 2):** S/ 28,867.38, **no es presupuesto total aprobado de Fase 2 ni costo ejecutado íntegramente**.
 - **Capacitación:** S/ 2,000 provisionados; resultados de asistencia 14/16 y satisfacción 4.4/5 continúan **ilustrativos** hasta disponer de registros.
 - **Sponsor, PO y Seguridad:** aprobaciones simuladas por diseño del curso, no firmas reales.
 - **BAC histórico de S/ 110,000:** permanece documentado, pendiente de conciliación con el alcance de PoC para cualquier comparación de costo.
