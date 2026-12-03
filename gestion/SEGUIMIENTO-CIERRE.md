@@ -2,7 +2,7 @@
 
 # Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
 
-**Fuente original prevalente:** Word `S02_Grupo5_Taller2 (2).docx` v1.1, 24/10/2026. La ficha histórica registra cinco integrantes, S1–S6 y presupuesto S/110,000; las listas de cuatro y S7 son actualizaciones posteriores. [Conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
+**Fuente de cierre prevalente:** Informe Final APS Grupo 5 v2, con cuatro autores y actas N.°1–6 del 13/10 al 19/11, S1–S6 más S7 de nivelación, presupuesto simulado S/110,000 y PoC costeo académico S/17,540.38. [Conciliación vigente](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md). El S02 anterior queda como referencia histórica.
 
 **Corte documental:** 03/12/2026 · **Línea base:** 6 semanas · **Nivelación documental:** S7 acordada por el equipo · **Fuente:** [PLAN-6-SEMANAS](PLAN-6-SEMANAS.md), [S02 Taller 2](../entregas/S02_Taller2.md) · **Estado:** tablero documental GitHub + Issues, **no** vista GitHub Projects ni captura del tablero.
 
@@ -46,8 +46,8 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 | Fecha de referencia | Acta preparada | Hito vinculado (propuesto) | Evidencia de sesión | Estado |
 |---|---|---|---|---|
-| 19/11/2026 | [ACTA-00](actas-cierre/ACTA-00-2026-11-19.md) | Control de avance y evidencia | Sin evidencia encontrada | **Borrador, no confirmada** |
-| 23/11/2026 | [ACTA-GATE](actas-cierre/ACTA-GATE-2026-11-23.md) | Gate reportado dentro de nivelación S7 | Sin acta/evidencia primaria de aprobación | **Ficha de gate, no aprobado** |
+| 19/11/2026 | [ACTA N.°6 del Word final](actas-cierre/ACTA-INFORME-V2-06-2026-11-19.md) | UAT, DEF-01, desvío y S7 | Asistencia/acuerdos **documentados en Informe Final v2** | Acta académica declarada; registro Meet externo no cotejado |
+| 23/11/2026 | [ACTA-GATE](actas-cierre/ACTA-GATE-2026-11-23.md) | Gate de S7 | Declarado en Informe Final v2 como **Go simulado** | Aprobación académica simulada, no firma empresarial |
 | 24/11/2026 | [ACTA-01](actas-cierre/ACTA-01-2026-11-24.md) | S5: Sprint 2 y QA | Sin evidencia encontrada | **Borrador, no confirmada** |
 | 26/11/2026 | [ACTA-02](actas-cierre/ACTA-02-2026-11-26.md) | S5/S6: gate y evidencia | Sin evidencia encontrada | **Borrador, no confirmada** |
 | 01/12/2026 | [ACTA-03](actas-cierre/ACTA-03-2026-12-01.md) | S6: preentrega y taller | Sin evidencia encontrada | **Borrador, no confirmada** |
@@ -100,7 +100,7 @@ El docente exige commits propios de Oliver, Jorge y Nicol. Se registraron los ti
 
 ## Documentación financiera y acta de entrega — Fase 1
 
-- [Valor ganado y AC académico aprovisionado S/ 17,540.38](VALOR-GANADO-POC.md) — PV de base académica y EV simulado; **CPI/SPI S6 de escenario = 0.80**, no desempeño real certificado.
+- [Valor ganado y AC académico aprovisionado S/ 17,540.38](VALOR-GANADO-POC.md) — PV de base académica y EV simulado; **CPI/SPI S6 = 0.97 y S7 = 1.00 según Word final v2**, no desempeño real certificado.
 - [Curva S por semana](CURVA-S-POC.md) · [datos CSV](curva-s-ac-aprovisionado.csv).
 - [Informe de estado de cierre](INFORME-ESTADO-CIERRE.md).
 - [Acta de entrega Fase 1, borrador sujeto a validación](../entregas/ACTA-ENTREGA-POC.md).
@@ -115,7 +115,8 @@ Se copiaron y verificaron por SHA **8 artefactos originales** de [portafoliodata
 - [ ] IMP-03: URL real GitHub Projects y captura real adjunta.
 - [ ] Sección 23.1: organización y contacto verificados por Nicol / equipo.
 - [ ] Sección 23.1: fecha del taller confirmada con organización y evidencia.
-- [ ] Actas: confirmar cuáles reuniones posteriores al 19/11 ocurrieron y participantes/acuerdos reales.
+- [x] Seis actas N.° 1–6 **documentadas en Informe Final v2** y resumidas en GitHub; verificar registros externos de Meet solo si el docente los requiere.
+- [ ] Agendas adicionales (24, 26/11 y 01, 03/12): no presentar como sesiones celebradas sin prueba.
 - [ ] Matriz de entrega final, validación académica y aceptación simulada sustentadas.
 - [ ] Registrar decisión Go/Conditional Go/No-Go si existe acta verificable.
 - [ ] Anexo 4: recopilar capturas individuales auténticas (Grupo 5: cuatro integrantes vigentes de fase-1) y registrar evidencia sin exponer datos privados.
