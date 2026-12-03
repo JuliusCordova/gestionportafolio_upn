@@ -9,12 +9,12 @@
 
 | Integrante | Rol documental actual |
 |---|---|
-| Julio César Córdova Díaz | Gerencia del proyecto y participación en arquitectura |
-| Oliver Jhonatan Cueva López | Análisis funcional |
-| Jorge Luis Caballero Andrada | Aseguramiento de calidad |
-| Nicol Grijaldo Chicana Chicana | Negocio, interesados y cambio; participación en arquitectura |
+| Julio César Córdova Díaz | Gerencia del proyecto; arquitecto de soluciones (1 FTE técnico equivalente presupuestario) |
+| Oliver Jhonatan Cueva López | Análisis funcional; AI Engineer (50% del FTE AI equivalente) |
+| Jorge Luis Caballero Andrada | Aseguramiento de calidad; AI Engineer (50% del FTE AI equivalente) |
+| Nicol Grijaldo Chicana Chicana | Negocio, interesados y gestión del cambio; sin función de arquitectura en el modelo |
 
-**Responsabilidad técnica GCP / construcción / despliegue:** queda **pendiente de asignación nominal** en el RACI y de validar la autoría efectiva. No se infiere quién desarrolló una función únicamente por eliminar una columna del equipo.
+**Capacidad técnica nominal:** Julio en arquitectura; Jorge y Oliver en AI Engineering. La autoría concreta de cambios, despliegues y gates continúa pendiente de evidencia; los roles presupuestarios no demuestran ejecución.
 
 ## Alcance del ajuste
 - Lista de integrantes del README y fichas académicas S01/S02: cuatro miembros.
@@ -23,7 +23,7 @@
 - Cuatro minutas de cierre: listas de posibles convocados reducidas a cuatro; su celebración y asistencias siguen sin verificar.
 - Anexo 4, seguimiento, brechas y sustentación: cuatro evidencias individuales/espacios, sin inventar capturas, apariciones o participación.
 - Diagnóstico y conciliación: señalan que la revisión inicial fue histórica y que el expediente `fase-1` fue corregido posteriormente.
-- Presupuesto: **2 FTE equivalentes distribuidos entre cuatro personas**, importe académico S/ 17,540.38 sin modificación. Horas y roles AI Engineering individuales aún deben respaldarse.
+- Presupuesto: **2 FTE equivalentes distribuidos entre cuatro personas**, importe académico S/ 17,540.38 sin modificación. Roles de AI Engineering identificados; horas individuales y autoría aún deben respaldarse.
 
 ## Limitaciones
 Esta es una **rectificación de documentación vigente a solicitud del equipo**, no una afirmación retroactiva sobre asistencia o trabajo de fechas anteriores, ni prueba de cambios de código realizados por alguien específico. No modifica el propósito de Fase 2 como desarrollo futuro.
