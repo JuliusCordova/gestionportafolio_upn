@@ -1,24 +1,24 @@
-**FUENTE PREVALENTE:** el informe final Word v2 registra **seis actas de reunión** en §3.1 (13/10, 22/10, 29/10, 05/11, 12/11 y 19/11), con asistentes y acuerdos. Este directorio contiene **fichas de regularización de otros hitos**, no reemplaza esas seis actas ni acredita por sí solo nuevas reuniones. [Conciliación del informe final](../FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md).
+# Fase 1 — Índice de actas según informe final Word v2
 
-# Actas de coordinación de cierre y preparación de taller (Grupo 5)
+**Fuente prevalente:** `2026-2_ISC-Informe_Proyecto_Final_APS_Grupo5_Final_v2.docx`, §3.1 pp.10–15. El **informe final registra seis reuniones** del equipo, con intervenciones y acuerdos. Las fichas siguientes son **transcripciones sintéticas del contenido académico**, incorporadas a GitHub el 03/12/2026. No se han auditado independientemente archivos de Meet.
 
-**Estado:** agendas/minutas retrospectivas preliminares; no son actas firmadas ni evidencia de reuniones celebradas.
+| Acta del informe final | Fecha y hora consignadas | Archivo del expediente |
+|---|---|---|
+| N.° 1 | 13/10/2026 · 21:00–21:40 | [Acta 1](ACTA-INFORME-V2-01-2026-10-13.md) |
+| N.° 2 | 22/10/2026 · 21:00–21:45 | [Acta 2](ACTA-INFORME-V2-02-2026-10-22.md) |
+| N.° 3 | 29/10/2026 · 21:00–22:00 | [Acta 3](ACTA-INFORME-V2-03-2026-10-29.md) |
+| N.° 4 | 05/11/2026 · 21:00–22:00 | [Acta 4](ACTA-INFORME-V2-04-2026-11-05.md) |
+| N.° 5 | 12/11/2026 · 21:00–22:00 | [Acta 5](ACTA-INFORME-V2-05-2026-11-12.md) |
+| N.° 6 | 19/11/2026 · 21:00–22:10 | [Acta 6](ACTA-INFORME-V2-06-2026-11-19.md) |
 
-**Fuentes:** [Acuerdo de equipo S02](../../entregas/S02_Taller2.md) (martes/jueves, 21:00 a 21:30, reuniones quincenales sábado), [cronograma S1–S6](../PLAN-6-SEMANAS.md). La duración S1–S6 es de seis semanas pero el cronograma original no fija todas las fechas de calendario.
+## Nivelación y gate académicos
 
-| Fecha de referencia | Documento | Referencia de hito | Reunión real |
-|---|---|---|---|
-| 19/11/2026 | [ACTA-00](ACTA-00-2026-11-19.md) | Control de avance y preparación de evidencias | **No verificada; documento agregado 03/12** |
-| 23/11/2026 | [ACTA-GATE](ACTA-GATE-2026-11-23.md) | Hito de gate reportado, no agenda ordinaria de reunión | **Gate no verificado; ficha agregada 03/12** |
-| 24/11/2026 | [ACTA-01](ACTA-01-2026-11-24.md) | Sprint 2 y seguimiento | **No verificada** |
-| 26/11/2026 | [ACTA-02](ACTA-02-2026-11-26.md) | QA, evidencia, gate | **No verificada** |
-| 01/12/2026 | [ACTA-03](ACTA-03-2026-12-01.md) | Preentrega y taller | **No verificada** |
-| 03/12/2026 | [ACTA-04](ACTA-04-2026-12-03.md) | Cierre académico | **No verificada** |
+- [Ficha del gate 23/11](ACTA-GATE-2026-11-23.md): **GO SIMULADO**, declarado en el Word final; no es firma del sponsor ficticio.
+- [ACTA-00 del 19/11](ACTA-00-2026-11-19.md): **superada**, no es una séptima reunión; sustituida por el Acta 6 del Word.
+- La **entrega y cierre de 24/11** se narran en §25.3 del informe; [acta de entrega PoC](../../entregas/ACTA-ENTREGA-POC.md) mantiene su condición de documento académico, sin firma empresarial real.
 
-> Las fechas son referencias de agenda o hitos declarados (no asistencia ni aceptación). Las fichas del 19/11 y 23/11 se elaboraron **el 03/12**, para la regularización documental. El equipo debe confirmar si las reuniones se efectuaron y corregir las minutas con mensajes, convocatorias o notas reales. Si no hubo reunión, marcar NO REALIZADA y retirar de la lista de reuniones celebradas.
+## Documentos auxiliares preparados en diciembre (no forman parte de las seis actas del Word)
 
-**Cobertura documental:** seis fichas de referencia (19, 23, 24 y 26/11; 01 y 03/12), de las cuales **ninguna está acreditada como reunión efectivamente celebrada** y el gate del 23/11 no está aprobado. Preparar actas no convierte la ausencia de fuentes primarias en reuniones realizadas.
+[24/11](ACTA-01-2026-11-24.md), [26/11](ACTA-02-2026-11-26.md), [01/12](ACTA-03-2026-12-01.md) y [03/12](ACTA-04-2026-12-03.md): **agendas o borradores posteriores** no corroborados como reuniones adicionales. Se conservan por trazabilidad, excluidos del conteo oficial de seis.
 
-**Responsable de validación:** Julio César Córdova Díaz / equipo. [Issue #5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5).
-
-La lista de pendientes y evidencias está en [SEGUIMIENTO-CIERRE](../SEGUIMIENTO-CIERRE.md). La sección 23.1 necesita confirmación de Nicol / equipo. La sección 14.1 aún necesita enlace y captura de GitHub Projects.
+**Criterio probatorio:** se puede afirmar «seis actas documentadas en el informe final»; si se requiere **prueba de asistencia externa**, adjuntar confirmaciones/Meet. No se deben presentar como firmas corporativas reales los acuerdos con sponsor ficticio. [Fuente prevalente](../FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md).
