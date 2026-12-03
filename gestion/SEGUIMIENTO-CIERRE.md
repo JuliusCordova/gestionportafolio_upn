@@ -77,6 +77,10 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 
 **Nómina actualizada de Fase 1: cuatro integrantes.** Preparar cuatro capturas individuales y confirmar la entrega por cada estudiante vigente (Julio, Oliver, Jorge y Nicol). No atribuir avances no vistos. **Consolidación:** Julio. Seguimiento: [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6).
 
+## Contribuciones individuales verificables
+
+El docente exige commits propios de Oliver, Jorge y Nicol. Se registraron los tickets [#8](https://github.com/JuliusCordova/gestionportafolio_upn/issues/8), [#9](https://github.com/JuliusCordova/gestionportafolio_upn/issues/9) y [#10](https://github.com/JuliusCordova/gestionportafolio_upn/issues/10) y el [plan de ejecución](CONTRIBUCIONES-INDIVIDUALES-GITHUB-FASE1.md). **Pendiente** que cada estudiante publique auténticamente desde su usuario y que Julio realice la revisión posterior en su PR.
+
 ## Acápite de costos — PoC y capacitación por recibo por honorarios
 
 - [Modelo financiero documentado](COSTOS-REALES-POC.md) actualizado con **S/ 2,000 de capacitación RPH**, imputados provisionalmente a la semana 6 de la PoC.
