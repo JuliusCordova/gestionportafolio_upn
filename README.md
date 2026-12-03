@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- [Control documental de nómina Fase 1 (4 integrantes)](gestion/CONTROL-CAMBIO-NOMINA-FASE1-2026-12-03.md) — actualización de integrantes, RACI y anexos, con responsabilidades técnicas pendientes de designar.
 - [Escenario educativo de noviembre de 2026 — pruebas y gate simulados](evidencias/simulacion-academica-noviembre/README.md) — documentos didácticos fechados en noviembre como escenario; evidencia histórica de agosto conservada sin alteración.
 - [Evidencias originales del software de referencia (8 copias cotejadas)](evidencias/software-referencia/README.md) — gate histórico CONDITIONAL-GO, smoke estándar/autenticado, Cloud Run y Gemini ADK; anteriores a la PoC, no certifican pruebas de noviembre.
 - [Validación documental Fase 1 — 15 archivos confirmados](gestion/VALIDACION-DOCUMENTOS-FASE1-2026-12-03.md) — inventario verificado, sin duplicaciones; distingue documentos existentes de evidencias todavía pendientes.
