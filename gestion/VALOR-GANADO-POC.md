@@ -14,7 +14,7 @@
 | SPI / SV | No verificables | **Pendientes** | Requieren EV y PV |
 | BAC | S/ 110,000, línea histórica académica | **No modificar sin control de cambios** | Alinear alcance, corte y presupuesto |
 
-El AC académico de S/ 17,540.38 incluye remuneraciones de dos FTE equivalentes repartidas entre cuatro integrantes (S/ 10,500), carga laboral provisionada al 40% (S/ 4,200), GCP (S/ 562.50), herramientas IA (S/ 258.75), Gemini (S/ 19.125) y capacitación por honorarios (S/ 2,000). La **Fase 2 corresponde al desarrollo futuro**; solo su posible bloque de industrialización de **4 semanas y S/ 11,327** está estimado. No representa toda Fase 2 y no forma parte del AC de Fase 1.
+El AC académico de S/ 17,540.38 incluye remuneraciones de dos FTE técnicos equivalentes (Julio: arquitecto 1 FTE; Jorge y Oliver: AI Engineers 0.5 FTE cada uno; Nicol: negocio/cambio fuera de valorización técnica) (S/ 10,500), carga laboral provisionada al 40% (S/ 4,200), GCP (S/ 562.50), herramientas IA (S/ 258.75), Gemini (S/ 19.125) y capacitación por honorarios (S/ 2,000). La **Fase 2 corresponde al desarrollo futuro**; solo su posible bloque de industrialización de **4 semanas y S/ 11,327** está estimado. No representa toda Fase 2 y no forma parte del AC de Fase 1.
 
 ## Costo académico aprovisionado por semana
 
