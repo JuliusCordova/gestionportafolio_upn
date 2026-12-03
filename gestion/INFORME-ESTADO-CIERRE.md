@@ -2,6 +2,8 @@
 
 **Grupo 5 UPN · Corte documental:** Fase 1, **línea base S1–S6 y semana S7 de nivelación/cierre documental**. **Naturaleza:** informe académico de seguimiento; no equivale a certificación de producción, pagos o aceptación firmada del sponsor.
 
+**Jerarquía documental:** prevalece el Word `S02_Grupo5_Taller2 (2).docx` v1.1 del 24/10/2026 para hechos históricos (cinco integrantes y líder técnico original, seis semanas y presupuesto S/110,000). Las referencias posteriores a cuatro integrantes, S7 y AC de PoC corresponden a ajustes documentales distintos y **no reemplazan el Word original**. [Conciliación](CONCILIACION-WORD-S02-FASE1-2026-12-03.md).
+
 ## Resumen ejecutivo
 
 El equipo actualizó la línea de costeo de la PoC a un **AC académico aprovisionado de S/ 17,540.38**. Este importe considera dos FTE técnicos equivalentes —Julio como arquitecto (1 FTE) y Jorge y Oliver como AI Engineers (0.5 FTE cada uno)— dentro de un equipo de cuatro integrantes; Nicol mantiene negocio y gestión del cambio sin un FTE técnico adicional valorizado, cargas laborales provisionales, GCP, herramientas IA, inferencia Gemini y S/ 2,000 de capacitación mediante recibo por honorarios.
