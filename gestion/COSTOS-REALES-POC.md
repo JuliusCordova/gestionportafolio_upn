@@ -102,7 +102,7 @@ Para facilitar la curva S y la comparación financiera, los **costos técnicos r
 | S6 | 750.00 | 1,000.00 | 700.00 | 93.75 | 43.125 | 3.1875 | 2,000.00 | 4,590.0625 | 17,540.3750 |
 | **Total** | **4,500** | **6,000** | **4,200** | **562.50** | **258.75** | **19.125** | **2,000.00** | **17,540.375** | **17,540.375** |
 
-**Reconciliación con sprints reales del Gantt:** S1 = diseño y gestión; S2–S3 = Sprint 1; S4–S5 = Sprint 2; S6 = gate, transición y cierre. No presentar S1–S2, S3–S4 y S5–S6 como tres sprints oficiales.
+**Reconciliación con sprints del Gantt:** S1 = diseño y gestión; S2–S3 = Sprint 1; S4–S5 = Sprint 2; S6 = gate, transición y cierre **planificados en línea base**. El equipo mantiene **S7 como nivelación/cierre documental** dentro de Fase 1, registrada en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El presupuesto de 480 horas corresponde **solo a seis semanas**; **no se han confirmado horas adicionales ni costo incremental en S7**. No presentar S7 como Sprint 3 ni incluirla en Fase 2.
 
 **Nota técnica para curva S:** esta es la curva del **AC académico aprovisionado**, con gastos técnicos distribuidos por semana y capacitación provisionada en S6. **No es evidencia de desembolsos semanales reales**. Para presentar curva S completa y CPI se requiere PV y EV por semana sobre la misma línea base.
 
