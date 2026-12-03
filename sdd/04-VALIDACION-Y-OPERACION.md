@@ -22,11 +22,11 @@ Crea `data/evaluation_cases.csv` (o referencias al dataset demo fuente) con: `ca
 ## 3. Matriz de evidencias
 | Prueba | Evidencia mínima | Responsable | Relación |
 |---|---|---|---|
-| Unit / contract | log CI, reporte y commit | Robinson/Jorge | CA-01,03,06 |
+| Unit / contract | log CI, reporte y commit | Jorge / técnico por asignar | CA-01,03,06 |
 | Agentes y adversarial | casos, evaluación, fallos y mitigación | Jorge/Oliver | CA-02,04 |
-| Permisos / IAM | matriz de roles y test negativo 403 | Robinson/Jorge | CA-05,09 |
+| Permisos / IAM | matriz de roles y test negativo 403 | Jorge / técnico por asignar | CA-05,09 |
 | UAT | guion, muestra, satisfacción y hallazgos | Nicol/Oliver | CA-07,10 |
-| Despliegue | build SHA, smoke y /ops/readiness | Robinson | CA-09,10 |
+| Despliegue | build SHA, smoke y /ops/readiness | Técnico por asignar | CA-09,10 |
 | Gobierno académico | acta, EDT, RACI, hitos, riesgos, control de cambios | Julio | EP-08 |
 | Gate simulado | decision pack, condiciones, evidencia y acta ficticia | Sponsor simulado/Julio | CA-10 |
 
