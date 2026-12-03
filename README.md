@@ -14,6 +14,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - [Pruebas y controles de entrega](sdd/04-VALIDACION-Y-OPERACION.md).
 - [Matriz de trazabilidad académica y técnica](gestion/TRAZABILIDAD-UPN.md).
 - [Plan de seis semanas y dependencias](gestion/PLAN-6-SEMANAS.md).
+- [Diagnóstico de pendientes y conciliación de cierre — 03/12/2026](gestion/DIAGNOSTICO-CIERRE-CLAUDE-2026-12-03.md) — incluye CR de desvío como propuesta no aprobada, videos, Projects, evidencias por integrante y trazabilidad técnica.
 - **Cierre Fase 1:** [análisis de valor ganado](gestion/VALOR-GANADO-POC.md), [curva S](gestion/CURVA-S-POC.md), [informe de estado](gestion/INFORME-ESTADO-CIERRE.md) y [acta de entrega de PoC](entregas/ACTA-ENTREGA-POC.md). AC académico aprovisionado S/ 17,540.38; CPI pendiente EV comparable.
 - [Acápite financiero: PoC, capacitación RPH, curva semanal y proyección de industrialización](gestion/COSTOS-REALES-POC.md) — **Fase 1: AC académico aprovisionado S/ 17,540.38**; Fase 2 = desarrollo futuro, con presupuesto y alcance por definir; no implica pagos o facturas verificadas.
 - [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; enlace/captura de GitHub Projects aún pendientes.
