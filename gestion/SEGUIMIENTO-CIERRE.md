@@ -75,11 +75,13 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 ## Acápite de costos — PoC y capacitación por recibo por honorarios
 
 - [Modelo financiero documentado](COSTOS-REALES-POC.md) actualizado con **S/ 2,000 de capacitación RPH**, imputados provisionalmente a la semana 6 de la PoC.
-- **PoC (6 semanas): S/ 17,540.38** valorizados, que incluyen costo técnico, provisión de carga laboral, GCP, IA y capacitación. **No es AC contable verificado** hasta contar con horas, comprobantes y conformidad del servicio.
+- **PoC (6 semanas): AC académico aprovisionado S/ 17,540.38**, acordado por el equipo para su escenario de ejecución, que incluye recurso técnico, provisión de carga laboral, GCP, IA y capacitación. **No equivale a comprobantes ni pagos realizados**.
 - **Industrialización futura (4 semanas): S/ 11,327.00** proyectados, fuera del AC de la PoC.
-- **Total económico modelado: S/ 28,867.38**.
-- [FIN-AC #7](https://github.com/JuliusCordova/gestionportafolio_upn/issues/7): comprobar horas, recibo por honorarios, licencias, facturación GCP, tokens y recalcular CPI/curva S.
+- **Total presupuestado y proyectado: S/ 28,867.38** (PoC aprovisionada + industrialización futura).
+- [FIN-AC #7](https://github.com/JuliusCordova/gestionportafolio_upn/issues/7): registrar base de costo académico aprovisionado y conciliar evidencias contables opcionales; recalcular CPI solo con EV comparable y actualizar curva S.
 - [ ] Obtener recibo por honorarios de S/ 2,000 y evidencia de servicio de capacitación realizado; **no asignar automáticamente el 40% de carga laboral a este tercero**.
+
+**Regla financiera:** reemplazar el AC ilustrativo anterior de S/ 94,300 por **AC académico aprovisionado S/ 17,540.38** en los entregables de la PoC. El CPI 0.975 deja de ser válido hasta disponer de EV comparable. No afirmar que existe factura o pago de las partidas.
 
 ## Criterios de cierre
 
