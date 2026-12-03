@@ -2,9 +2,11 @@
 
 Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. Implantación simulada de una plataforma agéntica para gestionar demandas de datos, analítica e IA.
 
-**Línea base única (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
+**Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- [Matriz maestra de brechas Fase 1](gestion/BRECHAS-CIERRE-FASE1.md) · [trazabilidad técnica](gestion/TRAZABILIDAD-TECNICA-POC.md) · [inventario de entregables](gestion/INVENTARIO-ENTREGABLES-FASE1.md).
+- [Video demostración 22.1](gestion/VIDEO-DEMO-22-1.md), [sustentación 22.2](gestion/VIDEO-SUSTENTACION-22-2.md), [Anexo 4](gestion/ANEXO4-EVIDENCIA-INDIVIDUAL.md) y [responsabilidad social 23.1](gestion/RESPONSABILIDAD-SOCIAL-23-1.md) — controles de evidencia pendientes.
 - [S01: Caso de negocio, enfoque, FAE/APO](entregas/S01_Taller1.md).
 - [S02: Acuerdo, acta, interesados, alcance, EDT, RACI y recursos](entregas/S02_Taller2.md).
 - [SDD maestro de desarrollo agéntico asistido](sdd/00-SDD-MAESTRO.md).
@@ -13,7 +15,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - [Épicas, historias y criterios](sdd/03-BACKLOG-Y-ACEPTACION.md).
 - [Pruebas y controles de entrega](sdd/04-VALIDACION-Y-OPERACION.md).
 - [Matriz de trazabilidad académica y técnica](gestion/TRAZABILIDAD-UPN.md).
-- [Plan de seis semanas y dependencias](gestion/PLAN-6-SEMANAS.md).
+- [Cronograma: línea base S1–S6 y nivelación S7](gestion/PLAN-6-SEMANAS.md) · [CR de nivelación](gestion/CR-FASE1-CRONO-01.md).
 - [Conciliación de registros heredados de main a fase-1](gestion/CONCILIACION-MAIN-A-FASE1.md) — 15 archivos contrastados con SHA idéntico; README y trazabilidad ampliados se conservan sin sobrescritura.
 - [Diagnóstico de pendientes y conciliación de cierre — 03/12/2026](gestion/DIAGNOSTICO-CIERRE-CLAUDE-2026-12-03.md) — incluye CR de desvío como propuesta no aprobada, videos, Projects, evidencias por integrante y trazabilidad técnica.
 - **Cierre Fase 1:** [análisis de valor ganado](gestion/VALOR-GANADO-POC.md), [curva S](gestion/CURVA-S-POC.md), [informe de estado](gestion/INFORME-ESTADO-CIERRE.md) y [acta de entrega de PoC](entregas/ACTA-ENTREGA-POC.md). AC académico aprovisionado S/ 17,540.38; CPI pendiente EV comparable.
