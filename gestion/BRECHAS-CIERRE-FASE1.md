@@ -1,0 +1,39 @@
+# Matriz maestra de brechas de cierre — Fase 1, Grupo 5 UPN
+
+**Corte:** 03/12/2026 · **Rama:** `fase-1` · **Estado:** evaluación documental. **Fase 1 = PoC académica; Fase 2 = desarrollo futuro no incluido en esta aceptación.** Los importes son costos **aprovisionados** del ejercicio, no comprobantes pagados.
+
+## Matriz de brechas
+
+| ID | Prioridad | Requisito | Situación observada | Acción/evidencia necesaria | Cierre |
+|---|---|---|---|---|---|
+| B01 | Crítica | Trazabilidad de código y trabajo del equipo | Repositorio técnico preexistente; no hay vínculo de commits para DEF-01, QA y despliegues de noviembre | Evidencia de corrección, CI, Cloud Run revisions, hashes, autores y comparación antes/después ([matriz técnica](TRAZABILIDAD-TECNICA-POC.md)) | Abierto |
+| B02 | Crítica | Gestión del cambio de tiempo | [Gantt](PLAN-6-SEMANAS.md) conserva gate S6; diagnóstico reporta nivelación S7 y eventos 23–24/11 | Verificar datos originales y aprobar o rechazar [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md); preservar base | Abierto |
+| B03 | Alta | Costos y valor ganado XV | AC ilustrativo S/ 94,300 sustituido por **AC académico aprovisionado S/ 17,540.38** en nuevos documentos; CPI 0.975 sin sustento tras cambio | Conciliar EV/PV/BAC del informe original y calcular CPI/CV/SPI sin comparar alcances distintos ([EVM](VALOR-GANADO-POC.md)) | Parcial |
+| B04 | Alta | Video 22.1 | Sin URL y tabla real mm:ss | [Registrar vínculo y capítulos](VIDEO-DEMO-22-1.md) | Abierto |
+| B05 | Alta | Sustentación 22.2 | Sin URL e intervalos individuales | [Registrar enlace y tiempos](VIDEO-SUSTENTACION-22-2.md) | Abierto |
+| B06 | Alta | GitHub Projects 14.1 IMP-03 | Hay Kanban Markdown/Issues; no hay Projects URL y captura | Crear o identificar Projects real, obtener URL y captura ([issue #2](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2)) | Abierto |
+| B07 | Alta | Curso autoinstructivo Anexo 4 | Sin capturas individuales, discrepancia 4 vs. 5 integrantes | [Matriz de evidencias](ANEXO4-EVIDENCIA-INDIVIDUAL.md), verificar nómina definitiva | Abierto |
+| B08 | Alta | Responsabilidad social 23.1 | Sin organización, contacto autorizado y fecha verificables | [Ficha RS](RESPONSABILIDAD-SOCIAL-23-1.md), confirmación externa | Abierto |
+| B09 | Alta | Talleres S03–S06, informe final, medición, presentaciones | No localizados bajo rutas de entrega del repositorio `fase-1` en consulta directa; el expediente financiero sí existe | [Inventario documental](INVENTARIO-ENTREGABLES-FASE1.md), ubicar fuentes y subir originales | Abierto |
+| B10 | Alta | Estado y acta de entrega | [Informe de estado](INFORME-ESTADO-CIERRE.md) y [acta](../entregas/ACTA-ENTREGA-POC.md) publicados, pero acta está en borrador | Vincular evidencia de pruebas, conformidad académica y firmas solo si existieron | Parcial |
+| B11 | Media | Revisiones cruzadas con otro equipo | [Trazabilidad](TRAZABILIDAD-UPN.md) señala pendiente | Acta/lista de comentarios real o declarar no realizada | Abierto |
+| B12 | Alta | Composición del equipo | S02 tiene cinco integrantes; modelo de 2 FTE fue distribuido entre cuatro; retiro de Robinson propuesto pero parche no compartido | Verificar roster definitivo, dos AI Engineers nominales y autoría; no borrar historia sin fuente | Abierto |
+| B13 | Media | Carpeta compartida de evidencias | S02/README mencionan carpeta sin URL | Añadir enlace con permisos apropiados o identificar ubicación final | Abierto |
+| B14 | Alta | Métricas UAT, scoring y OIDC | El diagnóstico afirma evidencia en informe final, pero no fue cotejada aquí | Relacionar fuente, pruebas, resultados y criterios CA; no marcar completado solo por mención | Abierto |
+| B15 | Media | Reuniones de cierre posteriores al 19/11 | Cuatro minutas están como borradores | Confirmar fecha, participantes, decisiones o registrar no celebradas ([issue #5](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5)) | Abierto |
+
+## Puertas para cierre
+
+**Gate de integridad técnica:** resolver B01, B02 y B14 con evidencia trazable.  
+**Gate académico:** resolver B04–B09 y B12, o documentar expresamente faltantes y su impacto en evaluación.  
+**Gate financiero:** definir EV/PV comparable y evitar declarar CPI real sin sustento.  
+**Gate de entrega:** acta firmada o validación académica explícitamente simulada; no atribuir conformidad inexistente.
+
+## Prioridad operativa propuesta
+
+1. Evidencia técnica (B01) y control de cambios de S7 (B02).
+2. Recuperar entregables oficiales (B09) y definir roster (B12).
+3. Completar videos 22.1/22.2, Projects 14.1, Anexo 4, RS 23.1.
+4. Conciliar UAT/OIDC, valor ganado, actas y cierre.
+
+**No es certificación de cierre:** publicar matrices y plantillas ayuda a ordenar el expediente, pero no crea videos, capturas, reuniones, pruebas ni aprobaciones.
