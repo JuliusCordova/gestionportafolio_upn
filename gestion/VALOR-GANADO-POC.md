@@ -1,38 +1,60 @@
-# Fase 1 — Análisis de valor ganado de la PoC académica
+# Fase 1 — Valor ganado (EVM) con PV académico y escenario EV
 
-**Fecha de actualización:** 03/12/2026. **Alcance:** PoC con 6 semanas de costo modelado (S1–S6) y **S7 de nivelación/cierre documental** sin costo incremental confirmado. **Base:** [Costos reales aprovisionados](COSTOS-REALES-POC.md). **Estado:** costos aprobados como provisión académica; EV y PV pendientes de conciliación.
+**Actualización:** 03/12/2026. **Alcance:** PoC Grupo 5 UPN, S1–S6 de línea base y S7 de nivelación. **Modelo técnico de recursos:** arquitecto Julio (1 FTE equivalente); AI Engineers Jorge y Oliver (0.5 FTE equivalente cada uno); Nicol = negocio/cambio, no un FTE técnico adicional. **Fase 2 es desarrollo futuro y no se incluye.**
 
-## Indicadores corregidos
+> **Advertencia metodológica:** se pueden computar PV y EV **en el mismo marco académico**, pero **el EV utilizado aquí es una simulación didáctica de porcentaje de avance**, no una medición de aceptación real. El AC de S1–S6 es **académico aprovisionado**, no gasto contable auditado. Los indicadores resultantes **no son CPI/SPI reales certificados**.
 
-| Indicador | Valor anterior | Valor para Fase 1 | Tratamiento |
-|---|---|---|---|
-| AC | S/ 94,300, ilustrativo | **S/ 17,540.38** | Costo académico **aprovisionado**, no pagos auditados |
-| CPI | 0.975, ilustrativo | **Pendiente: EV / 17,540.38** | No conservar indicador antiguo |
-| CV | Ilustrativo | **Pendiente: EV − 17,540.38** | Requiere EV comparable |
-| PV | Sin conciliación de alcance | **Pendiente** | Presupuesto programado por semana |
-| EV | Sin conciliación de alcance | **Pendiente** | Avance efectivamente ganado por entregable |
-| SPI / SV | No verificables | **Pendientes** | Requieren EV y PV |
-| BAC | S/ 110,000, línea histórica académica | **No modificar sin control de cambios** | Alinear alcance, corte y presupuesto |
+## 1. Dos bases que no deben mezclarse
 
-El AC académico de S/ 17,540.38 incluye remuneraciones de dos FTE técnicos equivalentes (Julio: arquitecto 1 FTE; Jorge y Oliver: AI Engineers 0.5 FTE cada uno; Nicol: negocio/cambio fuera de valorización técnica) (S/ 10,500), carga laboral provisionada al 40% (S/ 4,200), GCP (S/ 562.50), herramientas IA (S/ 258.75), Gemini (S/ 19.125) y capacitación por honorarios (S/ 2,000). La **Fase 2 corresponde al desarrollo futuro**; solo su posible bloque de industrialización de **4 semanas y S/ 11,327** está estimado. No representa toda Fase 2 y no forma parte del AC de Fase 1.
+| Dato | Valor | Uso correcto |
+|---|---:|---|
+| BAC histórico del charter | S/ 110,000.00 | Línea base original del caso de negocio de S02; sin autorización de rebaselining para el EVM reducido |
+| **BAC de referencia del ejercicio EVM acotado a costeo PoC** | **S/ 17,540.375** | **Supuesto académico de modelación**, no sustitución formal del BAC original |
+| AC académico S6 | S/ 17,540.375 | Provisión del ejercicio durante seis semanas, no pagos verificados |
+| AC S7 incremental | Desconocido | No atribuir S/ 0 observado; se mantiene sin dato hasta conocer horas reales |
+| PV en S6 y S7 | S/ 17,540.375 | Presupuesto programado del escenario EVM acotado, completamente planificado para S6 |
+| EV en S6 (escenario) | S/ 14,032.3000 | Simulación didáctica: 80 % de alcance ganado |
+| EV en S7 (escenario) | S/ 15,786.3375 | Simulación didáctica: 90 % de alcance ganado tras nivelación |
 
-## Costo académico aprovisionado por semana
+**El BAC original permanece en el charter.** El supuesto BAC del ejercicio de S/ 17,540.375 se elige exclusivamente para comparar PV/EV con el AC académico provisional de **igual perímetro**. Para un EVM contractual real es imprescindible aprobar formalmente alcance, presupuesto rebaselined, ponderaciones de EDT y criterios de aceptación.
 
-| Semana | AC semanal S/ | AC acumulado S/ | Referencia |
+## 2. Regla de cálculo
+
+- `PV_t` = costo programado acumulado de la PoC en el escenario académico; adopta la provisión semanal S1–S6, con S/ 2,000 de capacitación en S6. **Que PV coincida numéricamente con AC de la provisión es un supuesto del ejercicio, no una medición independiente.**
+- `EV_t` = BAC del escenario × porcentaje acumulado **hipotético** de avance ganado. Porcentaje ilustrativo elegido para demostrar nivelación y cálculo; **no proviene de UAT, pruebas o actas**.
+- `CPI_t = EV_t / AC_t`, `CV_t = EV_t − AC_t`, `SPI_t = EV_t / PV_t`, `SV_t = EV_t − PV_t`.
+- `AC_S7` está **pendiente**, por lo cual no hay un CPI observado en S7. Puede mostrarse un **CPI condicional** en la hipótesis explícita de no incurrir en costo adicional.
+- Se calculan con precisión interna de cuatro a seis decimales; los totales publicados se redondean a céntimos.
+
+## 3. Curva de PV y EV del escenario
+
+| Semana | AC aprovisionado acumulado (S/) | PV académico acumulado (S/) | EV simulado acumulado (S/) | % EV simulado |
+|---|---:|---:|---:|---:|
+| S0 | 0.0000 | 0.0000 | 0.0000 | 0 % |
+| S1 | 2,590.0625 | 2,590.0625 | 1,754.0375 | 10 % |
+| S2 | 5,180.1250 | 5,180.1250 | 3,858.8825 | 22 % |
+| S3 | 7,770.1875 | 7,770.1875 | 6,139.13125 | 35 % |
+| S4 | 10,360.2500 | 10,360.2500 | 9,647.20625 | 55 % |
+| S5 | 12,950.3125 | 12,950.3125 | 12,278.2625 | 70 % |
+| S6 | **17,540.3750** | **17,540.3750** | **14,032.3000** | **80 %** |
+| S7 — nivelación | **No confirmado** | **17,540.3750** | **15,786.3375** | **90 %** |
+
+El **porcentaje de EV es únicamente una trayectoria de simulación**, no un grado de finalización demostrado. El [CSV de curva S](curva-s-ac-aprovisionado.csv) contiene `pv_pen` y `ev_pen` con los valores del escenario, una columna de porcentaje y estados.
+
+## 4. Indicadores del escenario didáctico
+
+| Indicador | S6 (modelo) | S7 (solo hipótesis sin costo incremental) | Interpretación |
 |---|---:|---:|---|
-| S1 | 2,590.0625 | 2,590.0625 | Planificación / specs |
-| S2 | 2,590.0625 | 5,180.1250 | Sprint 1 inicia |
-| S3 | 2,590.0625 | 7,770.1875 | Sprint 1 termina |
-| S4 | 2,590.0625 | 10,360.2500 | Sprint 2 inicia |
-| S5 | 2,590.0625 | 12,950.3125 | Sprint 2 termina |
-| S6 | 4,590.0625 | 17,540.3750 | Cierre + capacitación RPH S/ 2,000 |
+| CPI = EV/AC | **0.8000** | **0.9000 condicional** | Valor académico de práctica, no desempeño contable validado |
+| CV = EV−AC | **−S/ 3,508.08** | **−S/ 1,754.04 condicional** | Diferencia ilustrativa, no sobrecosto real |
+| SPI = EV/PV | **0.8000** | **0.9000** | Retraso de alcance en el escenario simulado |
+| SV = EV−PV | **−S/ 3,508.08** | **−S/ 1,754.04** | Diferencia del escenario |
+| EV ganado | S/ 14,032.30 | S/ 15,786.34 | 80 % → 90 % solo para el ejercicio |
 
-Las semanas distribuyen costos mediante una **regla de provisión académica**, no mediante fechas de pagos observadas.
+**Nota:** el CPI de S7 supone de manera explícita `AC_S7=AC_S6`; no se ha verificado esta condición. **No reportarlo como CPI real**. No se obtiene la conclusión de que solo falte un 10 % real de la PoC. El estado de entrega depende de las evidencias y del gate reales.
 
-**Nota de cronograma:** S7 se mantiene por decisión del equipo como nivelación, documentada en [CR-FASE1-CRONO-01](CR-FASE1-CRONO-01.md). El AC acumulado hasta S6 es S/ 17,540.38; **no existen horas incrementales verificadas para calcular AC de S7**. No prolongar la curva con un desembolso supuesto ni tratar S7 como un tercer sprint.
+## 5. Evidencia para reemplazar la simulación por EV verificable
 
-## Validación del valor ganado
+Registrar entregable EDT, ponderación del presupuesto, fecha, aceptación demostrada, fuente UAT/PR/acta, responsable y `EV = peso_presupuestario × % aceptado`. La [matriz de brechas](BRECHAS-CIERRE-FASE1.md) mantiene abiertos los videos, DEF-01, pruebas de noviembre, aprobación del gate, Anexo 4 y responsabilidad social. **Una prueba heredada de agosto no demuestra avance realizado por el Grupo 5 en noviembre.**
 
-La comparación directa del BAC histórico S/ 110,000 con AC S/ 17,540.38 podría inducir a un ahorro aparente que **no se ha demostrado**. Se debe conciliar BAC/PV/EV de la misma PoC de seis semanas antes de informar CPI y SPI o un porcentaje de ahorro. Fórmulas: `CPI=EV/AC`, `CV=EV-AC`, `SPI=EV/PV`, `SV=EV-PV`.
-
-**Resultado publicable:** Se actualiza el **AC de Fase 1 a S/ 17,540.38 aprovisionados** y se retiran las cifras ilustrativas como indicadores reales. Los indicadores de eficiencia y variación siguen sin cálculo sustentado. Ver [Curva S](CURVA-S-POC.md).
+**Resultado:** valores PV/EV y CPI/SPI **disponibles para la práctica educativa**, con base académica consistente y documentación del supuesto. La medición real de valor ganado permanece pendiente y **no se sustituye el BAC histórico de S/ 110,000** por un presupuesto formalmente aprobado.
