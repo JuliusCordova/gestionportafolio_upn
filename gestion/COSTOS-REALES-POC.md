@@ -42,6 +42,8 @@ Se diferencia el costo de recursos y servicios imputado al proyecto del presupue
 | Nicol Grijaldo Chicana Chicana | Negocio y gestión del cambio | Fuera del costeo FTE técnico | No estimadas | No estimadas |
 | **Total valorizado** | **2 FTE técnicos** | 1 FTE arquitectura + 1 FTE AI Engineering | **80** | **480** |
 
+**Modalidad de trabajo según declaración del director:** Julio publicó especificaciones y documentación en GitHub; Jorge y Oliver trabajaron con esos insumos en entornos locales y Julio revisó después sus trabajos. Se registró en [trazabilidad técnica](TRAZABILIDAD-TECNICA-POC.md), con entregables y constancias de revisión aún por cotejar. Esta modalidad no transforma las horas supuestas en horas acreditadas.
+
 La distribución de 240 h para Julio y de 120 h para cada AI Engineer (Jorge y Oliver) es **provisión presupuestaria**, no registro de horas efectivamente trabajadas. Nicol conserva negocio y cambio sin horas de arquitectura; no sumar costo de Nicol sin valorización separada y sustentada.
 
 ## 3. Costos de personal — PoC de seis semanas
