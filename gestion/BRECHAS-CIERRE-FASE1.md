@@ -1,3 +1,5 @@
+**PRIORIDAD DOCUMENTAL ACTUALIZADA (03/12):** La [versión final Word v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md) prevalece sobre S02 para los hechos declarados de cierre. En el informe existen **seis actas narradas**, un **escenario de Go simulado**, nueva prueba de 176 casos **declarada** el 03/12 y EVM académico S6=0.97/S7=1.00. Permanecen pendientes las **evidencias primarias** de Projects, taller RS, videos/capturas y horas S7. Cualquier 0.80/0.90 corresponde a cálculo anterior **descartado**.
+
 # Matriz maestra de brechas de cierre — Fase 1, Grupo 5 UPN
 
 **Corte:** 03/12/2026 · **Rama:** `fase-1` · **Estado:** evaluación documental. **Fase 1 = PoC académica; Fase 2 = desarrollo futuro no incluido en esta aceptación.** Los importes son costos **aprovisionados** del ejercicio, no comprobantes pagados.
