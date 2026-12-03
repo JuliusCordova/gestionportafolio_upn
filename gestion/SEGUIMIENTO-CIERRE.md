@@ -58,8 +58,8 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 | Semana | Hito esperado | Evidencia documental | Responsable RACI | Estado verificable |
 |---|---|---|---|---|
 | S1 | Charter, EDT y specs | [S02](../entregas/S02_Taller2.md), [SDD](../sdd/00-SDD-MAESTRO.md) | Julio / Oliver | Documentado |
-| S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Julio | Aceptación/evidencia por confirmar |
-| S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Jorge | Pruebas finales específicas por confirmar |
+| S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Julio / ejecución técnica por designar | Aceptación/evidencia por confirmar |
+| S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Jorge / ejecución técnica por designar | Pruebas finales específicas por confirmar |
 | S6 (base) | Gate, smoke, cierre, transición y taller planificados | [Plan S1–S6](PLAN-6-SEMANAS.md) y minutas de preparación | Julio / Jorge / Nicol | Aceptación/gate/taller por confirmar |
 
 | S7 (nivelación) | Regularización documental, validación del gate reportado y cierre Fase 1 | [CR](CR-FASE1-CRONO-01.md) | Julio / equipo | Adopción documental confirmada; evidencia de ejecución y aprobación formal pendientes |
@@ -72,11 +72,10 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 |---|---|---|---|
 | Captura de avance de Julio César Córdova Díaz | Julio | Captura individual identificable, curso, módulo/% y fecha | Pendiente |
 | Captura de avance de Oliver Jhonatan Cueva López | Oliver | Igual requisito | Pendiente |
-| Captura de avance de Robinson Eduardo Guevara Ángeles | Robinson | Igual requisito | Pendiente |
 | Captura de avance de Jorge Luis Caballero Andrada | Jorge | Igual requisito | Pendiente |
 | Captura de avance de Nicol Grijaldo Chicana Chicana | Nicol | Igual requisito | Pendiente |
 
-**Diferencia detectada:** el checklist de entrega dice “(4)”, pero la guía UPN solicita la evidencia **de cada estudiante** y el Grupo 5 tiene cinco integrantes. Preparar cinco casillas, confirmar con docente si realmente solo exige cuatro. No atribuir avances que no se han visto. **Consolidación:** Julio. Seguimiento: [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6).
+**Nómina actualizada de Fase 1: cuatro integrantes.** Preparar cuatro capturas individuales y confirmar la entrega por cada estudiante vigente (Julio, Oliver, Jorge y Nicol). No atribuir avances no vistos. **Consolidación:** Julio. Seguimiento: [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6).
 
 ## Acápite de costos — PoC y capacitación por recibo por honorarios
 
