@@ -5,6 +5,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 **Línea base original (24/10/2026): 6 semanas · S/ 110,000 (est.) · payback 1.5 años (est., hipótesis académica).** **Seguimiento de Fase 1:** S7 de nivelación/cierre documental, conservando la base original (ver CR). La organización piloto, sponsor y cifras del negocio son **ficticios**. No se atribuyen aprobaciones ni firmas reales.
 
 ## Documentos
+- **[Anexo 4 — cuatro evidencias Cisco NetAcad ya verificadas](gestion/ANEXO4-EVIDENCIA-INDIVIDUAL.md)** — Julio 94 %, Oliver 94 %, Jorge 100 %, Nicol 100 %, con certificados; PDF consolidado preparado para entrega. El binario aún no está publicado en GitHub.
 - **[Responsabilidad social B08: caso escolar CERRADO COMO DEMO](gestion/RESPONSABILIDAD-SOCIAL-23-1.md)** — colegio ficticio, taller diseñado de 90 minutos, [guía](gestion/RS-COLEGIO-GUIA-ESTUDIANTES.md), [evaluación](gestion/RS-COLEGIO-INSTRUMENTO-EVALUACION.md) y [acta de cierre demostrativo](gestion/RS-COLEGIO-ACTA-CIERRE-DEMO.md); sin fingir confirmación o realización real.
 - [Kanban propuesto para GitHub Projects](gestion/TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) — tarjetas #2–#10, roles y estados; pendiente creación del Board nativo, captura y enlace de sección 14.1.
 - **[Fuente prevalente: Informe final APS Grupo 5 v2 (70 páginas)](gestion/FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md)** — autores definitivos, actas 1–6, KolorCroma, línea base y costos, valor ganado CPI/SPI 0.97→1.00; sustituye el orden de prevalencia anterior que priorizaba S02.
