@@ -38,21 +38,21 @@ function Invoke-Gh([string[]]$Arguments) {
 if (-not (Get-Command gh -ErrorAction SilentlyContinue)) {
   throw 'Instala GitHub CLI: https://cli.github.com/ ; despues gh auth login'
 }
-Invoke-Gh @('auth','status')
+Invoke-Gh -Arguments @('auth','status')
 Write-Host 'Permisos: si Projects falla, ejecutar: gh auth refresh -s project'
-$existing = Invoke-GhJson @('project','list','--owner',$owner,'--format','json','--limit','100')
+$existing = Invoke-GhJson -Arguments @('project','list','--owner',$owner,'--format','json','--limit','100')
 $project = @($existing.projects) | Where-Object { $_.title -eq $title } | Select-Object -First 1
 if (-not $project) {
-  $project = Invoke-GhJson @('project','create','--owner',$owner,'--title',$title,'--format','json')
+  $project = Invoke-GhJson -Arguments @('project','create','--owner',$owner,'--title',$title,'--format','json')
   Write-Host "Creado Project $($project.number)"
 }
 $number = [int]$project.number
 if (-not $number) { throw 'El Project no tiene numero válido.' }
-Invoke-Gh @('project','edit',"$number",'--owner',$owner,'--description',$description,'--visibility','PUBLIC')
-Invoke-Gh @('project','link',"$number",'--owner',$owner,'--repo',$repo)
-$fields = Invoke-GhJson @('project','field-list',"$number",'--owner',$owner,'--format','json')
+Invoke-Gh -Arguments @('project','edit',"$number",'--owner',$owner,'--description',$description,'--visibility','PUBLIC')
+Invoke-Gh -Arguments @('project','link',"$number",'--owner',$owner,'--repo',$repo)
+$fields = Invoke-GhJson -Arguments @('project','field-list',"$number",'--owner',$owner,'--format','json')
 if (-not (@($fields.fields) | Where-Object { $_.name -eq 'Estado' })) {
-  Invoke-Gh @('project','field-create',"$number",'--owner',$owner,'--name','Estado','--data-type','SINGLE_SELECT','--single-select-options','Por hacer,En curso,Hecho')
+  Invoke-Gh -Arguments @('project','field-create',"$number",'--owner',$owner,'--name','Estado','--data-type','SINGLE_SELECT','--single-select-options','Por hacer,En curso,Hecho')
 }
 # Estados documentales, no prueba de cierre de producto.
 # Los issues #3 y #4 fueron cerrados SOLO COMO DEMO (RS), no intervencion real.
@@ -64,11 +64,11 @@ foreach ($entry in $statuses.GetEnumerator()) {
   $n = [int]$entry.Key
   $issueUrl = "https://github.com/$repo/issues/$n"
   try {
-    Invoke-Gh @('project','item-add',"$number",'--owner',$owner,'--url',$issueUrl)
+    Invoke-Gh -Arguments @('project','item-add',"$number",'--owner',$owner,'--url',$issueUrl)
   } catch {
     Write-Host "Aviso al agregar #$n; verificando item existente: $($_.Exception.Message)"
   }
-  Invoke-Gh @('project','item-edit',"$number",'--owner',$owner,'--url',$issueUrl,'--field','Estado','--value',$entry.Value)
+  Invoke-Gh -Arguments @('project','item-edit',"$number",'--owner',$owner,'--url',$issueUrl,'--field','Estado','--value',$entry.Value)
   Write-Host "Issue #$n -> $($entry.Value)"
 }
 # Solo usar logins que el usuario confirmó; gh comprueba permisos de asignación.
@@ -88,11 +88,11 @@ foreach ($item in $owners) {
   $login = $item.login.Trim().TrimStart('@')
   if ($login -notmatch '^[A-Za-z0-9][A-Za-z0-9-]{0,38}$') { throw "Login GitHub invalido: $login" }
   # Evita atribuir tareas a identidades inexistentes; comprueba cuenta.
-  Invoke-Gh @('api',"users/$login",'--silent')
-  Invoke-Gh @('issue','edit',"$($item.id)",'-R',$repo,'--add-assignee',$login)
+  Invoke-Gh -Arguments @('api',"users/$login",'--silent')
+  Invoke-Gh -Arguments @('issue','edit',"$($item.id)",'-R',$repo,'--add-assignee',$login)
   Write-Host "Issue #$($item.id) -> @$login"
 }
-$summary = Invoke-GhJson @('project','view',"$number",'--owner',$owner,'--format','json')
+$summary = Invoke-GhJson -Arguments @('project','view',"$number",'--owner',$owner,'--format','json')
 $projectUrl = $summary.url
 if (-not $projectUrl) { $projectUrl = "https://github.com/users/$owner/projects/$number" }
 Write-Host ""
