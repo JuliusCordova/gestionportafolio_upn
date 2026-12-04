@@ -21,9 +21,8 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 El repositorio UPN es la **fuente de verdad de la gestión académica y del alcance del piloto de seis semanas**. El repositorio técnico contiene el software existente, documentación de arquitectura, políticas, pruebas y guías operativas que se reutilizan como referencias. No se afirma que todas las capacidades estén implantadas ni que exista certificación productiva.
 
 ## Equipo
-- Julio César Córdova Díaz — gerente del proyecto.
+- Julio César Córdova Díaz — gerente del proyecto y líder técnico/arquitectura GCP.
 - Oliver Jhonatan Cueva López — analista funcional.
-- Robinson Eduardo Guevara Ángeles — líder técnico GCP.
 - Jorge Luis Caballero Andrada — calidad.
 - Nicol Grijaldo Chicana Chicana — negocio y gestión del cambio.
 
