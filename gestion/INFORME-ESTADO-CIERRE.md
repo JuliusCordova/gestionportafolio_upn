@@ -20,6 +20,12 @@ Las cifras anteriores de **AC S/ 94,300 y CPI 0.975** eran ilustrativas y no deb
 
 **Modalidad de trabajo declarada por el director del proyecto:** Julio publicó en GitHub documentos que sirvieron de base a Jorge y Oliver; estos desarrollaron en sus respectivos entornos locales y Julio revisó posteriormente los trabajos. Esta modalidad explica por qué las contribuciones individuales pueden no aparecer como commits directos en GitHub. Es una **declaración del director**, pendiente de cotejo con entregables locales y constancias de revisión, no una validación automática de implementación o gate. Véase [trazabilidad técnica](TRAZABILIDAD-TECNICA-POC.md).
 
+## Revisión cruzada — declaración de cierre B11 (opción 2)
+
+> **«La revisión cruzada con otro equipo no se realizó; se aplicó autorrevisión de Jorge Caballero (calidad)».**
+
+Esta es la declaración expresa seleccionada por el equipo para cerrar **documentalmente B11**, sin afirmar participación, comentarios, conformidad ni firma de revisores externos. Se debe incorporar literalmente al **informe final Word v2** antes de la siguiente entrega académica, dado que este Markdown no modifica automáticamente el archivo DOCX. [Registro de cierre](B11-DECLARACION-AUTORREVISION.md).
+
 ## Estado por área
 
 | Dimensión | Situación al corte | Evidencia |
