@@ -73,6 +73,8 @@ git switch fase-1
 
 Si los logins aún no están verificados, ejecutar **sin parámetros**: el script publica el Project y tarjetas pero deja asignaciones personales pendientes, con avisos explícitos. **Los colegas aceptaron invitaciones según Julio**, pero aún no conocemos sus nombres de usuario.
 
+**Identificación opcional por correo:** el script también admite `-OliverEmail`, `-JorgeEmail` y `-NicolEmail` como parámetros **al ejecutar localmente**. Busca la cuenta solamente si el correo está **publicado en el perfil de GitHub**; GitHub no permite asignar issues por correo y no revela emails privados. Si la búsqueda no devuelve exactamente una coincidencia, **no asigna a nadie** y pide el `-OliverLogin` / `-JorgeLogin` / `-NicolLogin`. **Nunca registrar los correos de los participantes en este repositorio público.**
+
 **Después de ejecutar:** en la web del Project, escoger vista **Board** agrupada por **Estado**, obtener captura y copiar URL al informe final v2 §14.1. **La existencia de este script en GitHub no demuestra que se haya ejecutado** ni autoriza cerrar IMP-03 sin URL/captura reales.
 
 ## Guía operativa para completar el Board nativo
