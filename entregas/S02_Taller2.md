@@ -1,13 +1,12 @@
 # Semana 02 — Taller 2 | Equipo, acta, interesados, alcance y recursos
-**Grupo 5 · Versión normalizada 1.1 · 24/10/2026**. Organización, patrocinio y presupuesto de **simulación académica**.
+**Grupo 5 · Documento Markdown adaptado posteriormente para fase-1 (03/12/2026), NO transcripción literal del Word.** **Fuente original prevalente:** Word `S02_Grupo5_Taller2 (2).docx` v1.1, 24/10/2026. La Ficha 1 original registró **cinco miembros, incluido un quinto integrante posteriormente retirado del equipo**; Ficha 5 original lo mantuvo como R en arquitectura, sprints y gate. El equipo actual de cuatro que aparece debajo responde a una **actualización posterior solicitada por el GP**; no se atribuye retroactivamente al Word. [Comparación y RACI histórico exacto](../gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md). Organización, patrocinio y presupuesto corresponden a **simulación académica**.
 
 ## Ficha 1. Acuerdo de equipo
 | Integrante | Responsabilidad |
 |---|---|
-| Julio César Córdova Díaz | Gerencia de proyecto |
-| Oliver Jhonatan Cueva López | Análisis funcional |
-| Robinson Eduardo Guevara Ángeles | Arquitectura GCP y liderazgo técnico |
-| Jorge Luis Caballero Andrada | Aseguramiento de calidad |
+| Julio César Córdova Díaz | Gerencia de proyecto y arquitectura de soluciones |
+| Oliver Jhonatan Cueva López | Análisis funcional y capacidad equivalente AI Engineering |
+| Jorge Luis Caballero Andrada | Aseguramiento de calidad y capacidad equivalente AI Engineering |
 | Nicol Grijaldo Chicana Chicana | Negocio, stakeholders y cambio |
 
 **Comunicación:** martes/jueves 21:00, 30 min Meet; revisión quincenal de sprint los sábados 60 min; WhatsApp diario (respuesta hasta 12 h; urgencias 2 h). **Decisiones:** primero evidencia/spec/tablero, luego mayoría; decisiones de diseño dentro de especificación corresponden al líder técnico, cambios de alcance/plazo/costo al gerente con autorización del sponsor cuando corresponda. **Conflictos:** conversación privada → conversación moderada → acuerdo documentado → escalamiento al docente ante doble incumplimiento. Diversidad de perfiles y horarios se aborda mediante trabajo asincrónico y actas escritas.
@@ -22,14 +21,14 @@
 - **Product Owner simulado:** Líder de Gobierno de Datos de la misma organización.
 - **Director del proyecto:** Julio César Córdova Díaz (Grupo 5).
 - **Plazo único:** 6 semanas, equivalente aproximado a 1.5 meses.
-- **Presupuesto total:** S/ 110,000 (est.).
+- **Presupuesto total de línea base del Word:** S/ 110,000 (est.); el modelo de costos posteriores S/ 17,540.38 es una provisión de PoC separada, no modificación formal del presupuesto del charter.
 - **Alcance:** (1) intake agéntico, (2) validación de política/arquitectura, (3) comité y scoring VAN/TIR/payback, (4) backlog y tablero, (5) Cloud Run, identidad OIDC y gate.
 - **Fuera del alcance:** arreglar calidad de sistemas fuente; modificar legados o integrar fuentes no aprobadas; implementar un proveedor corporativo de identidad.
 - **Objetivo de alcance:** entregar los cinco bloques con criterios CA-01..CA-10 y aceptación simulada al cierre de semana 6.
 - **Objetivo de tiempo:** gate Go/Conditional Go/No-Go en semana 6.
 - **Objetivo de costo:** no superar S/ 110,000 del escenario.
 - **Factores críticos:** specs aprobadas semana 1; PO disponible para revisión en 2 días; cuentas GCP y Seguridad autorizadas.
-- **Restricciones:** 6 semanas, S/ 110,000, cinco integrantes parciales (lunes-viernes 19–22 y sábados 9–13, est.).
+- **Restricciones:** 6 semanas, S/ 110,000, cuatro integrantes parciales (lunes-viernes 19–22 y sábados 9–13, est.).
 - **Supuestos:** sponsor/PO validan, Seguridad permite IdP existente antes de S2, Data Owners prueban, GCP disponible S1.
 - **Organizaciones:** Grupo 5 (equipo de ejecución), organización piloto ficticia (cliente), Seguridad TI simulada (aprobador) y Google Cloud (plataforma tecnológica).
 - **Autoridad del GP:** asignación de trabajo y gestión de entregables bajo alcance aprobado; cambios de línea base se elevan al sponsor.
@@ -110,33 +109,39 @@ Contingencia forma parte de la referencia de costos; gestión es reserva adminis
 ### Diccionario de tres paquetes
 | Código | Objetivo | Requisitos | Recursos | Dependencias | Aceptación | Supuestos/restricciones |
 |---|---|---|---|---|---|---|
-| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Robinson, Nicol | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
-| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Robinson, Jorge | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
-| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Robinson, Jorge; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
+| 2.1 | Spec como fuente de verdad | Charter, acceso repo, talleres PO | Oliver, Nicol y Julio (arquitectura) | 1.2.1 | CA-01..CA-10 versionados; validación simulada del PO | 2 días de revisión; cierre S1 |
+| 3.1 | Incremento usable de intake/comité | 2.1,2.2 y entorno | Jorge y Oliver (capacidad AI Engineering), Julio (arquitectura) | 2.1 y 2.2 | CA-03, CA-05, CA-09 y demo aceptada | Data Owners disponibles; S2–S3 |
+| 4.1 | Desplegar y decidir avance | Sprint 2 y seguridad | Julio (arquitectura), Jorge y Oliver (AI Engineering); autor de despliegue por comprobar; sponsor decide | 3.2, 3.3 | Smoke estándar/autenticado, readiness y gate | Seguridad habilitada; cierre S6 |
 
 ## Ficha 5. Recursos y responsabilidades
-**Organigrama:** Sponsor → GP (Julio) → líder técnico (Robinson), analista funcional (Oliver), calidad (Jorge) y negocio/cambio (Nicol). Sponsor reporta al comité estratégico ficticio.
+**Organigrama académico al cierre (Informe Final v2, §3.4 y Tabla 47):** sponsor ficticio → Julio (GP, facilitador y líder técnico/arquitectura GCP), Oliver (analista funcional), Jorge (analista de calidad), Nicol (analista de negocio y gestión del cambio). El documento fue actualizado después de S02; **prevalece el RACI del Informe Final v2** para el cierre. La capacidad financiera AI Engineer del modelo de costos **no equivale a reasignación del RACI académico**, ni acredita por sí misma autoría de despliegues.
 
-**RACI (R ejecuta, A único por fila, C consulta, I informado):**
+**RACI académico de cierre — según Informe Final v2, Tabla 47** (R ejecuta, A responde por aprobación, C consulta, I informado):
 
-| Entregable | Sponsor | Julio | Robinson | Oliver | Jorge | Nicol |
-|---|---|---|---|---|---|---|
-| Acta 1.1.1 | A | R | I | I | I | I |
-| Alcance/EDT 1.2.1 | A | R | C | C | I | C |
-| Specs 2.1 | I | A | C | R | C | C |
-| Arquitectura 2.2 | I | A | R | C | I | I |
-| Sprint 1 3.1 | I | A | R | C | C | I |
-| Sprint 2 3.2 | I | A | R | C | C | I |
-| Pruebas UAT 3.3 | I | A | C | C | R | C |
-| Gate 4.1 | A | C | R | I | R | I |
-| Capacitación y guías 5.1–5.3 | I | A | C | C | I | R |
-| Cierre 5.4 | A | R | C | C | C | C |
+| Entregable | Sponsor ficticio | Julio | Oliver | Jorge | Nicol |
+|---|---|---|---|---|---|
+| Acta / constitución 1.1.1 | A | R | I | I | I |
+| Alcance, EDT y cronograma 1.2.1 | A | R | C | I | C |
+| Specs 2.1 | I | A | R | C | C |
+| Diseño de arquitectura e identidad 2.2 | I | A/R | C | I | I |
+| Sprint 1 3.1 | I | A/R | C | C | I |
+| Sprint 2 3.2 | I | A/R | C | C | I |
+| Pruebas integrales y UAT 3.3 | I | A | C | R | C |
+| Despliegue y gate 4.1 | A | R | I | R (pruebas/evidencia) | I |
+| Capacitación y guías 5.1–5.3 | I | A | C | I | R |
+| Acta de entrega y cierre 5.4 | A | R | C | C | C |
+
+**Nota de jerarquía:** el informe v2 asigna a Julio la responsabilidad técnica de arquitectura, incrementos y despliegue; a Jorge calidad; a Oliver especificación funcional; a Nicol negocio/cambio. Las **240 h de arquitectura y 240 h de AI Engineering** del costeo son capacidades técnicas equivalentes, **no porcentajes de contribución ni dedicación real**. El sponsor y PO son actores ficticios de la simulación académica. **Un A por entregable.**
 
 **Rol GP:** planifica alcance, plazo y costo; lidera acuerdos y revisiones; gestiona interesados, bloqueos, presupuesto, riesgos y acta final; reporta al sponsor. Requiere conocimientos PMBOK, ágil y liderazgo.
 
-**Rol líder técnico:** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
+**Rol de AI Engineering (Jorge y Oliver, capacidad equivalente):** construye solución de acuerdo con la spec, coordina identidad/Cloud Run, revisa código, dirige pruebas técnicas y despliegue, reporta al GP. Requiere GCP, IAM, Cloud Run, FastAPI, Next.js y agentes/SDD.
 
-**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); líder técnico S1 a gate S6 (Gemini/ADK/GCP); calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
+**Incorporación/liberación:** GP desde S1 hasta acta S6; funcional y negocio desde S1 hasta documentación/capacitación S6 (formación SDD/DAMA); responsabilidad técnica S1 a gate y nivelación S7 (Gemini/ADK/GCP), asignación de autores de despliegue pendiente de evidencia; calidad S2 a evidence pack S6 (pruebas de aceptación y smoke).
+
+### Modalidad de trabajo técnico declarada en seguimiento de Fase 1
+
+Julio publicó en GitHub documentos base del proyecto; Jorge y Oliver trabajaron a partir de ellos en entornos de desarrollo locales; Julio revisó después sus entregables, según su declaración posterior de dirección. La modalidad **no requiere inferir commits individuales en GitHub**, pero la ejecución y la revisión deben sustentarse con entregables y constancias para certificar criterios de aceptación. Véase [matriz técnica](../gestion/TRAZABILIDAD-TECNICA-POC.md). La presente sección es una **actualización posterior** a la ficha S02 original, no una reconstrucción de actas anteriores.
 
 ## Fichas 6 y 7
 Checklist cruzada requiere revisión del otro equipo y sus observaciones; no inventar revisión. Captura individual del curso autoinstructivo permanece **pendiente**. Conservarlas como evidencias separadas.
