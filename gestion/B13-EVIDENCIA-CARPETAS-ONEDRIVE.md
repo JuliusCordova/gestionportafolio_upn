@@ -27,6 +27,17 @@ Las capturas muestran elementos señalados como **Shared** en OneDrive; constitu
 - [ ] **Permiso de lectura del docente:** no verificado mediante acceso.
 - [ ] **Correspondencia con la estructura exacta `APS_Grupo5` del Taller 2:** requiere indicar la carpeta raíz y, si corresponde, un mapa entre estructura real T1/T2 y categorías originales.
 
+## Publicación en Blackboard declarada por el GP (03/12/2026)
+
+**Julio César Córdova Díaz confirmó que el documento `T2_Grupo5_Evidencias_Entregas_OneDrive_UPN (1).docx`, que contiene las nueve capturas, también fue publicado en Blackboard UPN.**
+
+- **Evidencia de entrega académica:** **reportada por el GP**, sin captura de confirmación, URL de Blackboard o constancia de recepción contrastada externamente desde esta sesión.
+- **Evidencia visual interna del documento:** **cotejada**: OneDrive muestra las carpetas `Competencia`, `Trabajo`, `T1`, `T2`, subcarpetas `pc1`, `pc2`, `pc3`, `pc7` y archivos compartidos.
+- **Identidad del documento:** se conserva el nombre suministrado y su descripción sin copiar al repositorio público el original, que incluye una nómina histórica distinta de la vigente.
+- **Alcance:** la publicación en Blackboard documenta **entrega del informe de evidencias al aula virtual**; **no sustituye la URL del recurso OneDrive ni prueba permisos de lectura de esa carpeta para el docente**.
+
+**Estado B13 actualizado:** **EVIDENCIA DOCUMENTAL RESPALDADA Y ENTREGA EN BLACKBOARD DECLARADA; URL DE ONEDRIVE PENDIENTE.** Para cerrar literalmente el requisito de enlace aún se necesita pegar el vínculo auténtico de la carpeta raíz, sin reconstruirlo a partir de imágenes truncadas.
+
 ## Acción mínima para cierre definitivo
 
 1. Abrir OneDrive UPN y seleccionar la carpeta raíz que contiene `Competencia`, `Trabajo`, `T1` y `T2` (o su carpeta padre autorizada).
@@ -36,6 +47,6 @@ Las capturas muestran elementos señalados como **Shared** en OneDrive; constitu
 
 **Enlace raíz OneDrive UPN:** **PENDIENTE DE COPIAR DESDE ONEDRIVE**.
 
-**Conclusión:** **B13 = PARCIAL DOCUMENTALMENTE RESPALDADO**. Las capturas cubren la existencia del espacio compartido y sus entregables; **no cubren la publicación del vínculo ni la validación de permisos**. No se cierra definitivamente hasta obtener la URL real.
+**Conclusión:** **B13 = RESPALDADO POR CAPTURAS; entrega del documento en Blackboard DECLARADA por Julio**. Las capturas cubren la existencia del espacio compartido y sus entregables; **no cubren la publicación del vínculo OneDrive ni la validación de permisos**. No se cierra definitivamente hasta obtener la URL real.
 
 **Privacidad y nómina:** este registro solo incluye los cuatro integrantes del Informe Final v2. El Word fuente de OneDrive tiene una nómina histórica en portada que no debe copiarse sin depuración al repositorio público; por ese motivo **se documenta el contenido sin subir el original**.
