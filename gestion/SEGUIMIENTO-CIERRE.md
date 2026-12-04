@@ -1,3 +1,5 @@
+**B07 / Anexo 4 (03/12):** las evidencias de **Julio, Oliver, Jorge y Nicol** fueron recibidas y cotejadas con calificaciones **94 %, 94 %, 100 % y 100 %** y sus cuatro certificados. [Registro y hash del PDF consolidado](ANEXO4-EVIDENCIA-INDIVIDUAL.md). No existe aún una URL de descarga del PDF en GitHub/OneDrive; se requiere colocar el binario en la entrega para acceso del docente.
+
 **B08 / RS-23.1 — cerrado como DEMO, no como taller real (03/12):** se publicaron [caso escolar y material de transferencia](RESPONSABILIDAD-SOCIAL-23-1.md), [instrumento](RS-COLEGIO-INSTRUMENTO-EVALUACION.md) y [acta de cierre académico demostrativo](RS-COLEGIO-ACTA-CIERRE-DEMO.md). El «Colegio Piloto de Lima» es una **institución ficticia**; no hay fecha real confirmada ni asistencia. Issues #3/#4 cerrados solo en alcance simulado.
 
 **IMP-03 / B06 (03/12):** Se preparó la [estructura del Kanban de cierre](TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) con tarjetas #2–#10 y los cuatro responsables funcionales del informe final v2. **No se ha creado/verificado aún un GitHub Project nativo ni su captura/URL; el issue #2 permanece abierto.**
