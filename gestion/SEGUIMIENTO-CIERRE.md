@@ -8,7 +8,7 @@
 
 **B08 / RS-23.1 — cerrado como DEMO, no como taller real (03/12):** se publicaron [caso escolar y material de transferencia](RESPONSABILIDAD-SOCIAL-23-1.md), [instrumento](RS-COLEGIO-INSTRUMENTO-EVALUACION.md) y [acta de cierre académico demostrativo](RS-COLEGIO-ACTA-CIERRE-DEMO.md). El «Colegio Piloto de Lima» es una **institución ficticia**; no hay fecha real confirmada ni asistencia. Issues #3/#4 cerrados solo en alcance simulado.
 
-**IMP-03 / B06 (03/12):** Se preparó la [estructura del Kanban de cierre](TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) con tarjetas #2–#10 y los cuatro responsables funcionales del informe final v2. **No se ha creado/verificado aún un GitHub Project nativo ni su captura/URL; el issue #2 permanece abierto.**
+**Actualización B06 (03/12/2026):** [registro de evidencia del Project #1](B06-EVIDENCIA-GITHUB-PROJECTS.md). Board nativo y URL constatados; nueve issues Done; #2 cerrado por API. Capturas revisadas, archivos aún pendientes de publicación; acceso al Project privado y Word §14.1 pendientes.
 
 **FUENTE MÁS RECIENTE:** [Informe Final APS Grupo 5 v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md), 70 páginas. Las seis **actas de reuniones del Word** están fechadas 13/10, 22/10, 29/10, 05/11, 12/11 y 19/11; los archivos de regularización de finales de noviembre/diciembre **no se equiparan** a esas actas. El reporte de cierre académico sitúa el gate simulado el 23/11 y el cierre el 24/11; tabla EVM ahora S6 0.97 y S7 1.00 condicionado al AC provisionado sin horas extra S7.
 
@@ -25,7 +25,7 @@
 | [RS-23.1 organización/contacto](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) | [Validar reuniones después del 19/11](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5) | Actas 01–04 publicadas como **borradores** | Cronograma seis semanas publicado |
 | [RS-23.1 fecha confirmada](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4) | [IMP-03 GitHub Projects y captura](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) | — | Charter, alcance y EDT publicados |
 
-**Las columnas representan el seguimiento documentado aquí**, no un tablero GitHub Projects nativo. Una tarea solo pasa a **Hecho** cuando tiene fuente verificable (archivo/captura/URL o validación registrada). No se ha verificado una URL de GitHub Projects para este repo.
+**Las columnas representan el seguimiento documentado aquí**, no un tablero GitHub Projects nativo. Una tarea solo pasa a **Hecho** cuando tiene fuente verificable (archivo/captura/URL o validación registrada). URL del Project #1 constatada en registro B06.
 
 ## 14.1 Tablero de seguimiento — IMP-03
 
@@ -34,10 +34,10 @@
 | Requisito | URL y captura del tablero **GitHub Projects** |
 | Responsable de completar | **Julio César Córdova Díaz (GP) / equipo** |
 | Issue de control | [#2 IMP-03](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) |
-| URL real del tablero GitHub Projects | **PENDIENTE — no verificada** |
-| Captura real GitHub Projects | **PENDIENTE — no obtenida** |
+| URL real del tablero GitHub Projects | [Project #1](https://github.com/users/JuliusCordova/projects/1) |
+| Captura real GitHub Projects | Dos capturas recibidas y revisadas; archivos pendientes de publicación |
 | Evidencia ya disponible | [Este tablero documental Markdown](SEGUIMIENTO-CIERRE.md), [issues del repositorio](https://github.com/JuliusCordova/gestionportafolio_upn/issues), [cronograma](PLAN-6-SEMANAS.md) |
-| Cierre | **IMP-03 ABIERTO**: registrar URL nativa + captura y validación |
+| Cierre | **Issue #2 cerrado**; publicación de capturas y verificación de permisos pendientes |
 
 > **Importante:** el enlace a `/projects` de un repositorio es la página general de Proyectos y **no prueba que haya un proyecto/board específico creado**. No usarla como enlace de evidencia hasta identificar el tablero concreto. Las herramientas GitHub conectadas permiten crear issues y archivos, pero no expusieron creación de GitHub Projects ni captura gráfica verificable.
 

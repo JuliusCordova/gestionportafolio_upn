@@ -1,5 +1,7 @@
 # Kanban de cierre Fase 1 — preparación para GitHub Projects
 
+**Actualización B06 (03/12/2026):** [registro de evidencia del Project #1](B06-EVIDENCIA-GITHUB-PROJECTS.md). Board nativo y URL constatados; nueve issues Done; #2 cerrado por API. Capturas revisadas, archivos aún pendientes de publicación; acceso al Project privado y Word §14.1 pendientes.
+
 **Proyecto:** UPN Grupo 5 · ATLAS DataGob · **Fuente funcional:** Informe Final APS Grupo 5 v2.  
 **Documento creado:** 03/12/2026 · **Rama:** `fase-1`.  
 **Estado:** tablero de control **documental en el repositorio**. **No equivale a un Project (Board) creado en GitHub Projects**, porque la integración de GitHub usada para esta actualización no permite crear ni editar proyectos nativos. **IMP-03 (#2) queda abierto** hasta contar con URL y captura del Project real.

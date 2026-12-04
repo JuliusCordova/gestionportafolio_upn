@@ -10,7 +10,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - **[B13 — Evidencia de carpetas compartidas en OneDrive UPN](gestion/B13-EVIDENCIA-CARPETAS-ONEDRIVE.md)** — nueve capturas cotejadas (Competencia, Trabajo, T1, T2); **entrega del Word en Blackboard confirmada por Julio**, enlace completo de OneDrive y permiso del docente por confirmar.
 - **[Anexo 4 — cuatro evidencias Cisco NetAcad ya verificadas](gestion/ANEXO4-EVIDENCIA-INDIVIDUAL.md)** — Julio 94 %, Oliver 94 %, Jorge 100 %, Nicol 100 %, con certificados; PDF consolidado preparado para entrega. El binario aún no está publicado en GitHub.
 - **[Responsabilidad social B08: caso escolar CERRADO COMO DEMO](gestion/RESPONSABILIDAD-SOCIAL-23-1.md)** — colegio ficticio, taller diseñado de 90 minutos, [guía](gestion/RS-COLEGIO-GUIA-ESTUDIANTES.md), [evaluación](gestion/RS-COLEGIO-INSTRUMENTO-EVALUACION.md) y [acta de cierre demostrativo](gestion/RS-COLEGIO-ACTA-CIERRE-DEMO.md); sin fingir confirmación o realización real.
-- [Kanban propuesto para GitHub Projects](gestion/TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) — tarjetas #2–#10, roles y estados; pendiente creación del Board nativo, captura y enlace de sección 14.1.
+- [Evidencia B06 — GitHub Projects #1](gestion/B06-EVIDENCIA-GITHUB-PROJECTS.md) — tablero nativo y URL confirmados; capturas recibidas, publicación de archivos y permisos pendientes.
 - **[Fuente prevalente: Informe final APS Grupo 5 v2 (70 páginas)](gestion/FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md)** — autores definitivos, actas 1–6, KolorCroma, línea base y costos, valor ganado CPI/SPI 0.97→1.00; sustituye el orden de prevalencia anterior que priorizaba S02.
 - [Conciliación con el Word S02 v1.1 — referencia histórica superada para el cierre](gestion/CONCILIACION-WORD-S02-FASE1-2026-12-03.md) — distingue cinco miembros y RACI de octubre de cuatro miembros de la actualización posterior; plazo, BAC, revisión cruzada y evidencias.
 - [Asignación de responsables de los issues #2–#7](gestion/ASIGNACION-ISSUES-CIERRE-FASE1.md): Julio como coordinador GitHub, responsables funcionales individualizados; evidencias aún pendientes.
@@ -35,7 +35,7 @@ Proyecto académico del **Grupo 5**, VIII ciclo, Universidad Privada del Norte. 
 - [Diagnóstico de pendientes y conciliación de cierre — 03/12/2026](gestion/DIAGNOSTICO-CIERRE-CLAUDE-2026-12-03.md) — incluye CR de desvío como propuesta no aprobada, videos, Projects, evidencias por integrante y trazabilidad técnica.
 - **Cierre Fase 1:** [análisis de valor ganado](gestion/VALOR-GANADO-POC.md), [curva S](gestion/CURVA-S-POC.md), [informe de estado](gestion/INFORME-ESTADO-CIERRE.md) y [acta de entrega de PoC](entregas/ACTA-ENTREGA-POC.md). AC académico aprovisionado S/ 17,540.38; PV/EV según Tabla 40 del Word final v2: **CPI/SPI S6 = 0.97; S7 = 1.00**, como escenario académico y AC aprovisionado.
 - [Acápite financiero: PoC, capacitación RPH, curva semanal y proyección de industrialización](gestion/COSTOS-REALES-POC.md) — **Fase 1: AC académico aprovisionado S/ 17,540.38**; Fase 2 = desarrollo futuro, con presupuesto y alcance por definir; no implica pagos o facturas verificadas.
-- [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; enlace/captura de GitHub Projects aún pendientes.
+- [Tablero de seguimiento y pendientes IMP-03 / responsabilidad social 23.1](gestion/SEGUIMIENTO-CIERRE.md) — Issues reales y estados documentados; URL del Project confirmada; publicación de capturas pendiente.
 - [Anexos de coordinación posteriores al 19/11](gestion/actas-cierre/README.md) — separados de las seis actas del Word; reuniones adicionales no verificadas.
 
 **Colaboración técnica declarada:** Julio publicó documentos base en GitHub; Jorge y Oliver desarrollaron en ambientes locales y Julio revisó posteriormente los trabajos. Los archivos locales y constancias de revisión siguen por adjuntar. [Detalle de trazabilidad](gestion/TRAZABILIDAD-TECNICA-POC.md).
@@ -53,7 +53,7 @@ El repositorio UPN es la **fuente de verdad de la gestión académica y del alca
 - Nicol Grijaldo Chicana Chicana — negocio y gestión del cambio.
 
 ## Pendientes de evidencia
-URL de GitHub Projects; URL de carpeta compartida; evidencia del curso autoinstructivo individual; revisión cruzada por otro equipo; aceptación simulada documentada del sponsor; métricas observadas de la prueba piloto.
+URL de carpeta compartida; evidencia del curso autoinstructivo individual; revisión cruzada por otro equipo; aceptación simulada documentada del sponsor; métricas observadas de la prueba piloto.
 
 ## Arquitectura estandarizada
 - [Arquitectura de software Hexagonal Slice (ADR-002)](sdd/05-ARQUITECTURA-HEXAGONAL.md)

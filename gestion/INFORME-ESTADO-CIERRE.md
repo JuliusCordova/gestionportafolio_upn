@@ -36,7 +36,7 @@ Esta es la declaración expresa seleccionada por el equipo para cerrar **documen
 | Sprint 1 (S2–S3) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Sprint 2 (S4–S5) | Hito previsto, aceptación específica por comprobar | [Gantt S1–S6](PLAN-6-SEMANAS.md) |
 | Gate base S6 → nivelación S7 | Ajuste documentado; evidencia de gate/cierre reportados 23–24/11 pendiente de cotejar | [CR de nivelación](CR-FASE1-CRONO-01.md) |
-| GitHub Projects y captura | Pendiente IMP-03 | [Issue #2](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) |
+| GitHub Projects y captura | Board y URL confirmados; publicación de capturas pendiente | [Issue #2](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) |
 | Actas del equipo | **Seis actas N.° 1–6 documentadas en §3.1 del Word v2 (13/10–19/11)**; agendas adicionales de cierre siguen como borradores no verificados | [Actas](actas-cierre/README.md) |
 | Responsabilidad social: organización y fecha | Pendiente de confirmación con Nicol/equipo | [Issues #3 y #4](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) |
 | Curso autoinstructivo | Capturas individuales pendientes | [Issue #6](https://github.com/JuliusCordova/gestionportafolio_upn/issues/6) |
