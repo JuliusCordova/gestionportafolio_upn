@@ -27,7 +27,7 @@ El repositorio UPN es la **fuente de verdad de la gestión académica y del alca
 - Nicol Grijaldo Chicana Chicana — negocio y gestión del cambio.
 
 ## Pendientes de evidencia
-URL de GitHub Projects; URL de carpeta compartida; evidencia del curso autoinstructivo individual; revisión cruzada por otro equipo; aceptación simulada documentada del sponsor; métricas observadas de la prueba piloto.
+URL de carpeta compartida; evidencia del curso autoinstructivo individual; revisión cruzada por otro equipo; aceptación simulada documentada del sponsor; métricas observadas de la prueba piloto.
 
 ## Arquitectura estandarizada
 - [Arquitectura de software Hexagonal Slice (ADR-002)](sdd/05-ARQUITECTURA-HEXAGONAL.md)
@@ -49,3 +49,7 @@ Patrones fuente: [DevPattern Hexagonal Slice](https://github.com/JuliusCordova/D
 ## Carpeta docente UPN — evidencia B13
 
 La carpeta compartida del grupo se identifica como **`202602 / AdmiProy / g5`** en el OneDrive del docente. [Abrir carpeta g5](https://comunidadupnedu-my.sharepoint.com/:f:/r/personal/jesws_rodriguez_upn_pe/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjesws%5Frodriguez%5Fupn%5Fpe%2FDocuments%2F202602%2FAdmiProy%2Fg5&share=cgp9ivBBCBxySIhgN7OessBMEgUDBOfjXu7hQdGLP517FhB9nA). La invitación de edición y las subcarpetas EF/T1/T2 están respaldadas por las capturas aportadas; el acceso de terceros no fue probado independientemente. [Registro de evidencias](gestion/B13-EVIDENCIA-CARPETAS-ONEDRIVE.md).
+
+## GitHub Projects — B06 / IMP-03
+
+[Registro de evidencia B06](gestion/B06-EVIDENCIA-GITHUB-PROJECTS.md) · [Project #1](https://github.com/users/JuliusCordova/projects/1). Board nativo, nueve issues Done y URL constatados; #2 cerrado. Publicación de los binarios de las capturas, permisos del Project privado y Word §14.1 pendientes.
