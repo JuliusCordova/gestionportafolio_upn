@@ -45,3 +45,7 @@ Patrones fuente: [DevPattern Hexagonal Slice](https://github.com/JuliusCordova/D
 - [Relaciones canónicas en el repositorio fuente](https://github.com/JuliusCordova/portafoliodatagob/blob/main/data/canonical/entity_relationship_model.json) (referenciadas y diagramadas en SDD 09; archivo sin duplicar).
 
 **ADK confirmado** en el código del producto original; UPN conserva definiciones y diagramas. Las 8 capacidades del mapa conceptual no se presentan como 8 subagentes implementados.
+
+## Carpeta docente UPN — evidencia B13
+
+La carpeta compartida del grupo se identifica como **`202602 / AdmiProy / g5`** en el OneDrive del docente. [Abrir carpeta g5](https://comunidadupnedu-my.sharepoint.com/:f:/r/personal/jesws_rodriguez_upn_pe/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjesws%5Frodriguez%5Fupn%5Fpe%2FDocuments%2F202602%2FAdmiProy%2Fg5&share=cgp9ivBBCBxySIhgN7OessBMEgUDBOfjXu7hQdGLP517FhB9nA). La invitación de edición y las subcarpetas EF/T1/T2 están respaldadas por las capturas aportadas; el acceso de terceros no fue probado independientemente. [Registro de evidencias](gestion/B13-EVIDENCIA-CARPETAS-ONEDRIVE.md).
