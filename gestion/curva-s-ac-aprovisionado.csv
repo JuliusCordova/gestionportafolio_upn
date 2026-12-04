@@ -1,0 +1,9 @@
+semana,ac_semanal_pen,ac_acumulado_pen,pv_pen,ev_pen,cpi_modelo,spi_modelo,base,nota
+S0,0,0,0,0,,,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S1,2590.0625,2590.0625,3285,3285,1.2683,1.0000,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S2,2590.0625,5180.125,5814,5814,1.1224,1.0000,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S3,2590.0625,7770.1875,8005,8005,1.0302,1.0000,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S4,2590.0625,10360.25,10195,10298,0.9940,1.0101,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S5,2590.0625,12950.3125,14400,14400,1.1119,1.0000,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S6,4590.0625,17540.375,17540,16977,0.9679,0.9679,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,PV_EV_del_informe_final_academico_simulado_no_auditoria
+S7,0,17540.375,17540,17540,1.0000,1.0000,WORD_FINAL_V2_TABLA_40_AC_APROVISIONADO,S7_sin_costo_adicional_imputado_en_el_modelo_horas_no_confirmadas

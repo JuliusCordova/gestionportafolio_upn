@@ -1,5 +1,5 @@
 # Matriz de trazabilidad académico → SDD → evidencia
-**Fuente primaria académica: guías resueltas Grupo 5 de semanas 01 y 02 recibidas el 24/10/2026.** Versión normalizada no sustituye archivo DOCX original entregado en Blackboard.
+**Fuente primaria académica prevalente: Word `S02_Grupo5_Taller2 (2).docx` v1.1 fechado 24/10/2026.** Las adaptaciones Markdown posteriores **no sustituyen los hechos del Word original**. Consultar [conciliación de contradicciones](CONCILIACION-WORD-S02-FASE1-2026-12-03.md): nómina histórica de cinco (incluye líder técnico), nómina vigente posterior de cuatro, seis semanas, presupuesto S/110,000, firma y revisiones pendientes de acreditación.
 
 ## 1. Elementos que solicita la UPN
 | Guía | Ficha o criterio | Artefacto GitHub UPN | Relación con SDD | Estado |
@@ -7,14 +7,14 @@
 | S01 | F1 Equipo, proyecto, problema, cliente, plazo | entregas/S01_Taller1.md | SDD §1–3 | Documentado |
 | S01 | F2 Caso de negocio, objetivos SMART, costos, flujo y payback | entregas/S01_Taller1.md | SDD §1, §10 | Documentado; payback hipotético |
 | S01 | F3 Enfoque híbrido y FAE/APO | entregas/S01_Taller1.md | SDD §7, §9 | Documentado |
-| S01 | F4 Checklist revisión cruzada | entregas/S01_Taller1.md | SDD 04 | Validación externa pendiente |
+| S01 | F4 Checklist revisión cruzada | entregas/S01_Taller1.md | SDD 04 | **Revisión externa no realizada; autorrevisión a cargo de Jorge Caballero (calidad), declarada para cierre B11** |
 | S01 | F5 Avance curso autoinstructivo | evidencia individual | SDD 04 | Pendiente captura |
 | S02 | F1 Acuerdo, roles, canal, tablero y carpeta | entregas/S02_Taller2.md | SDD §9 | Links de tablero/carpeta pendientes |
 | S02 | F2 Charter, triple restricción, riesgos, hitos, sponsor, presupuesto | entregas/S02_Taller2.md | SDD §1, §10 | Documentado, sponsor ficticio |
 | S02 | F3 Registro >=6, estrategia y poder/interés | entregas/S02_Taller2.md | SDD §2 y RF por actor | Documentado |
 | S02 | F4 Enfoque, alcance, 5 fases, EDT y 3 paquetes del diccionario | entregas/S02_Taller2.md | SDD §3–8, historias | Documentado |
 | S02 | F5 Organigrama, RACI, roles, incorporación/liberación | entregas/S02_Taller2.md | SDD §7, roles AG | Documentado |
-| S02 | F6 Checklist calidad y revisor | entregas/S02_Taller2.md | SDD 04 | Revisión cruzada pendiente |
+| S02 | F6 Checklist calidad y revisor | entregas/S02_Taller2.md | SDD 04 | **No hubo revisión de otro grupo; autorrevisión de Jorge Caballero, según opción 2 aprobada por el GP** |
 | S02 | F7 Evidencia individual autoinstructivo | evidencia individual | SDD 04 | Pendiente captura |
 
 ## 2. Alineación de las cinco funciones del alcance
@@ -47,7 +47,7 @@
 - **Resuelto:** sponsor es cargo ficticio conforme a la guía; el estado de firma es simulado/sin firma real, no se inventa identidad.
 - **Conservado por instrucción:** payback 1.5 años **(est.)** como supuesto ficticio; flujo original anual no lo demuestra de manera exacta.
 - **Conciliado:** los dos desglose de S/ 110,000 son vistas alternativas de la misma inversión, no adiciones.
-- **Pendiente:** URL real tablero GitHub Projects, carpeta compartida, evidencias individuales del curso y revisión cruzada.
+- **Pendiente según Word Fichas 1, 6 y 7:** URL real tablero GitHub Projects, carpeta compartida `APS_Grupo5`, capturas individuales y **la revisión por otro equipo quedó expresamente declarada como no realizada, sustituida por autorrevisión de Jorge Caballero para el cierre documental B11**. El Word tiene ✔ de autorrevisión en Ficha 6, pero **columnas del revisor y observaciones vacías**; no declarar revisión externa realizada.
 - **Pendiente:** contraste API-01..12 con OpenAPI real antes de implementar; validar pesos del scoring y mecanismo final de OIDC con el equipo.
 - **Pendiente:** aceptación del sponsor se representa solo como ejercicio simulado y no como acuerdo de una entidad externa.
 
@@ -67,3 +67,11 @@ La Ficha 4 (S02) — EDT 2.2, 3.1, 3.2 y 4.1 — se conecta a [SDD 05 arquitectu
 
 ## 7. Trazabilidad de modelos y agentes ADK
 EDT 2.1/2.2 y RF-02/03/04/05 se respaldan en [SDD 08 ADK](../sdd/08-ADK-AGENTES-Y-ORQUESTACION.md), diagrama de subagentes y contracts; EDT 2.2/3.1/3.2, RF-01/06/07/10 y CA-03/04/06/08 en [SDD 09 Data/Metadata](../sdd/09-MODELOS-DATOS-Y-METADATOS.md). Catálogos y diccionario copiados de DataGob, contrato AgentOps versionado, arquitectura GCP sigue en SDD 06. Cotejar DTO/OpenAPI real antes de ejecutar migraciones.
+
+
+## 8. Seguimiento de cierre (secciones 14.1 y 23.1)
+
+- [Tablero de seguimiento documentado](SEGUIMIENTO-CIERRE.md) con issues GitHub enlazados y Gantt S1–S6. **IMP-03 sigue abierto:** enlace y captura de un tablero GitHub Projects específico no obtenidos.
+- [Actas preliminares de cierre](actas-cierre/README.md), correspondientes a fechas de cadencia posteriores al 19/11; **no se consideran reuniones efectivamente realizadas sin evidencia del equipo**.
+- Sección 23.1: [issue organización/contacto](https://github.com/JuliusCordova/gestionportafolio_upn/issues/3) y [issue fecha](https://github.com/JuliusCordova/gestionportafolio_upn/issues/4), ambos responsables Nicol / equipo, **pendientes de confirmación real**.
+- [IMP-03](https://github.com/JuliusCordova/gestionportafolio_upn/issues/2) y [validación de reuniones](https://github.com/JuliusCordova/gestionportafolio_upn/issues/5) pendientes.
