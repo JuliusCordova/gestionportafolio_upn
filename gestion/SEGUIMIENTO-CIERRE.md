@@ -1,3 +1,5 @@
+**B13 / URL recibida (03/12):** el profesor compartió la carpeta real `202602/AdmiProy/g5` por OneDrive con permiso de edición indicado en el correo. [URL y respaldos](B13-EVIDENCIA-CARPETAS-ONEDRIVE.md). **Brecha de ausencia de URL resuelta**; permisos desde otra cuenta no comprobados.
+
 **Entrega Blackboard / B13 (03/12):** Julio confirmó la publicación en Blackboard del documento Word con nueve capturas de carpetas compartidas de OneDrive. [Registro de la declaración y cotejo visual](B13-EVIDENCIA-CARPETAS-ONEDRIVE.md). Se mantiene como **declaración del GP**, sin comprobante de Blackboard recuperado; falta la URL completa y permisos verificables de la carpeta OneDrive.
 
 **B13 / carpeta compartida (03/12):** [nueve capturas de OneDrive UPN cotejadas](B13-EVIDENCIA-CARPETAS-ONEDRIVE.md) del documento T2 (10 páginas) acreditan visualmente carpetas y entregables compartidos. **Falta copiar la URL completa de la carpeta raíz y verificar permiso docente**. Se evita publicar el Word fuente sin depurar por contener una nómina antigua.
