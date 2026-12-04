@@ -7,14 +7,14 @@
 | S01 | F1 Equipo, proyecto, problema, cliente, plazo | entregas/S01_Taller1.md | SDD §1–3 | Documentado |
 | S01 | F2 Caso de negocio, objetivos SMART, costos, flujo y payback | entregas/S01_Taller1.md | SDD §1, §10 | Documentado; payback hipotético |
 | S01 | F3 Enfoque híbrido y FAE/APO | entregas/S01_Taller1.md | SDD §7, §9 | Documentado |
-| S01 | F4 Checklist revisión cruzada | entregas/S01_Taller1.md | SDD 04 | Validación externa pendiente |
+| S01 | F4 Checklist revisión cruzada | entregas/S01_Taller1.md | SDD 04 | **Revisión externa no realizada; autorrevisión a cargo de Jorge Caballero (calidad), declarada para cierre B11** |
 | S01 | F5 Avance curso autoinstructivo | evidencia individual | SDD 04 | Pendiente captura |
 | S02 | F1 Acuerdo, roles, canal, tablero y carpeta | entregas/S02_Taller2.md | SDD §9 | Links de tablero/carpeta pendientes |
 | S02 | F2 Charter, triple restricción, riesgos, hitos, sponsor, presupuesto | entregas/S02_Taller2.md | SDD §1, §10 | Documentado, sponsor ficticio |
 | S02 | F3 Registro >=6, estrategia y poder/interés | entregas/S02_Taller2.md | SDD §2 y RF por actor | Documentado |
 | S02 | F4 Enfoque, alcance, 5 fases, EDT y 3 paquetes del diccionario | entregas/S02_Taller2.md | SDD §3–8, historias | Documentado |
 | S02 | F5 Organigrama, RACI, roles, incorporación/liberación | entregas/S02_Taller2.md | SDD §7, roles AG | Documentado |
-| S02 | F6 Checklist calidad y revisor | entregas/S02_Taller2.md | SDD 04 | Revisión cruzada pendiente |
+| S02 | F6 Checklist calidad y revisor | entregas/S02_Taller2.md | SDD 04 | **No hubo revisión de otro grupo; autorrevisión de Jorge Caballero, según opción 2 aprobada por el GP** |
 | S02 | F7 Evidencia individual autoinstructivo | evidencia individual | SDD 04 | Pendiente captura |
 
 ## 2. Alineación de las cinco funciones del alcance
@@ -47,7 +47,7 @@
 - **Resuelto:** sponsor es cargo ficticio conforme a la guía; el estado de firma es simulado/sin firma real, no se inventa identidad.
 - **Conservado por instrucción:** payback 1.5 años **(est.)** como supuesto ficticio; flujo original anual no lo demuestra de manera exacta.
 - **Conciliado:** los dos desglose de S/ 110,000 son vistas alternativas de la misma inversión, no adiciones.
-- **Pendiente según Word Fichas 1, 6 y 7:** URL real tablero GitHub Projects, carpeta compartida `APS_Grupo5`, capturas individuales y revisión por otro equipo. El Word tiene ✔ de autorrevisión en Ficha 6, pero **columnas del revisor y observaciones vacías**; no declarar revisión externa realizada.
+- **Pendiente según Word Fichas 1, 6 y 7:** URL real tablero GitHub Projects, carpeta compartida `APS_Grupo5`, capturas individuales y **la revisión por otro equipo quedó expresamente declarada como no realizada, sustituida por autorrevisión de Jorge Caballero para el cierre documental B11**. El Word tiene ✔ de autorrevisión en Ficha 6, pero **columnas del revisor y observaciones vacías**; no declarar revisión externa realizada.
 - **Pendiente:** contraste API-01..12 con OpenAPI real antes de implementar; validar pesos del scoring y mecanismo final de OIDC con el equipo.
 - **Pendiente:** aceptación del sponsor se representa solo como ejercicio simulado y no como acuerdo de una entidad externa.
 
