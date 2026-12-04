@@ -1,3 +1,5 @@
+**IMP-03 / B06 (03/12):** Se preparó la [estructura del Kanban de cierre](TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) con tarjetas #2–#10 y los cuatro responsables funcionales del informe final v2. **No se ha creado/verificado aún un GitHub Project nativo ni su captura/URL; el issue #2 permanece abierto.**
+
 **FUENTE MÁS RECIENTE:** [Informe Final APS Grupo 5 v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md), 70 páginas. Las seis **actas de reuniones del Word** están fechadas 13/10, 22/10, 29/10, 05/11, 12/11 y 19/11; los archivos de regularización de finales de noviembre/diciembre **no se equiparan** a esas actas. El reporte de cierre académico sitúa el gate simulado el 23/11 y el cierre el 24/11; tabla EVM ahora S6 0.97 y S7 1.00 condicionado al AC provisionado sin horas extra S7.
 
 # Seguimiento de cierre — ATLAS DataGob / Grupo 5 UPN
