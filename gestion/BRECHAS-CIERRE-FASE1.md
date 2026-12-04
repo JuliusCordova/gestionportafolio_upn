@@ -1,3 +1,5 @@
+**B06 / IMP-03 (03/12):** existe [diseño y matriz Kanban de GitHub Projects](TABLERO-KANBAN-GITHUB-PROJECTS-FASE1.md) para issues #2–#10 con responsables de Julio, Oliver, Jorge y Nicol. **Pendiente Board nativo, captura, URL y cierre del #2**; no contabilizar como evidencia de herramienta operativa.
+
 **PRIORIDAD DOCUMENTAL ACTUALIZADA (03/12):** La [versión final Word v2](FUENTE-PREVALENTE-INFORME-FINAL-V2-2026-12-03.md) prevalece sobre S02 para los hechos declarados de cierre. En el informe existen **seis actas narradas**, un **escenario de Go simulado**, nueva prueba de 176 casos **declarada** el 03/12 y EVM académico S6=0.97/S7=1.00. Permanecen pendientes las **evidencias primarias** de Projects, taller RS, videos/capturas y horas S7. Cualquier 0.80/0.90 corresponde a cálculo anterior **descartado**.
 
 # Matriz maestra de brechas de cierre — Fase 1, Grupo 5 UPN
