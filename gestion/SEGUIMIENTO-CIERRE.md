@@ -54,8 +54,8 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 | Semana | Hito esperado | Evidencia documental | Responsable RACI | Estado verificable |
 |---|---|---|---|---|
 | S1 | Charter, EDT y specs | [S02](../entregas/S02_Taller2.md), [SDD](../sdd/00-SDD-MAESTRO.md) | Julio / Oliver | Documentado |
-| S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Julio | Aceptación/evidencia por confirmar |
-| S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Robinson / Jorge | Pruebas finales específicas por confirmar |
+| S3 | Demo / incremento 1 y comité | [Plan S1–S6](PLAN-6-SEMANAS.md) | Julio (GP y líder técnico) | Aceptación/evidencia por confirmar |
+| S5 | Incremento 2, QA y seguridad | [Plan S1–S6](PLAN-6-SEMANAS.md) | Julio / Jorge | Pruebas finales específicas por confirmar |
 | S6 | Gate, smoke, cierre, transición y taller | [Plan S1–S6](PLAN-6-SEMANAS.md) y minutas de preparación | Julio / Jorge / Nicol | Aceptación/gate/taller por confirmar |
 
 **No combinar** las pruebas de desarrollo de AYNIQ en `fase-2` con la evidencia académica específica del piloto ATLAS: son frentes relacionados, pero no son la misma entrega ni la misma aceptación.
@@ -66,7 +66,6 @@ El acuerdo S02 establece **martes y jueves 21:00 por videollamada, 30 min**, y r
 |---|---|---|---|
 | Captura de avance de Julio César Córdova Díaz | Julio | Captura individual identificable, curso, módulo/% y fecha | Pendiente |
 | Captura de avance de Oliver Jhonatan Cueva López | Oliver | Igual requisito | Pendiente |
-| Captura de avance de Robinson Eduardo Guevara Ángeles | Robinson | Igual requisito | Pendiente |
 | Captura de avance de Jorge Luis Caballero Andrada | Jorge | Igual requisito | Pendiente |
 | Captura de avance de Nicol Grijaldo Chicana Chicana | Nicol | Igual requisito | Pendiente |
 
