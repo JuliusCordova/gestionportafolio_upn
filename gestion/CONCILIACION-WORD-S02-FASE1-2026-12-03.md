@@ -6,7 +6,7 @@
 
 ## Reglas de prevalencia
 1. **Situación, alcance, roles y presupuesto al 24/10:** prevalece el Word S02 v1.1 frente a resúmenes Markdown posteriores. Si un documento de Fase 1 contiene una rectificación, debe marcarse **cambio posterior** y no confundirse con la ficha original.
-2. **Situación del equipo vigente tras 03/12:** por instrucción expresa de la dirección, los documentos de trabajo de `fase-1` usan cuatro integrantes (Julio, Oliver, Jorge y Nicol). **El Word original conserva cinco personas e identifica a Robinson como líder técnico.** La diferencia es **histórica vs. actualización posterior**, no evidencia de que el Word original contuviera cuatro; la fecha/motivo académico de la desvinculación formal permanecen sin constancia externa.
+2. **Situación del equipo vigente tras 03/12:** por instrucción expresa de la dirección, los documentos de trabajo de `fase-1` usan cuatro integrantes (Julio, Oliver, Jorge y Nicol). **El Word original conserva cinco personas e identifica a Quinto integrante retirado como líder técnico.** La diferencia es **histórica vs. actualización posterior**, no evidencia de que el Word original contuviera cuatro; la fecha/motivo académico de la desvinculación formal permanecen sin constancia externa.
 3. **Capacidad de costeo posterior:** 2 FTE técnicos equivalentes asignados a Julio (arquitectura 1), Jorge y Oliver (AI Engineering 0.5 cada uno) y Nicol en negocio/cambio, provienen de decisiones posteriores del equipo; **no son el RACI ni las horas originales del Word**.
 4. **Programa original:** 6 semanas y S/110,000 son datos del Word; S7 es **semana adicional de nivelación de seguimiento**, sin reescribir la línea base ni declarar una aprobación de sponsor.
 5. **Aprobaciones/evidencias:** el Word contiene texto de acuerdos y nombre del GP, **no sustituye firma auténtica**. Campos `[pegar enlace]`, capturas y revisión externa vacía **permanecen pendientes**.
@@ -15,8 +15,8 @@
 
 | ID | Fuente Word S02 v1.1 (prevalente) | Documentación posterior fase-1 | Resolución a aplicar |
 |---|---|---|---|
-| C01 · Nómina histórica | Ficha 1, p. 4–5: **5**: Julio, Oliver, Robinson, Jorge, Nicol | README/S02 adaptado reportan 4 | **Histórico Word = 5; equipo documental vigente postajuste = 4.** No editar ni falsear la nómina de la fuente. Registrar separación temporal |
-| C02 · Responsabilidades históricas | Ficha 5, p. 17–20: Robinson líder técnico y RACI responsable de arquitectura, sprints y despliegue; Oliver analista; Jorge calidad; Nicol negocio/cambio; Julio GP | Se reasignaron roles nominales/capacidad a Julio, Oliver, Jorge | **RACI Word = línea base histórica**, roles posteriores = propuesta/actualización de costeo, no sustituyen hechos de octubre |
+| C01 · Nómina histórica | Ficha 1, p. 4–5: **5**: Julio, Oliver, quinto integrante retirado, Jorge, Nicol | README/S02 adaptado reportan 4 | **Histórico Word = 5; equipo documental vigente postajuste = 4.** No editar ni falsear la nómina de la fuente. Registrar separación temporal |
+| C02 · Responsabilidades históricas | Ficha 5, p. 17–20: el quinto integrante retirado (líder técnico histórico) y RACI responsable de arquitectura, sprints y despliegue; Oliver analista; Jorge calidad; Nicol negocio/cambio; Julio GP | Se reasignaron roles nominales/capacidad a Julio, Oliver, Jorge | **RACI Word = línea base histórica**, roles posteriores = propuesta/actualización de costeo, no sustituyen hechos de octubre |
 | C03 · Plazo | Ficha 2, p. 6–8: **6 semanas**, gate al cierre de S6 | S7 de nivelación | S1–S6 = línea base; S7 = nivelación documental posterior. No llamar Sprint 3 |
 | C04 · Presupuesto | Ficha 2, p. 8–9: presupuesto total **S/110,000**, desglose base **S/94,000** + contingencia **S/8,000** + reserva de gestión **S/8,000** | AC académico aprovisionado **S/17,540.38**; BAC hipotético para EVM reducido **S/17,540.375** | **Conservar S/110,000 como referencia de charter, sin rebaselining**. S/17,540.38 es un **modelo separado de costo de PoC**, no BAC oficial ni comprobante. CPI/SPI 0.80 provienen de EV simulado, no medición real |
 | C05 · GitHub Projects/carpeta | Ficha 1 p.4: Projects y APS_Grupo5 con 4 subcarpetas, ambos dicen **[pegar enlace]** | Issue #2 y carpeta documental Markdown | **Pendientes enlaces/captura reales**; tablero Markdown y nombres de carpetas son intención/estructura, no prueba de ubicación compartida |
@@ -29,7 +29,7 @@
 
 ## Extracto fiel de RACI original (Ficha 5, p.17–18)
 
-| Entregable | Sponsor | Julio | Robinson | Oliver | Jorge | Nicol |
+| Entregable | Sponsor | Julio | Quinto integrante retirado | Oliver | Jorge | Nicol |
 |---|---|---|---|---|---|---|
 | Acta 1.1.1 | A | R | I | I | I | I |
 | Alcance/EDT 1.2.1 | A | R | C | C | I | C |
