@@ -41,6 +41,21 @@
 
 **Interpretación:** los estados indican avance de **evidencia de cierre**, no una evaluación del porcentaje total de producto en el Word. No pasar una tarjeta a `Hecho` sin su criterio de aceptación, enlace o evidencia. El tablero debe reflejar el estado real en GitHub al configurarlo.
 
+## Seguimiento de invitaciones al equipo — actualización del 03/12/2026
+
+**Declaración del director del proyecto:** Julio confirmó que **envió invitaciones de colaboración** a Oliver, Jorge y Nicol al repositorio público. **Envío declarado, aceptación y privilegios por verificar**: no dar por hecho que aceptaron o que los issues ya están asignados a sus cuentas.
+
+| Integrante | Invitación según Julio | Usuario GitHub verificado | Tarjetas por asignar una vez aceptada |
+|---|---|---|---|
+| Julio César Córdova Díaz | Administrador del repositorio | `JuliusCordova` | #2, #5, #7; consolidación #6 |
+| Oliver Jhonatan Cueva López | Enviada (según declaración del GP) | Pendiente de verificar | #8; participación #6 |
+| Jorge Luis Caballero Andrada | Enviada (según declaración del GP) | Pendiente de verificar | #9; participación #6 |
+| Nicol Grijaldo Chicana Chicana | Enviada (según declaración del GP) | Pendiente de verificar | #3, #4, #10; participación #6 |
+
+**Protección de datos:** no publicar direcciones de correo personales en este repositorio público. Las invitaciones se administran desde `Settings → Collaborators`. El estado de invitaciones no equivale a entrega aceptada ni a permiso de escritura confirmado.
+
+**Control de commits:** la matriz, los enlaces a issues y este registro quedan **publicados en `fase-1` mediante commit**. No queda una modificación documental local de esta actualización sin commit. La creación del **Project Board nativo** y la captura son **acciones pendientes en GitHub Projects**, no cambios de archivos a los que les falte commit.
+
 ## Guía operativa para completar el Board nativo
 
 1. Abrir la cuenta `JuliusCordova` en GitHub y entrar a **Projects → New project → Board**. Crear el Project con el nombre y la descripción anteriores.
