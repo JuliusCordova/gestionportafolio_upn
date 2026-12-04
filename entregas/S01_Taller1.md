@@ -4,7 +4,7 @@
 
 ## Ficha 1. Mi proyecto
 - **Nombre:** Implantación del Agente ATLAS DataGob: portafolio de demanda de datos, analítica e IA.
-- **Equipo:** Julio César Córdova Díaz (gerente); Oliver Jhonatan Cueva López (analista funcional); Robinson Eduardo Guevara Ángeles (líder técnico GCP); Jorge Luis Caballero Andrada (calidad); Nicol Grijaldo Chicana Chicana (negocio/cambio, incorporada formalmente en S02).
+- **Equipo:** Julio César Córdova Díaz (gerente); Oliver Jhonatan Cueva López (analista funcional); Jorge Luis Caballero Andrada (calidad); Nicol Grijaldo Chicana Chicana (negocio/cambio, incorporada formalmente en S02).
 - **Problema:** unas 120 solicitudes/año por correo y Excel, 35% incompletas, 45 días promedio a decisión (todos **est.**, datos simulados).
 - **Usuarios:** Data Owners, Comité Operativo, arquitectos de datos y Comité Estratégico.
 - **Sponsor:** Gerente de Datos e IA de la Organización Piloto Ficticia (cargo simulado).
