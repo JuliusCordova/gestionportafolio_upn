@@ -56,6 +56,25 @@
 
 **Control de commits:** la matriz, los enlaces a issues y este registro quedan **publicados en `fase-1` mediante commit**. No queda una modificación documental local de esta actualización sin commit. La creación del **Project Board nativo** y la captura son **acciones pendientes en GitHub Projects**, no cambios de archivos a los que les falte commit.
 
+## Automatización lista para ejecutar (03/12/2026)
+
+El script [`scripts/crear-b06-github-projects.ps1`](../scripts/crear-b06-github-projects.ps1) está **versionado y comprometido** en `fase-1` y permite crear un Project v2 público bajo `JuliusCordova`, vincular el repositorio, añadir issues #2–#10 y un campo **Estado: Por hacer / En curso / Hecho**. Asigna Oliver/Jorge/Nicol **únicamente con sus logins reales provistos por parámetros**, nunca con correos.
+
+**Ejecución desde Windows PowerShell, con `gh` instalado y autenticado:**
+
+```powershell
+gh auth login
+gh auth refresh -s project
+git clone https://github.com/JuliusCordova/gestionportafolio_upn.git
+cd gestionportafolio_upn
+git switch fase-1
+.\scripts\crear-b06-github-projects.ps1 -OliverLogin "USUARIO_REAL" -JorgeLogin "USUARIO_REAL" -NicolLogin "USUARIO_REAL"
+```
+
+Si los logins aún no están verificados, ejecutar **sin parámetros**: el script publica el Project y tarjetas pero deja asignaciones personales pendientes, con avisos explícitos. **Los colegas aceptaron invitaciones según Julio**, pero aún no conocemos sus nombres de usuario.
+
+**Después de ejecutar:** en la web del Project, escoger vista **Board** agrupada por **Estado**, obtener captura y copiar URL al informe final v2 §14.1. **La existencia de este script en GitHub no demuestra que se haya ejecutado** ni autoriza cerrar IMP-03 sin URL/captura reales.
+
 ## Guía operativa para completar el Board nativo
 
 1. Abrir la cuenta `JuliusCordova` en GitHub y entrar a **Projects → New project → Board**. Crear el Project con el nombre y la descripción anteriores.
