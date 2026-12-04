@@ -3,6 +3,20 @@
 **Corte documental:** 03/12/2026 · **Proyecto:** ATLAS DataGob / Grupo 5 (cuatro integrantes vigentes).  
 **Fuente revisada:** `T2_Grupo5_Evidencias_Entregas_OneDrive_UPN (1).docx`, **10 páginas**, aportado por el equipo. Es una **evidencia visual real de la interfaz de OneDrive** y de la organización documental, no un enlace funcional con permisos comprobados.
 
+## Enlace completo proporcionado por el equipo (03/12/2026)
+
+**Ruta real:** `202602 / AdmiProy / g5`. **Nombre de carpeta:** `g5` (la carpeta asignada por el docente, no `APS_Grupo5`).
+
+**Propietario y remitente de la invitación:** Jesws Enrique Rodríguez Salas (docente UPN). El correo aportado muestra que compartió la carpeta `g5` **para editar** con su destinatario; la captura de la interfaz muestra subcarpetas **`EF`, `T1` y `T2`** y la etiqueta «Shared».
+
+**URL facilitada explícitamente por Julio:**
+
+[**Abrir carpeta g5 en OneDrive UPN**](https://comunidadupnedu-my.sharepoint.com/:f:/r/personal/jesws_rodriguez_upn_pe/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjesws%5Frodriguez%5Fupn%5Fpe%2FDocuments%2F202602%2FAdmiProy%2Fg5&share=cgp9ivBBCBxySIhgN7OessBMEgUDBOfjXu7hQdGLP517FhB9nA)
+
+**Validación:** el enlace completo consta en la comunicación compartida por el GP y su ruta coincide con las capturas. **No se ha probado la apertura desde la cuenta del docente ni permisos de terceros en esta sesión.** Al estar alojada en el OneDrive del docente, no es necesario afirmar que el equipo es su propietario. La publicación en Blackboard del documento de nueve capturas fue confirmada por el GP, no contrastada independientemente.
+
+**Cierre B13:** **RESUELTA EN CUANTO A IDENTIFICACIÓN Y PUBLICACIÓN DE LA URL REAL**; validación independiente de permisos/Blackboard no efectuada. 
+
 ## Resultado del cotejo
 
 | Página del Word aportado | Captura | Qué demuestra visualmente |
@@ -45,8 +59,8 @@ Las capturas muestran elementos señalados como **Shared** en OneDrive; constitu
 3. Pegar el **enlace completo auténtico** aquí, en el README y en el informe final. En caso de que no sea `APS_Grupo5`, explicar su nombre real en una nota de trazabilidad.
 4. Comprobar la apertura con la cuenta autorizada del docente; una captura de la configuración de acceso puede completar la evidencia.
 
-**Enlace raíz OneDrive UPN:** **PENDIENTE DE COPIAR DESDE ONEDRIVE**.
+**Enlace raíz OneDrive UPN:** [**carpeta g5 compartida por el docente**](https://comunidadupnedu-my.sharepoint.com/:f:/r/personal/jesws_rodriguez_upn_pe/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjesws%5Frodriguez%5Fupn%5Fpe%2FDocuments%2F202602%2FAdmiProy%2Fg5&share=cgp9ivBBCBxySIhgN7OessBMEgUDBOfjXu7hQdGLP517FhB9nA).
 
-**Conclusión:** **B13 = RESPALDADO POR CAPTURAS; entrega del documento en Blackboard DECLARADA por Julio**. Las capturas cubren la existencia del espacio compartido y sus entregables; **no cubren la publicación del vínculo OneDrive ni la validación de permisos**. No se cierra definitivamente hasta obtener la URL real.
+**Conclusión:** **B13 = URL REAL IDENTIFICADA Y PUBLICADA**, respaldada por el correo de invitación del docente y las capturas de OneDrive; entrega del documento en Blackboard **declarada por Julio**. La apertura y permisos de una sesión independiente no se comprobaron. No se cierra definitivamente hasta obtener la URL real.
 
 **Privacidad y nómina:** este registro solo incluye los cuatro integrantes del Informe Final v2. El Word fuente de OneDrive tiene una nómina histórica en portada que no debe copiarse sin depuración al repositorio público; por ese motivo **se documenta el contenido sin subir el original**.
